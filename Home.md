@@ -24,7 +24,7 @@ Once your voice is text, the AI decides if you’re giving a command, asking a q
 ## TTS: The AI Talks Back
 
 
-Text-to-Speech (TTS) is how Elite Companion responds, using one of 14 Google-powered voices (more might come later). Short commands like “deploy hardpoints” or "weapon hot!" usually get a quick action with maybe a brief “Got it.” But ask something meaty, like “What’s the security status of our next jump?” and it’ll give you a full rundown—assuming you’ve got a system targeted in your nav panel. You can phrase it however feels natural: “Give me the lowdown on security for our next jump,” “How safe is the system we’re jumping to?” or even “Any pirates ahead?” That last one’s a bit vague, so it might not always trigger the security check.
+Text-to-Speech (TTS) is how Elite Companion responds, using one of 14 Google-powered voices (more might come later). Short commands like “deploy hardpoints” or "weapons hot!" usually get a quick action with maybe a brief “Got it.” But ask something meaty, like “What’s the security status of our next jump?” and it’ll give you a full rundown—assuming you’ve got a system targeted in your nav panel. You can phrase it however feels natural: “Give me the lowdown on security for our next jump,” “How safe is the system we’re jumping to?” or even “Any pirates ahead?” That last one’s a bit vague, so it might not always trigger the security check.
 
 
 
