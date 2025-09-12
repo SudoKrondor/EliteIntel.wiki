@@ -42,7 +42,7 @@ You can also ask stuff like, “Analyze local signals” or “What’s on the s
 
 ## The UI: Less Is More
 
-The user interface? Lean and mean. No endless menus or sliders—just three fields for keys, a few buttons to start services, and that’s it. Everything else happens through voice. Talk to it, mess around, ask weird questions, have fun. It’s your co-pilot, not your autopilot. Don’t expect it to fly the ship for you. Keep critical controls—speed, direction, FTL, chaff, weapons—in your hands. Why? Because stuff can go wrong. Network lag, Google STT mishearing you, a command I haven’t coded yet, or just a random bug could trip things up. Elite Companion is your buddy, not the commander.
+The user interface? Lean and mean. No endless menus or sliders—just three fields for the API keys, a few buttons to start services, and that’s it. Everything else happens through voice. Talk to it, mess around, ask weird questions, have fun. It’s your co-pilot, not your autopilot. Don’t expect it to fly the ship for you. Keep critical controls—speed, direction, FTL, chaff, weapons—in your hands. Why? Because stuff can go wrong. Network lag, Google STT mishearing you, a command I haven’t coded yet, or just a random bug could trip things up. Elite Companion is your buddy, not the commander.
 
 
 Final Tips
