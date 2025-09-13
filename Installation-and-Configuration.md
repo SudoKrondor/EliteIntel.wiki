@@ -67,3 +67,4 @@ The **Player** tab’s where you make this app *yours*. Five fields and a button
 ## Step 5: Fire It Up
 
 Hit “Start Services,” and the app will ask you to speak into your mic for a quick 10-second calibration. Done? You’re golden. Launch Elite Dangerous, and you’re ready to fly with your AI co-pilot. Mess around, have fun, and keep those controls tight—this thing’s your buddy, not your autopilot. Run into issues? Ping me, and let’s sort it out. o7, commander!
+👉[**Discord**](https://discord.gg/3qAqBENsBm).👈
