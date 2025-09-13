@@ -14,6 +14,8 @@ To make sure it’s good to go:
 2. Type `cmd` and hit Enter to open the command line.
 3. Type `java -version` and press Enter. You should see something like `java 21.0.7 2025-04-15 LTS`. If not, double-check your install.
 
+(If you are on Linux - Use the source, Luke!)
+
 Got Java? Sweet. Now unzip the app package from my GitHub into any folder you like. You’ll spot a `run.bat` file—double-click that bad boy to fire things up. Windows might ask if the app can talk to the network. Say yes, or it won’t connect to the cloud services and you’ll be flying solo. Alternatively, you can double-click `elite_companion.jar`, and on some setups, that’ll work too. But `run.bat` is the surefire way to get the engines roaring.
 
 ## Step 2: Meet the UI
