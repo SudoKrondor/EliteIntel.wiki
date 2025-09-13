@@ -1,8 +1,8 @@
-# Installation and Configuration: Get Your Elite Companion Up and Running
+# Installation and Configuration: Get Your Elite Intel Up and Running
 
 👉[**Download The App Here**](https://github.com/stone-alex/elite-companion/releases) 👈
 
-Yo, commander, you’ve snagged the Elite Companion app from my GitHub, and now you’re staring at it like it’s a Thargoid artifact. No stress—let’s get this beast humming so you can cruise the galaxy with your AI wingman. Here’s the lowdown, gamer to gamer.
+Yo, commander, you’ve snagged the Elite Intel app from my GitHub, and now you’re staring at it like it’s a Thargoid artifact. No stress—let’s get this beast humming so you can cruise the galaxy with your AI wingman. Here’s the lowdown, gamer to gamer.
 
 ## Step 1: Get Java Sorted
 
@@ -30,7 +30,7 @@ Once the app’s running, you’ll see a clean, no-nonsense UI with:
 Those three fields? They’re for your **API keys**—one for Grok (the AI brain) and two for Google Cloud (Speech-to-Text and Text-to-Speech). Let’s grab those keys. Yeah, these cloud services cost a bit. I ran this app like a madman for a month, 14 hours a day, and my bill was just under $30. That’s less than a fancy burger where I’m at. You’ll probably spend less, and it’s worth it for the galactic vibes.
 
 ### Getting Your Grok API Key
-To hook up Elite Companion with Grok’s brainpower, you need an xAI API key. Here’s how:
+To hook up Elite Intel with Grok’s brainpower, you need an xAI API key. Here’s how:
 1. Head to **https://x.ai/api**. 👉[xAI Console](https://console.x.ai/)👈
 2. Sign up or log in to your xAI account.
 3. Navigate to the API section and generate a new API key.
