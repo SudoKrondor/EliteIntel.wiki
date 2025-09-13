@@ -1,10 +1,13 @@
 # Installation and Configuration: Get Your Elite Companion Up and Running
 
+👉[**Download The App Here**](https://github.com/stone-alex/elite-companion/releases) 👈
+
 Yo, commander, you’ve snagged the Elite Companion app from my GitHub, and now you’re staring at it like it’s a Thargoid artifact. No stress—let’s get this beast humming so you can cruise the galaxy with your AI wingman. Here’s the lowdown, gamer to gamer.
 
 ## Step 1: Get Java Sorted
 
 This app runs on **Java**, that trusty platform Oracle keeps churning out. Stick with **Oracle Java 21**—it’s the latest Long-Term Support (LTS) version, solid as a rock. If you don’t have Java yet, grab it from Oracle’s site and install it. Easy.
+👉[Download Java Here](https://www.oracle.com/java/technologies/downloads/)👈
 
 To make sure it’s good to go:
 1. Hold **Windows Key + R** to pop open the Run box.
@@ -22,19 +25,20 @@ Once the app’s running, you’ll see a clean, no-nonsense UI with:
 - Three more checkboxes: “Show Detailed Log,” “Toggle Streaming Mode,” and “Privacy Mode.”
 - A readout screen for logs.
 
-Those three fields? They’re for your **API keys**—one for Grok (the AI brain) and two for Google Cloud (Speech-to-Text and Text-to-Speech). Let’s grab those keys.
+Those three fields? They’re for your **API keys**—one for Grok (the AI brain) and two for Google Cloud (Speech-to-Text and Text-to-Speech). Let’s grab those keys. Yeah, these cloud services cost a bit. I ran this app like a madman for a month, 14 hours a day, and my bill was just under $30. That’s less than a fancy burger where I’m at. You’ll probably spend less, and it’s worth it for the galactic vibes.
 
 ### Getting Your Grok API Key
 To hook up Elite Companion with Grok’s brainpower, you need an xAI API key. Here’s how:
-1. Head to **https://x.ai/api**.
+1. Head to **https://x.ai/api**. 👉[xAI Console](https://console.x.ai/)👈
 2. Sign up or log in to your xAI account.
 3. Navigate to the API section and generate a new API key.
-4. Copy that key and paste it into the **LLM** field in the app’s UI.
-5. Check the “lock” box next to it to keep it safe.
+4. Add tokens to your account. ($50 worth of tokens will last you for a nice long time)
+5. Copy that key and paste it into the **LLM** field in the app’s UI.
+6. Check the “lock” box next to it to keep it safe.
 
 ### Getting Your Google STT and TTS Keys
 For voice magic (Speech-to-Text and Text-to-Speech), you need Google Cloud keys. Here’s the deal:
-1. Go to **https://cloud.google.com**.
+1. Go to **https://cloud.google.com**. 👉[Google Cloud Console](https://console.cloud.google.com/)👈
 2. Sign in or create a Google Cloud account (you might need to set up billing, but don’t panic—more on costs later).
 3. Create a new project in the Google Cloud Console.
 4. Enable the **Cloud Speech-to-Text API** and **Cloud Text-to-Speech API** for your project.
@@ -42,7 +46,6 @@ For voice magic (Speech-to-Text and Text-to-Speech), you need Google Cloud keys.
 6. Paste the key into the **Speech to Text** and **Text to Speech** fields in the app’s UI.
 7. Check the “lock” boxes to secure them.
 
-Yeah, these cloud services cost a bit. I ran this app like a madman for a month, 14 hours a day, and my bill was just under $30. That’s less than a fancy burger where I’m at. You’ll probably spend less, and it’s worth it for the galactic vibes.
 
 ## Step 3: Configure the System Tab
 
