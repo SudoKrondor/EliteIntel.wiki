@@ -1,0 +1,66 @@
+# Installation and Configuration: Get Your Elite Companion Up and Running
+
+Yo, commander, you’ve snagged the Elite Companion app from my GitHub, and now you’re staring at it like it’s a Thargoid artifact. No stress—let’s get this beast humming so you can cruise the galaxy with your AI wingman. Here’s the lowdown, gamer to gamer.
+
+## Step 1: Get Java Sorted
+
+This app runs on **Java**, that trusty platform Oracle keeps churning out. Stick with **Oracle Java 21**—it’s the latest Long-Term Support (LTS) version, solid as a rock. If you don’t have Java yet, grab it from Oracle’s site and install it. Easy.
+
+To make sure it’s good to go:
+1. Hold **Windows Key + R** to pop open the Run box.
+2. Type `cmd` and hit Enter to open the command line.
+3. Type `java -version` and press Enter. You should see something like `java 21.0.7 2025-04-15 LTS`. If not, double-check your install.
+
+Got Java? Sweet. Now unzip the app package from my GitHub into any folder you like. You’ll spot a `run.bat` file—double-click that bad boy to fire things up. Windows might ask if the app can talk to the network. Say yes, or it won’t connect to the cloud services and you’ll be flying solo. Alternatively, you can double-click `elite_companion.jar`, and on some setups, that’ll work too. But `run.bat` is the surefire way to get the engines roaring.
+
+## Step 2: Meet the UI
+
+Once the app’s running, you’ll see a clean, no-nonsense UI with:
+- Three text fields for API keys (more on that in a sec).
+- Checkboxes labeled “lock” next to them.
+- Two buttons: “Save Configuration” and “Start Services.”
+- Three more checkboxes: “Show Detailed Log,” “Toggle Streaming Mode,” and “Privacy Mode.”
+- A readout screen for logs.
+
+Those three fields? They’re for your **API keys**—one for Grok (the AI brain) and two for Google Cloud (Speech-to-Text and Text-to-Speech). Let’s grab those keys.
+
+### Getting Your Grok API Key
+To hook up Elite Companion with Grok’s brainpower, you need an xAI API key. Here’s how:
+1. Head to **https://x.ai/api**.
+2. Sign up or log in to your xAI account.
+3. Navigate to the API section and generate a new API key.
+4. Copy that key and paste it into the **LLM** field in the app’s UI.
+5. Check the “lock” box next to it to keep it safe.
+
+### Getting Your Google STT and TTS Keys
+For voice magic (Speech-to-Text and Text-to-Speech), you need Google Cloud keys. Here’s the deal:
+1. Go to **https://cloud.google.com**.
+2. Sign in or create a Google Cloud account (you might need to set up billing, but don’t panic—more on costs later).
+3. Create a new project in the Google Cloud Console.
+4. Enable the **Cloud Speech-to-Text API** and **Cloud Text-to-Speech API** for your project.
+5. Go to the “Credentials” section, create an API key, and copy it.
+6. Paste the key into the **Speech to Text** and **Text to Speech** fields in the app’s UI.
+7. Check the “lock” boxes to secure them.
+
+Yeah, these cloud services cost a bit. I ran this app like a madman for a month, 14 hours a day, and my bill was just under $30. That’s less than a fancy burger where I’m at. You’ll probably spend less, and it’s worth it for the galactic vibes.
+
+## Step 3: Configure the System Tab
+
+Here’s what’s what in the **System** tab:
+- **Save Configuration**: Saves your API keys. Make sure those “lock” checkboxes are ticked so you don’t accidentally wipe them. And yo, keep those keys private—don’t share ‘em!
+- **Start Services**: Toggles the cloud services on/off. Hit this to get the AI listening.
+- **Show Detailed Log**: Check this for extra info in the readout screen. Nerdier logs dump into the `logs` directory—handy if you’re troubleshooting with me.
+- **Toggle Streaming Mode**: Stops the AI from reacting unless you say its voice name or prefix commands with “computer.” Perfect for streaming on Twitch or YouTube, or when you’re winged up and don’t want the AI butting in. Say “Turn streaming mode on” or “computer, turn streaming mode off” to flip it. Heads-up: Speech-to-Text still transcribes everything, so the more you yak, the more you pay.
+- **Privacy Mode**: Shuts off Speech-to-Text completely. No transcription, no cloud chatter—total silence. You can’t toggle this back on with voice, so uncheck it manually when you’re ready.
+
+## Step 4: Set Up the Player Tab
+
+The **Player** tab’s where you make this app *yours*. Five fields and a button:
+- **Alternative Name**: Got an in-game name like xXGalaxySlayerXx42 that’s a tongue-twister? Swap it for something like “Star Lord” so the AI doesn’t choke.
+- **Title**: Optional. Toss in your squadron title, and the AI might use it for some extra flair. No title? Leave it blank.
+- **Session Theme**: A quick 120-character-or-less vibe check for your session. Think “bounty hunters,” “explorers,” “merchants,” or “bloody pirates.” Keep it short and spicy.
+- **Journal and Bindings Directories**: The app auto-finds your game’s journal and bindings files 99.9% of the time. If you’ve got some weird custom setup, point to the right folders here.
+
+## Step 5: Fire It Up
+
+Hit “Start Services,” and the app will ask you to speak into your mic for a quick 10-second calibration. Done? You’re golden. Launch Elite Dangerous, and you’re ready to fly with your AI co-pilot. Mess around, have fun, and keep those controls tight—this thing’s your buddy, not your autopilot. Run into issues? Ping me, and let’s sort it out. o7, commander!
