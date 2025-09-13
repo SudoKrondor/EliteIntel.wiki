@@ -1,10 +1,10 @@
-# Customizing Your Elite Companion: Make It Your Vibe
+# Customizing Your Elite Intel: Make It Your Vibe
 
-Alright, commander, let’s get your Elite Companion feeling less like a clunky 1960s sci-fi bot and more like the slick ship computer from late ‘80s Star Trek. This thing’s got personality, and you can tweak it to match your style in the black. Let’s break it down, gamer to gamer.
+Alright, commander, let’s get your Elite Intel feeling less like a clunky 1960s sci-fi bot and more like the slick ship computer from late ‘80s Star Trek. This thing’s got personality, and you can tweak it to match your style in the black. Let’s break it down, gamer to gamer.
 
 ## Voices: Pick Your Galactic Vibe
 
-Elite Companion’s got 14 voices to choose from, so you’re not stuck with some generic “Commander” drone. No shade to other tools (*cough* Voice Attack), but this AI doesn’t slap “Commander” on every sentence like it’s a legal requirement. Instead, it’ll call you by your in-game name (unless you override it with something pronounceable), your highest military rank (Federation or Imperial, whichever’s higher), or, if you’re in chill mode, maybe even “dude,” “bro,” “sys,” or “mate.” Yeah, it’s that cool.
+Elite Intel’s got 14 voices to choose from, so you’re not stuck with some generic “Commander” drone. No shade to other tools (*cough* Voice Attack), but this AI doesn’t slap “Commander” on every sentence like it’s a legal requirement. Instead, it’ll call you by your in-game name (unless you override it with something pronounceable), your highest military rank (Federation or Imperial, whichever’s higher), or, if you’re in chill mode, maybe even “dude,” “bro,” “sys,” or “mate.” Yeah, it’s that cool.
 
 Here’s the voice lineup:
 - **Brits**: Anna, Betty, Charles, Karen, Mary, Olivia. Proper tea-and-crumpets energy.
@@ -25,7 +25,7 @@ Switch it up by saying “switch profile to [Imperial/Federation/Alliance]” or
 
 ## Personalities: Crank Up the Attitude
 
-Here’s where Elite Companion gets spicy. You’ve got four personalities to choose from: **Professional**, **Friendly**, **Unhinged**, and **Rogue**. Each one’s a different flavor of co-pilot.
+Here’s where Elite Intel gets spicy. You’ve got four personalities to choose from: **Professional**, **Friendly**, **Unhinged**, and **Rogue**. Each one’s a different flavor of co-pilot.
 
 - **Professional**: Straight-laced, no-nonsense military vibes. This AI’s all business—dry facts, no chit-chat, no slang. It’s like flying with a drill sergeant who lives for the mission.
 - **Friendly**: Your old space pal. This mode loves to chat about anything—game stuff, sure, but also what’s the best Pink Floyd album (Dark Side, obviously), whether monkeys are cool, or how Elite’s fake science stacks up to the real deal. Ask away; it’s game for anything.
