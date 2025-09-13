@@ -33,3 +33,4 @@ Elite Companion isn’t just a tool; it’s a conversationalist—except in Prof
 
 Experiment with commands and queries to discover what Elite Companion can do. Be clear, stay in control, and have fun. It’s your co-pilot, not your commander. If you hit quirks or have questions, reach out, and let’s improve it together. o7, commander.
 
+👉[**Discord**](https://discord.gg/3qAqBENsBm).👈
