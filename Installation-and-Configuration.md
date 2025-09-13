@@ -39,9 +39,9 @@ To hook up Elite Companion with Grok’s brainpower, you need an xAI API key. He
 6. Check the “lock” box next to it to keep it safe.
 
 ### Getting Your Google STT and TTS Keys
-For voice magic (Speech-to-Text and Text-to-Speech), you need Google Cloud keys. Here’s the deal:
+For voice magic (Speech-to-Text and Text-to-Speech), you need Google Cloud key. One key can work for both. Here’s the deal:
 1. Go to **https://cloud.google.com**. 👉[Google Cloud Console](https://console.cloud.google.com/)👈
-2. Sign in or create a Google Cloud account (you might need to set up billing, but don’t panic—more on costs later).
+2. Sign in or create a Google Cloud account
 3. Create a new project in the Google Cloud Console.
 4. Enable the **Cloud Speech-to-Text API** and **Cloud Text-to-Speech API** for your project.
 5. Go to the “Credentials” section, create an API key, and copy it.
