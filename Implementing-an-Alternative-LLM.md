@@ -22,7 +22,7 @@ private MyResponseRouter() {
 }
 ```
 
-And no, you can’t just swap the URL in `GrokClient` and point to your LLM. That’s a one-way ticket to a black hole of errors. Follow the rules, and you’ll upgrade from *Clueless* to *Mostly Clueless* in no time.
+And no, you can’t just swap the URL in `GrokClient` and point to your LLM. That’s a one-way ticket to a black hole of errors. Follow the rules, and you’ll level up from *Clueless* to *Mostly Clueless* in no time.
 
 ## The Big Picture
 
@@ -61,7 +61,7 @@ As a *Competent* programmer, you’re ready to handle commands. If the player sa
 }
 ```
 
-Your `YourResponseRouter` sees `type: command` and routes it to `handleCommand`, which picks a handler from a map based on the `action` (`cargo_scoop`). The handler calls `handle(params, responseText)`, and boom—the cargo scoop opens, and the TTS announces, “Opening cargo hatch, boss!” Done.
+Your `YourResponseRouter` sees `type: command` and routes it to `handleCommand`, which picks a handler from a map based on the `action` (`cargo_scoop`). The router calls `handle(params, responseText)` on the handler, and boom—the cargo scoop opens, and the TTS announces, “Opening cargo hatch, boss!” Done.
 
 To pull this off, craft a killer prompt for your LLM. The `generatePlayerInstructions` method in the interface contract shows you how to list supported commands and queries. Commands look like:
 
@@ -70,14 +70,14 @@ CARGO_SCOOP("cargo_scoop", "ToggleCargoScoop", GenericGameController.class)
 ```
 
 - `cargo_scoop`: What your LLM maps to.
-- `ToggleCargoScoop`: The game’s internal binding (your LLM ignores this).
+- `ToggleCargoScoop`: The game’s internal binding (your LLM does not see this).
 - `GenericGameController.class`: The handler that triggers the action.
 
 Got that much working? Congratulations! You are promoted to **Experienced** programmer.
 
 ## Step 3: Custom Commands—Get Fancy
 
-Now that you’re *Experienced*, let’s get fancy with custom commands. For example:
+Now that you’re *Experienced*, you can flex custom commands. For example:
 
 ```java
 SET_MINING_TARGET("set_mining_target", "<material>", "mining_target", SetMiningTargetHandler.class)
@@ -109,7 +109,7 @@ If `material` is missing, the handler logs, “mining target is not set.” Seei
 
 ## Step 4: Queries—Get Chatty
 
-As a *Professional* programmer, queries are your next challenge. If the player asks, “Check our cargo, any illegal booze on board?” your LLM classifies it as a **query** and returns:
+To get to *Professional* level, queries are your next challenge. If the player asks, “Check our cargo, any illegal booze on board?” your LLM classifies it as a **query** and returns:
 
 ```json
 {
@@ -122,7 +122,7 @@ As a *Professional* programmer, queries are your next challenge. If the player a
 
 The `YourResponseRouter` sends this to `handleQuery`. Two outcomes:
 
-1. **No specific handler**: Falls back to the general convo handler (`GENERAL_CONVERSATION.getAction()`).
+1. **No specific handler**: Falls back to the general convo handler (`GENERAL_CONVERSATION.getAction()`) with follow up = true. 
 2. **Matching handler**: The `AnalyzeCargoHoldHandler` pulls data from the session:
 
 ```java
@@ -130,7 +130,7 @@ Object cargo = playerSession.get(PlayerSession.SHIP_CARGO);
 Object loadout = playerSession.get(PlayerSession.SHIP_LOADOUT_JSON);
 ```
 
-It bundles this with the user’s input and calls `analyzeData` on the `BaseQueryAnalyzer`, hitting your `AiAnalysisInterface`. Your LLM processes the data and input, returning:
+It bundles this with the user’s input and calls `analyzeData` on the `BaseQueryAnalyzer`, hitting your impl of `AiAnalysisInterface`. Your LLM processes the data and input, returning:
 
 ```json
 {
@@ -139,11 +139,11 @@ It bundles this with the user’s input and calls `analyzeData` on the `BaseQuer
 }
 ```
 
-If the query needs follow-up, see the example with `requiresFollowUp` flag in `GrokResponseRouter` to loop back with more context.
+If the query needs follow-up, see the example with `requiresFollowUp` flag in my `GrokResponseRouter` on how to loop back with more context.
 
 ## Step 5: Chat—Keep It Flowing
 
-For freeform **chat** responses (no specific `action`), the router sends the `response_text` and `details` to the TTS for vocalization. This is for when the player’s just vibing with the AI. Smooth, right?
+For free-form **chat** responses (no specific `action`), the router sends the `response_text` and `details` to the TTS for vocalization. This is for when the player’s just vibing with the AI. Those chats may have queries, "What's your favorite Motörhead album?". AI uses its general knowledge and replies "Ace of Spades, of course, Viscount!" Running Smooth, congrats, you have been promoted to **Professional** Programmer!
 
 ## Pro Tips
 
@@ -152,11 +152,15 @@ For freeform **chat** responses (no specific `action`), the router sends the `re
 - **Test Like a Madman**: Throw low-confidence inputs, weird phrases, and edge cases at your LLM. It must handle “Open the cargo hatch, uh, like, now!” and support all current and future commands/queries.
 - **Keep It Light**: This is Elite Intel, not a data slog. Keep your code tight and responses snappy, like a Viper dodging plasma accelerators.
 
+
 ## Elite Programmer: The Final Frontier
 
 So, you’ve made it this far… Your commands are firing flawlessly, your chats are vibing, and your queries are answering like a pro. Congratulations, commander—your developer rank is *Professional*! Now, the big one: how do you reach *Elite*?
 
-My LLM implementation via Grok 3 supports cadence and personalities without repeatedly calling the user “commander” or starting responses with “Well, commander” like a ship’s parrot. How? It’s all in the art of fine-tuning LLM prompts. The magic lies in the `appendBehavior(sb)` method—study it closely. The devil’s in the details. Add cadence and behavior tailored to your LLM, diving into its documentation or experimenting until it clicks. For the IMPERIAL profile, it must sound British; for FEDERATION, American; for ALLIANCE, a mix of both. Check the `AIPersonality` enum for definitions:
+My LLM implementation via Grok 3 supports cadence and personalities without repeatedly calling the user “commander” or starting responses with “Well, commander” like a ship’s parrot. Instead it uses either player name, or military rank, or honorific derived from the highest military rank, or says 'mate', 'bro', 'dude', 'sys' etc. depending on its mood, selected personality and profile. Those can be swapped by the user on the fly. 
+
+
+How? It’s all in the art of fine-tuning LLM prompts. The magic lies in the `appendBehavior(sb)` method—study it closely. The devil’s in the details. Add cadence and behavior tailored to your LLM, diving into its documentation or experimenting until it clicks. For the IMPERIAL profile, it must sound British; for FEDERATION, American; for ALLIANCE, a mix of both. Check the `AIPersonality` enum for definitions:
 
 ```java
 AIPersonality personality = SystemSession.getInstance().getAIPersonality();
