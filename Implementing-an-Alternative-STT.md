@@ -1,6 +1,6 @@
 # Implementing an Alternative STT: From Clueless to Elite
 
-Welcome, *Clueless* coder! You’re about to craft the ears for the Elite Intel companion app, turning raw audio into crisp commands for *Elite Dangerous*. This guide will rocket you from *Clueless* to *Elite Programmer* with a vibe as slick as a Viper in supercruise. Buckle up, keep it fun, and let’s make that speech-to-text (STT) module hum like a tuned FSD.
+Welcome, *Clueless* coder! You’re about to craft the ears for the Elite Intel companion app, turning raw audio into crisp commands for *Elite Dangerous*. This guide will rocket you from *Clueless* to *Elite Programmer*. Buckle up, keep it fun, and let’s make that speech-to-text (STT) module hum like a tuned FSD.
 
 ---
 
