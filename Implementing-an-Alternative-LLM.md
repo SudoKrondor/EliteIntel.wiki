@@ -4,15 +4,18 @@ Welcome, *Clueless* coder! You’re about to tinker with the Elite Intel core an
 
 ## Before You Begin: Rules for the Clueless
 
-As a *Clueless* programmer stepping into the void, you need to follow the system’s architecture like it’s a galactic nav chart. Your LLM implementation must run its own threads and implement the following interfaces: 
+As a *Clueless* programmer stepping into the void, you need to follow the system’s architecture like it’s a galactic nav chart. Your LLM implementation must run its own threads and implement the following interfaces:
+
 - `AiAnalysisInterface` end point that takes a JsonObject with user input and data to analyze. Returns JsonObject
 - `AIChatInterface` Chat with AI about anything
 - `AiCommandInterface` Entry point in to the LLM, it analyzes user input and sends it to router for handling
-- `AiContextFactory` Creates system prompts for you LLM requests. 
+- `AiContextFactory` Creates system prompts for you LLM requests.
 - `AiQueryInterface` Responsible for handling queries
 - `AIRouterInterface` Routes the commands, queries or chats to appropriate handlers / end points
 
-No constructor dependency injections—none, zilch, zero, nada. 
+No constructor dependency injections—none, zilch, zero, nada.
+
+Implement the local thread start() and stop() for the `AiCommandInterface` The LLM impl will be making web calls. This needs to run separatly from UI, STT and TTS threads.
 
 The `ApiFactory` class will pick up your implementation via your API key format, so keep it simple: `MyLLMImpl.getInstance();`. That’s the entry point, no fancy parameters allowed.
 
@@ -116,7 +119,6 @@ public void handle(JsonObject params, String responseText) {
 
 If `material` is missing, the handler logs, “mining target is not set.” Seeing that? Your LLM’s prompt needs work. Fix it, and you’re on your way to *Professional*!
 
-
 ## Step 4: Queries—Get Chatty
 
 To get to *Professional* level, queries are your next challenge. If the player asks, “Check our cargo, any illegal booze on board?” your LLM classifies it as a **query** and returns:
@@ -132,7 +134,7 @@ To get to *Professional* level, queries are your next challenge. If the player a
 
 The `YourResponseRouter` sends this to `handleQuery`. Two outcomes:
 
-1. **No specific handler**: Falls back to the general convo handler (`GENERAL_CONVERSATION.getAction()`) with follow up = true. 
+1. **No specific handler**: Falls back to the general convo handler (`GENERAL_CONVERSATION.getAction()`) with follow up = true.
 2. **Matching handler**: The `AnalyzeCargoHoldHandler` pulls data from the session:
 
 ```java
@@ -162,37 +164,36 @@ For free-form **chat** responses (no specific `action`), the router sends the `r
 - **Test Like a Madman**: Throw low-confidence inputs, weird phrases, and edge cases at your LLM. It must handle “Open the cargo hatch, uh, like, now!” and support all current and future commands/queries.
 - **Keep It Light**: This is Elite Intel, not a data slog. Keep your code tight and responses snappy, like a Viper dodging plasma accelerators.
 
-
 ## Elite Programmer: The Final Frontier
 
-So, you’ve made it this far… 
+So, you’ve made it this far…
 
-Your commands are firing flawlessly, your chats are vibing, and your queries are answering like a pro. 
-Congratulations, commander—your developer rank is *Professional*! Now, the big one: how do you reach 
+Your commands are firing flawlessly, your chats are vibing, and your queries are answering like a pro.
+Congratulations, commander—your developer rank is *Professional*! Now, the big one: how do you reach
 *Elite*?
 
-My LLM implementation via Grok 3 supports cadence and personalities without repeatedly calling the user 
-“commander” or starting responses with “Well, commander” like a ship’s parrot. Instead, it uses either 
-player name, or military rank, or honorific derived from the highest military rank, or says 'mate', 
-'bro', 'dude', 'sys', etc. depending on its mood, selected personality, and profile. Those can 
-be swapped by the user on the fly. 
+My LLM implementation via Grok 3 supports cadence and personalities without repeatedly calling the user
+“commander” or starting responses with “Well, commander” like a ship’s parrot. Instead, it uses either
+player name, or military rank, or honorific derived from the highest military rank, or says 'mate',
+'bro', 'dude', 'sys', etc. depending on its mood, selected personality, and profile. Those can
+be swapped by the user on the fly.
 
-
-How? It’s all in the art of fine-tuning LLM prompts. The magic lies in the 
+How? It’s all in the art of fine-tuning LLM prompts. The magic lies in the
 `AiContextFactory::generatePlayerInstructions` specifically in the
-`appendBehavior(sb)` part of the method—study it closely. The devil’s in the details. 
-Add cadence and behavior tailored to your LLM, 
-diving into its documentation or experimenting until it clicks. For the IMPERIAL profile, 
-it must sound British; for FEDERATION, American; for ALLIANCE, a mix of both. 
+`appendBehavior(sb)` part of the method—study it closely. The devil’s in the details.
+Add cadence and behavior tailored to your LLM,
+diving into its documentation or experimenting until it clicks. For the IMPERIAL profile,
+it must sound British; for FEDERATION, American; for ALLIANCE, a mix of both.
 Check the `AIPersonality` enum for definitions:
 
 ```java
 AIPersonality personality = SystemSession.getInstance().getAIPersonality();
 ```
 
-Remap it if needed for your LLM. 
+Remap it if needed for your LLM.
 
 Include these instructions in your prompts:
+
 - Spell out numerals in full words (e.g., two hundred eighty-five for 285, twenty-seven for 27).
 - Use gravity units in G, temperature units in Kelvin (provide Celsius conversion), and mass units in metric.
 - Round billions to the nearest million, millions to the nearest two hundred fifty thousand.
