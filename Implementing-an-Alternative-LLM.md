@@ -63,7 +63,7 @@ Let’s say the player says, “Open cargo hatch.” Your LLM needs to classify 
 }
 ```
 
-The `GrokResponseRouter` sees the `type: command` and routes it to the `handleCommand` method, which picks a handler from a map based on the `action` (`cargo_scoop` in this case). That handler runs `handle(params, responseText)`, and boom—the cargo scoop pops open, and the TTS says, “Opening cargo hatch, boss!” Done.
+The `YourResponseRouter` should see the `type: command` and route it to the `handleCommand` method, which picks a handler from a map based on the `action` (`cargo_scoop` in this case). That handler runs `handle(params, responseText)`, and boom—the cargo scoop pops open, and the TTS says, “Opening cargo hatch, boss!” Done.
 
 To make this magic happen, you’ll need to craft a solid prompt for your LLM. Check out the `generatePlayerInstructions` method in the interface contract for inspo. It passes the list of supported commands and queries so your LLM can map the player’s input to the right action. Commands are defined like:
 
