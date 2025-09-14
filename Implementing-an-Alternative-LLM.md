@@ -2,9 +2,33 @@
 
 Yo, you’ve decided to tinker with the Elite Intel core and slot in your own LLM. Respect—that’s some next-level engineering. The AI’s got three main flows to handle: **Command**, **Query**, and **Chat**. Sounds simple, right? Well, let’s crack open the hood and see what’s what.
 
+## Before You begin
+Your code must follow some rules defined by the architecture. Your LLM impl must maintain it’s own threads. Implement the contract from `AiAnalysisInterface`, `AIChatInterface`, `AiCommandInterface`, `AiContextFactory`, `AiQueryInterface` and `AIRouterInterface` interfaces. It must not have any constructor dependency injections as it will be automatically picked up by `ApiFactory` class via your API key format. So your instantiation must be ‘MyLLMImpl.getInstance();’ that’s it. No dependency injection. Do not hard-code handling of commands or queries use `CommandHandlerFactory` and `QueryHandlerFactory` to get registered handlers.
+
+
+```java
+    private static final MyResponseRouter INSTANCE = new MyResponseRouter();
+
+    public static MyResponseRouter getInstance() { // <-- no parameters to passed to invocation
+        return INSTANCE;
+    }
+
+
+    private MyResponseRouter() // <-- no parameters to passed to construcor
+       this.commandHandlers = CommandHandlerFactory.getInstance().registerCommandHandlers();
+       this.queryHandlers = QueryHandlerFactory.getInstance().registerQueryHandlers();
+...
+```
+
+And no, you can not just swap the URL in GrokClient and point my Grok impl to your LLM. That will end in tears. These are the rules.
+
+
+
+
 ## The Big Picture
 
 Here’s the vibe: the player mumbles something into their mic—maybe it’s crystal clear, maybe it’s like they’re gargling void opal. The Speech-to-Text (STT) grabs that audio, turns it into text, and hands it to *your* LLM implementation. Your job? Make that text do something cool, whether it’s popping the cargo hatch or answering a question about illegal booze in the hold. Let’s break it down.
+
 
 ## Step 1: Catch the Player’s Voice
 
