@@ -4,7 +4,17 @@ Welcome, *Clueless* coder! You’re about to tinker with the Elite Intel core an
 
 ## Before You Begin: Rules for the Clueless
 
-As a *Clueless* programmer stepping into the void, you need to follow the system’s architecture like it’s a galactic nav chart. Your LLM implementation must run its own threads and implement the following interfaces: `AiAnalysisInterface`, `AIChatInterface`, `AiCommandInterface`, `AiContextFactory`, `AiQueryInterface`, and `AIRouterInterface`. No constructor dependency injections—none, zilch, nada. The `ApiFactory` class will pick up your implementation via your API key format, so keep it simple: `MyLLMImpl.getInstance();`. That’s the entry point, no fancy parameters allowed.
+As a *Clueless* programmer stepping into the void, you need to follow the system’s architecture like it’s a galactic nav chart. Your LLM implementation must run its own threads and implement the following interfaces: 
+- `AiAnalysisInterface` end point that takes a JsonObject with user input and data to analyze. Returns JsonObject
+- `AIChatInterface` Chat with AI about anything
+- `AiCommandInterface` Entry point in to the LLM, it analyzes user input and sends it to router for handling
+- `AiContextFactory` Creates system prompts for you LLM requests. 
+- `AiQueryInterface` Responsible for handling queries
+- `AIRouterInterface` Routes the commands, queries or chats to appropriate handlers / end points
+
+No constructor dependency injections—none, zilch, zero, nada. 
+
+The `ApiFactory` class will pick up your implementation via your API key format, so keep it simple: `MyLLMImpl.getInstance();`. That’s the entry point, no fancy parameters allowed.
 
 Don’t hard-code command or query handling either. Use `CommandHandlerFactory` and `QueryHandlerFactory` to fetch registered handlers dynamically. Here’s how it looks:
 
