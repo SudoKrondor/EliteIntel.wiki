@@ -1,4 +1,4 @@
-# Implementing an Alternative LLM: Hack the Brain, Commander!
+# Implementing an Alternative LLM: (From Clueless to Elite)
 
 Welcome, *Clueless* coder! You’re about to tinker with the Elite Intel core and slot in your own LLM leveling up to *Elite* in the process. This is no small feat—strap in and let’s make that AI sing. The system’s got three main flows to handle: **Command**, **Query**, and **Chat**. Sounds like a breeze? Let’s pop the canopy and dive in.
 
