@@ -44,7 +44,7 @@ will now take 1.2 seconds round trip (and cost more credits or tokens as a resul
 text into audio. Though command handling and audio response run in parallel, the audio response will be delayed by the TTS processing time.
 
 
-- Bottom line? Profesisonal will get you fast responses but will not chat much. Rogue will entertain you with quips and sarcasm at the cost of speed. (and your credits) 
+- Bottom line? Professional will get you fast responses but will not chat much. Rogue will entertain you with quips and sarcasm at the cost of speed. (and your credits) 
 
 ## Pro Tips for Customization
 
