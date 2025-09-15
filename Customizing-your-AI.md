@@ -34,6 +34,18 @@ Here’s where Elite Intel gets spicy. You’ve got four personalities to choose
 
 By default, you start in Professional, but you can swap anytime by saying “change personality to [Professional/Friendly/Unhinged/Rogue].” Try “change personality to Rogue” and brace yourself for some cheeky banter.
 
+The personality also affects the speed of the response or availability of chat mode. For example: Professional personality
+has LLM temperature (creativity) set to 0.1. This means LLM does not ponder much and is not very creative in response. It will answer dry and concise.
+Average reponse time for a command like `deploy_landing_gear` will be 750ms a round trip on a reasonable connection.
+With low-temperature setting it is hardly creative to chat. So... no chat...
+On the other hand, in Rogue personality the LLM temperature is cranked up to 1.0, which makes it much more creative in its responses. That also means it will be 
+a bit slower to respond. (it will need time to think how to insult you). The command such as `deploy_landing_gear` 
+will now take 1.2 seconds round trip (and cost more credits or tokens as a result). The loner the text response the longer it will take for the TTS to convert that 
+text into audio. Though command handling and audio response run in parallel, the audio response will be delayed by the TTS processing time.
+
+
+- Bottom line? Profesisonal will get you fast responses but will not chat much. Rogue will entertain you with quips and sarcasm at the cost of speed. (and your credits) 
+
 ## Pro Tips for Customization
 
 Experiment with combos! Want a proper Imperial vibe? Go Imperial profile, Betty’s voice, and Professional personality. Feeling like a Federation rebel? Federation profile, Jake’s voice, and Unhinged personality. Mix and match till it feels right. The AI’s built to roll with your style, but it’s still your co-pilot, not the one flying the ship. Keep those controls tight, and have fun messing around with the settings. Got a wild combo or a bug to report? Hit me up, and let’s keep this app soaring. o7, commander.
