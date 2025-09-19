@@ -27,7 +27,7 @@ Once the app’s running, you’ll see a clean, no-nonsense UI with:
 - Three more checkboxes: “Show Detailed Log,” “Toggle Streaming Mode,” and “Privacy Mode.”
 - A readout screen for logs.
 
-Those three fields? They’re for your **API keys**—one for xAI (the AI brain) and two for Google Cloud (Speech-to-Text and Text-to-Speech). Let’s grab those keys. Yeah, these cloud services cost a bit. I ran this app like a madman for a month, 14 hours a day, and my bill was just under $30. That’s less than a fancy burger where I’m at. You’ll probably spend less, and it’s worth it for the galactic vibes.
+Those three fields? They’re for your **API keys**—one for xAI or OpenAI (the AI brain) and two for Google Cloud (Speech-to-Text and Text-to-Speech). Let’s grab those keys. Yeah, these cloud services cost a bit. I ran this app like a madman for a month, 14 hours a day, and my bill was just under $30. That’s less than a fancy burger where I’m at. You’ll probably spend less, and it’s worth it for the galactic vibes.
 
 ### Choice A) Getting Your xAI API Key
 To hook up Elite Intel with xAI brainpower, you need an xAI API key. Here’s how:
@@ -38,6 +38,14 @@ To hook up Elite Intel with xAI brainpower, you need an xAI API key. Here’s ho
 5. Copy that key and paste it into the **LLM** field in the app’s UI.
 6. Check the “lock” box next to it to keep it safe.
 
+### Choice B) Getting Your OpenAI API Key
+Alternatively, you can use OpenAI for the AI brainpower. Here’s how to set it up:
+1. Go to **https://platform.openai.com/**. 👉[OpenAI Platform](https://platform.openai.com/)👈
+2. Sign up or log in to your OpenAI account.
+3. Navigate to the API section and generate a new API key.
+4. Ensure your account is authorized to use the **gpt-4.1-mini** model.
+5. Copy the key and paste it into the **LLM** field in the app’s UI.
+6. Check the “lock” box next to it to secure it.
 
 ### Getting Your Google STT and TTS Keys
 For voice magic (Speech-to-Text and Text-to-Speech), you need Google Cloud key. One key can work for both. Here’s the deal:
@@ -48,7 +56,6 @@ For voice magic (Speech-to-Text and Text-to-Speech), you need Google Cloud key. 
 5. Go to the “Credentials” section, create an API key, and copy it.
 6. Paste the key into the **Speech to Text** and **Text to Speech** fields in the app’s UI.
 7. Check the “lock” boxes to secure them.
-
 
 ## Step 3: Configure the System Tab
 
