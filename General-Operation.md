@@ -23,7 +23,7 @@ Elite Intel’s data analysis shines when you ask for information. It pulls from
 - **Missions**: For pirate massacre missions, ask, “How many kills left?” or “What’s the potential profit?” The AI tracks your progress and bounties collected.
 - **Carrier Stats**: Query your carrier’s status, like, “Use reserve balance, How long can we run the carrier with 31 million credits per week?”. AI does not know which balance is used to pay for the carrier. You have to tell it which one to use in calculation. Or “Check our tritium supply, how far can we jump with 80 tons of fuel per 500 light-year jump?” Specific questions yield precise answers; vague ones like “How’s the carrier doing?” get general summaries (e.g., credits and fuel levels).
 
-You can also tap into Grok’s general knowledge for non-game queries. Ask anything—it’s not just about Elite Dangerous.
+You can also tap into AI's general knowledge for non-game queries. Ask anything—it’s not just about Elite Dangerous.
 
 ## Chats and Idle Conversations
 

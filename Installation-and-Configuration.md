@@ -27,16 +27,27 @@ Once the app’s running, you’ll see a clean, no-nonsense UI with:
 - Three more checkboxes: “Show Detailed Log,” “Toggle Streaming Mode,” and “Privacy Mode.”
 - A readout screen for logs.
 
-Those three fields? They’re for your **API keys**—one for Grok (the AI brain) and two for Google Cloud (Speech-to-Text and Text-to-Speech). Let’s grab those keys. Yeah, these cloud services cost a bit. I ran this app like a madman for a month, 14 hours a day, and my bill was just under $30. That’s less than a fancy burger where I’m at. You’ll probably spend less, and it’s worth it for the galactic vibes.
+Those three fields? They’re for your **API keys**—one for either Open AI, or xAI (the AI brain) and two for Google Cloud (Speech-to-Text and Text-to-Speech). Let’s grab those keys. Yeah, these cloud services cost a bit. I ran this app like a madman for a month, 14 hours a day, and my bill was just under $30. That’s less than a fancy burger where I’m at. You’ll probably spend less, and it’s worth it for the galactic vibes.
 
-### Getting Your Grok API Key
-To hook up Elite Intel with Grok’s brainpower, you need an xAI API key. Here’s how:
+### Choice A) Getting Your xAI API Key
+To hook up Elite Intel with xAI brainpower, you need an xAI API key. Here’s how:
 1. Head to **https://x.ai/api**. 👉[xAI Console](https://console.x.ai/)👈
 2. Sign up or log in to your xAI account.
 3. Navigate to the API section and generate a new API key.
 4. Add tokens to your account. ($50 worth of tokens will last you for a nice long time)
 5. Copy that key and paste it into the **LLM** field in the app’s UI.
 6. Check the “lock” box next to it to keep it safe.
+
+
+### Choice B) Getting Your OpenAI API Key
+To hook up Elite Intel with OpenAI brainpower, you need an OpenAI API key. Here’s how:
+1. Head to **https://platform.openai.com/** 👉[OpenAI Console](https://platform.openai.com/account/api-keys)👈
+2. Sign up or log in to your OpenAI account.
+3. Navigate to the API Keys section and generate a new API key.
+4. Add a payment method or credits to your account. (OpenAI offers pay-as-you-go pricing, and even a small balance will last quite a while depending on usage.)
+5. Copy that key and paste it into the **LLM** field in the app’s UI.
+6. Check the “lock” box next to it to keep it safe.
+
 
 ### Getting Your Google STT and TTS Keys
 For voice magic (Speech-to-Text and Text-to-Speech), you need Google Cloud key. One key can work for both. Here’s the deal:
