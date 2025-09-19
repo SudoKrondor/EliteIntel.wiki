@@ -172,7 +172,7 @@ Your commands are firing flawlessly, your chats are vibing, and your queries are
 Congratulations, commander—your developer rank is *Professional*! Now, the big one: how do you reach
 *Elite*?
 
-My LLM implementation via Open AI and/or xAI supports cadence and personalities without repeatedly calling the user
+My LLM implementation via xAI supports cadence and personalities without repeatedly calling the user
 “commander” or starting responses with “Well, commander” like a ship’s parrot. Instead, it uses either
 player name, or military rank, or honorific derived from the highest military rank, or says 'mate',
 'bro', 'dude', 'sys', etc. depending on its mood, selected personality, and profile. Those can
