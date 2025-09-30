@@ -24,7 +24,7 @@ Found a planet with promising bio signals? Time to get up close and personal. He
 
 Left a planet to check out another? You can always come back. If you’ve got one last Fungoida sample to collect, EI’s got you covered:
 
-- **Orbital Navigation**: As you approach the planet, ask EI for navigation. It’ll guide you from orbit, directing you to the Glide Zone (roughly a 300–400 km diameter around the target coordinates). EI provides bearing and distance to the threshold, not the ground target.
+- **Orbital Navigation**: As you approach the planet, ask EI for navigation. It’ll guide you from orbit, directing you to the Glide Zone (roughly a 300–400 km diameter around the target coordinates). EI provides bearing and distance to the threshold, not the ground target. If you are skilled at flying on instruments, you can land there even in the pitch black.
 - **Glide Assistance**: Once you hit the Glide Zone, EI prompts you to initiate glide, suggesting a safe descent angle (never steeper than -35 degrees). If you’re too close for a safe glide, it’ll nudge you to reposition. After gliding to normal space, EI guides you to within 1 km of the target, where you can pick a landing spot.
 - **Surface Navigation**: Back in your SRV, EI’s navigation kicks in again, guiding you to within 25 meters of the target coordinates. Time to scan and cash in!
 
