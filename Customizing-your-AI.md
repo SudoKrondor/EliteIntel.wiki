@@ -29,7 +29,7 @@ Here’s where Elite Intel gets spicy. You’ve got four personalities to choose
 
 - **Professional**: Straight-laced, no-nonsense military vibes. This AI’s all business—dry facts, no chit-chat, no slang. It’s like flying with a drill sergeant who lives for the mission.
 - **Friendly**: Your old space pal. This mode loves to chat about anything—game stuff, sure, but also what’s the best Pink Floyd album (Dark Side, obviously), whether monkeys are cool, or how Elite’s fake science stacks up to the real deal. Ask away; it’s game for anything.
-- **Unhinged**: Cranks the dial to 11. xAI think Grok 3 with a bit of sass and occasional sarcasm. It’s not as wild as Grok 4 (we’re keeping it chill), but it’ll throw quips and keep you on your toes.
+- **Unhinged**: Cranks the dial to 11. xAI think Grok 4 with a bit of sass and occasional sarcasm. It’s not as wild as Grok 4 (we’re keeping it chill), but it’ll throw quips and keep you on your toes.
 - **Rogue**: Oh, mate, this one’s not for family game night. Rogue mode’s got attitude and might drop lines that’d make your parents blush. Keep the kids out of earshot.
 
 By default, you start in Professional, but you can swap anytime by saying “change personality to [Professional/Friendly/Unhinged/Rogue].” Try “change personality to Rogue” and brace yourself for some cheeky banter.

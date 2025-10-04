@@ -8,7 +8,7 @@ Picture this: you’ve just dropped out of hyperspace into a star system so fres
 
 - **Undiscovered Systems**: As soon as you exit hyperspace, EI checks if the system is uncharted. If no one’s been here before and discovery announcements are enabled, it’ll give you a heads-up: “Congrats, you’re the first! Let’s make history.”
 - **Toggle Announcements**: Want to control the chatter? Just say, “Discovery announcements ON” or “Discovery announcements OFF” to toggle automated exploration announcements. Perfect for when you want silence to soak in the cosmic vibes or need those alerts back on for the thrill of discovery.
-- **FSS Scanning**: Fly a safe distance from the parent star, then say something like, “Open FSS and give us a good scan.” As long as “FSS” and “Scan” are in your command, EI will fire up the Full Spectrum Scanner and run a preliminary sweep. Now it’s your turn to play the explorer mini-game—hunt for planets, moons, and signals like a galactic detective.
+- **FSS Scanning**: Fly a safe distance from the parent star, then say something like, “Open FSS and give us a good scan.” As long as “FSS” and “Scan” are in your command, EI will fire up the Filtered Spectrum Scanner and run a preliminary sweep. Now it’s your turn to play the explorer mini-game—hunt for planets, moons, and signals like a galactic detective.
 - **Post-Scan Analysis**: Once you’ve identified all bodies in the system, EI crunches the data. Ask it, “Which planets have bio signals?” or “Any juicy geological sites?” EI will summarize the best worlds to visit, like a travel agent for extraterrestrial hotspots. For example, it might point out a planet with seven bio species and another with six, so you can prioritize your adventure.
 
 ## Surface Exploration Made Easy

@@ -4,7 +4,7 @@ Elite Intel is designed to be intuitive, but understanding a few key concepts wi
 
 ## Game Controls and Commands
 
-Elite Intel is your data analyst and occasional ship operator, handling tasks like deploying landing gear, heat sinks, hardpoints, toggling supercruise, initiating hyperspace jumps, opening cargo scoops, displaying maps, activating the Full Spectrum Scanner (FSS), switching between combat and analysis modes, opening UI panels, playing GalNet news, or issuing commands to deployed fighters. It can’t fire weapons, operate your game controller, HOTAS, or mouse — only keyboard-mapped controls are accessible.
+Elite Intel is your data analyst and occasional ship operator, handling tasks like deploying landing gear, heat sinks, hardpoints, toggling supercruise, initiating hyperspace jumps, opening cargo scoops, displaying maps, activating the Filtered Spectrum Scanner (FSS), switching between combat and analysis modes, opening UI panels, playing GalNet news, or issuing commands to deployed fighters. It can’t fire weapons, operate your game controller, HOTAS, or mouse — only keyboard-mapped controls are accessible.
 
 Be direct for best results. Say “deploy landing gear,” and it’s done. Vague requests like “prepare for landing” might work (70% chance it drops the gear), but could just prompt a verbal “Preparing for landing” without action. The AI interprets intent, so clarity is key.
 
