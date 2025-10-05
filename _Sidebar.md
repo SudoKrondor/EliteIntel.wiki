@@ -1,0 +1,10 @@
+* [Users](#)
+    * [Installation](/users/Installation-and-Configuration.md)
+    * [Customize you AI](/users/Customizing-your-AI.md)
+    * [Discovery AI Assistance](/users/Discovery-Assistance.md)
+    * [General Operation](/users/General-Operation.md)
+* [Developers](#)
+    * [Implementing an Alternative LLM](/devs/Implementing-an-Alternative-LLM.md)
+    * [Implementing an Alternative STT](/devs/Implementing-an-Alternative-STT.md)
+    * [Implementing an Alternative TTS](/devs/Implementing-an-Alternative-TTS.md)
+    
