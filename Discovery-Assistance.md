@@ -31,7 +31,7 @@ Left a planet or even the star system to check out another? You can always come 
 
 ## Navigating by Coordinates
 
-Got specific coordinates from a previous scan or a hot tip? Just tell EI, “Navigate to 123.456 latitude and -43.87 longitude.” Whether you’re in orbital cruise or on the surface, EI’s navigation will kick in and get you there.
+Got specific coordinates from a previous scan or a hot tip? Just tell EI, “Navigate to 23.456 latitude and -43.87 longitude.” Whether you’re in orbital cruise or on the surface, EI’s navigation will kick in and get you there.
 
 ## System-Wide Insights
 
