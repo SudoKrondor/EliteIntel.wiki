@@ -4,6 +4,7 @@
     * ### [Customize you AI](Customizing-your-AI)
     * ### [Discovery AI Assistance](Discovery-Assistance)
     * ### [Navigation Assistance](Navigation-Assistance)
+    * ### [Pirate Missions](Pirate-Massacre-Mission-Tracking)
 * ## [Developers](#)
     * ### [Implement an Alternative LLM](Implementing-an-Alternative-LLM)
     * ### [Implement an Alternative STT](Implementing-an-Alternative-STT)
