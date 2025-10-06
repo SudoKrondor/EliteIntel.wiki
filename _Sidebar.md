@@ -1,5 +1,5 @@
 * ## [Users](#)
-    * ### [Installation](https://github.com/stone-alex/EliteIntel/wiki/Installation-and-Configuration)
+    * ### [Installation](Installation-and-Configuration)
     * ### [Customize you AI](https://github.com/stone-alex/EliteIntel/wiki/Customizing-your-AI)
     * ### [Discovery AI Assistance](https://github.com/stone-alex/EliteIntel/wiki/Discovery-Assistance)
     * ### [General Operation](https://github.com/stone-alex/EliteIntel/wiki/General-Operation)
