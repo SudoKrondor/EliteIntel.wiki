@@ -40,7 +40,7 @@ Chasing bio samples like Fungoida in some gnarly mountain range? EI’s got a ga
 
 1. **Tag ‘Em**: Fly low and slow over the terrain, spot those bio colonies (like that sneaky Fungoida). Get super close and zap it with your Composition Analyzer for a Codex Entry. This logs your ship’s coords in EI (so stay tight to the sample) and might score you 50k credits. Keep tagging all the species you spot.
 2. **Park It**: Find a landing spot, ideally within 2 km (fingers crossed). No luck? You’re in for an SRV road trip, but EI’s got you.
-3. **Hunt ‘Em Down**: Say, “Navigate to nearest codex entry” or “Navigate to next bio sample.” EI takes you to the closest tagged spot. Scan a sample (say, Frutexa), and EI knows you’re hunting that type. Next time you say “next bio sample,” it’ll stick to Frutexa if you tagged more.
+3. **Hunt ‘Em Down**: Say, “Navigate to nearest codex entry” or “Navigate to next bio sample.” EI takes you to the closest tagged spot. Scan a sample (say, Frutexa), and EI knows you’re hunting that type. Next time you say “Navigate to next bio sample,” it’ll stick to Frutexa if you tagged more.
 4. **Keep Going**: Repeat ‘til you’ve bagged all your scans. EI’s voice keeps you on track, even if you’re SRV-ing across half the planet.
 
 **Heads-Up**: EI uses the coords from your Codex tags, so get cozy with the samples when you scan. More tags = more options for EI to guide you.
