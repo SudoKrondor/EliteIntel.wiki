@@ -6,6 +6,7 @@
     * ### [Navigation](Navigation-Assistance)
     * ### [Pirate Missions](Pirate-Massacre-Mission-Tracking)
     * ### [Commodity Searching](Commodity-Searching)
+    * ### [System-Commands](Obscure-System-Commands)
 * ## [Developers](#)
     * ### [Implement an Alternative LLM](Implementing-an-Alternative-LLM)
     * ### [Implement an Alternative STT](Implementing-an-Alternative-STT)
