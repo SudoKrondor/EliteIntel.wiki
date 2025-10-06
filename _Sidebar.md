@@ -4,7 +4,7 @@
     * ### [Discovery AI Assistance](Discovery-Assistance)
     * ### [General Operation](General-Operation)
 * ## [Developers](#)
-    * ### [Implementing an Alternative LLM](Implementing-an-Alternative-LLM)
-    * ### [Implementing an Alternative STT](Implementing-an-Alternative-STT)
-    * ### [Implementing an Alternative TTS](Implementing-an-Alternative-STT)
+    * ### [Implement an Alternative LLM](Implementing-an-Alternative-LLM)
+    * ### [Implement an Alternative STT](Implementing-an-Alternative-STT)
+    * ### [Implement an Alternative TTS](Implementing-an-Alternative-STT)
     
