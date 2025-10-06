@@ -3,6 +3,7 @@
     * ### [General Operation](General-Operation)
     * ### [Customize you AI](Customizing-your-AI)
     * ### [Discovery AI Assistance](Discovery-Assistance)
+    * ### [Navigation Assistance](Navigation-Assistance)
 * ## [Developers](#)
     * ### [Implement an Alternative LLM](Implementing-an-Alternative-LLM)
     * ### [Implement an Alternative STT](Implementing-an-Alternative-STT)
