@@ -8,11 +8,6 @@ Elite Intel is your data analyst and occasional ship operator, handling tasks li
 
 Be direct for best results. Say “deploy landing gear,” and it’s done. Vague requests like “prepare for landing” might work (70% chance it drops the gear), but could just prompt a verbal “Preparing for landing” without action. The AI interprets intent, so clarity is key.
 
-### Pro Tips for Controls
-- **FTL Bindings**: Elite Dangerous has three FTL-related bindings: Toggle FSD (which takes you in and out of supercruise or jumps to hyperspace), Supercruise, and Hyperspace. You can assign just Toggle FSD to a key, but for smoother AI interaction, set keys for all three. The AI can distinguish between “enter/exit supercruise” and “transition to hyperspace”.
-- **Speed Controls**: The game uses throttle settings at 0%, 25%, 50%, 75%, and 100%. AI interpret your meaning. Say “stop here” for 0%, “go slow” or “slow speed” for 25%, “half speed” for 50%, or “full throttle” for 100%. For 75%, you could say “throttle three quarters” or “optimal speed.” In supercruise, 75% acts like cruise control, auto-adjusting as you approach your destination (e.g., a station). Note: The AI can’t activate Supercruise Assist, as it requires reading in-game memory, which violates the game’s Terms of Service (TOS).
-- **Ship vs. SRV**: To avoid confusion, set throttle stages, panel shortcuts, cargo scoop, and HUD mode toggle to the same keys for both your ship and SRV. The AI can’t reliably detect whether you’re in a ship or SRV without in-game memory access (prohibited by TOS). If controls differ, you’ll need to specify “I’m in the SRV” when issuing commands, or the AI might misinterpret. If you turn off Elite Intel while in a ship, switch to an SRV, then turn it back on, it won’t know your vehicle state.
-
 ## Queries
 
 Elite Intel’s data analysis shines when you ask for information. It pulls from in-game journal files, EDSM, and its own session data (e.g., FSS scans). Be specific for detailed answers, or keep it broad for summaries.
