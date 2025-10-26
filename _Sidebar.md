@@ -1,5 +1,7 @@
-* ## [Users](#)
+* ## [About](#)
+    * ### [Privacy Policy](Privacy)
     * ### [Installation](Installation-and-Configuration)
+* ## [Users](#)
     * ### [General Operation](General-Operation)
     * ### [Customize you AI](Customizing-your-AI)
     * ### [Discovery](Discovery-Assistance)
