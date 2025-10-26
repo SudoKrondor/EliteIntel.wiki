@@ -1,12 +1,20 @@
 # EliteIntel Privacy Policy
-Hey there, Commander! Welcome to EliteIntel, your trusty sidekick for navigating the wilds of Elite Dangerous. We’re all about making your galactic adventures smoother, and we take your privacy as seriously as a Thargoid invasion. This policy explains what data we handle, how we use it, and what it means for you—all in plain English (or, well, plain Basic). No legal jargon, just the facts, like a good nav beacon.
+Hey there, Commander! Welcome to EliteIntel, your sidekick for navigating the wilds of Elite Dangerous. 
+We’re all about making your galactic adventures smoother, and we take your privacy as seriously as a 
+Thargoid invasion. This policy explains what data we handle, how we use it, and what it means for 
+you—all in plain English (or, well, plain Basic). No legal jargon, just the facts, like a good nav beacon.
 *Last Updated: October 25, 2025*
 
 # What’s This All About?
-EliteIntel is an open-source app (check out our code here on GitHub) that helps you get the most out of Elite Dangerous. To do that, we use some fancy tech like speech-to-text (STT), text-to-speech (TTS), and large language models (LLM) to process game data and give you helpful insights. But don’t worry—we’re not scooping up your data to sell to the highest bidder at Hutton Orbital. Here’s the lowdown on what we do with your info.
+EliteIntel is an open-source app (check out our code here on GitHub) that helps you get the most out of 
+Elite Dangerous. To do that, we use some fancy tech like speech-to-text (STT), text-to-speech (TTS), and 
+large language models (LLM) to process game data and give you helpful insights. But don’t worry—we’re not 
+scooping up your data to sell to the highest bidder at Hutton Orbital. Here’s the lowdown on what we do 
+with your info.
 
 # What Data Do We Handle?
-We don’t collect personal info like your name, address, or favorite station to grab a Lavian Brandy. Here’s what EliteIntel does deal with:
+We don’t collect personal info like your name, address, or favorite station to grab a Lavian Brandy.
+## Here’s what EliteIntel does deal with:
 - *API Keys:* To talk to our STT, TTS, and LLM services, we use API keys stored in a system.conf file on your device. These keys are like access codes to the galaxy’s best tech, and we only send them in request headers to the services (Google for STT/TTS, OpenAI or xAI for LLM).
 
 - *Audio Data (STT):* When you use voice commands, your audio gets sent to Google’s Speech-to-Text service to turn it into text. We don’t store or mess with this audio ourselves—it goes straight to Google and follows their Privacy Policy (more on that below).
