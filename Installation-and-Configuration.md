@@ -10,11 +10,28 @@ This app runs on **Java**, that trusty platform Oracle keeps churning out. Stick
 👉[Download Java Here](https://www.oracle.com/java/technologies/downloads/)👈
 
 To make sure it’s good to go:
+## Windows 🪟
 1. Hold **Windows Key + R** to pop open the Run box.
 2. Type `cmd` and hit Enter to open the command line.
 3. Type `java -version` and press Enter. You should see something like `java 21.0.7 2025-04-15 LTS`. If not, double-check your install.
+4. To run the app double-tap the run.bat.
 
-(🐧If you are on Linux - Use the source, Luke!🐧)
+## Linux 🐧
+1. Install Java 21 or newer. 
+2. Create sim links for the journal and bindings directory:
+
+    `ln -s ed-bindings -> '~/snap/steam/common/.local/share/Steam/steamapps/common/Elite Dangerous/Products/elite-dangerous-odyssey-64/ControlSchemes/'`
+
+   and
+
+    `ln -s jounral -> '~/snap/steam/common/.local/share/Steam/steamapps/compatdata/359320/pfx/drive_c/users/steamuser/Saved Games/Frontier Developments/Elite Dangerous/'`
+
+    **NOTE: Double check the paths above. Your Steam install path may be different.**
+    
+
+3. Type `java -version` and press Enter. You should see something like `java 21.0.7 2025-04-15 LTS`. If not, double-check your install.
+4. To run the app, run `java -jar elite_intel.jar` in terminal.
+
 
 Got Java? Sweet. Now unzip the app package from my GitHub into any folder you like. You’ll spot a `run.bat` file—double-click that bad boy to fire things up. Windows might ask if the app can talk to the network. Say yes, or it won’t connect to the cloud services and you’ll be flying solo. Alternatively, you can double-click `elite_intel.jar`, and on some setups, that’ll work too. But `run.bat` is the surefire way to get the engines roaring.
 
@@ -29,7 +46,18 @@ Once the app’s running, you’ll see a clean, no-nonsense UI with:
 
 Those three fields? They’re for your **API keys**—one for xAI or OpenAI (the AI brain) and two for Google Cloud (Speech-to-Text and Text-to-Speech). Let’s grab those keys. Yeah, these cloud services cost a bit. I ran this app like a madman for a month, 14 hours a day, and my bill was just under $30. That’s less than a fancy burger where I’m at. You’ll probably spend less, and it’s worth it for the galactic vibes.
 
-### Choice A) Getting Your xAI API Key
+
+### Choice A) Getting Your OpenAI API Key -recommended-
+Alternatively, you can use OpenAI for the AI brainpower. Here’s how to set it up:
+1. Go to **https://platform.openai.com/**. 👉[OpenAI Platform](https://platform.openai.com/)👈
+2. Sign up or log in to your OpenAI account.
+3. Navigate to the API section and generate a new API key.
+4. Ensure your account is authorized to use the **gpt-4.1-mini** model.
+5. Copy the key and paste it into the **LLM** field in the app’s UI.
+6. Check the “lock” box next to it to secure it.
+
+
+### Choice B) Getting Your xAI API Key -experimental-
 To hook up Elite Intel with xAI brainpower, you need an xAI API key. Here’s how:
 1. Head to **https://x.ai/api**. 👉[xAI Console](https://console.x.ai/)👈
 2. Sign up or log in to your xAI account.
@@ -38,14 +66,6 @@ To hook up Elite Intel with xAI brainpower, you need an xAI API key. Here’s ho
 5. Copy that key and paste it into the **LLM** field in the app’s UI.
 6. Check the “lock” box next to it to keep it safe.
 
-### Choice B) Getting Your OpenAI API Key
-Alternatively, you can use OpenAI for the AI brainpower. Here’s how to set it up:
-1. Go to **https://platform.openai.com/**. 👉[OpenAI Platform](https://platform.openai.com/)👈
-2. Sign up or log in to your OpenAI account.
-3. Navigate to the API section and generate a new API key.
-4. Ensure your account is authorized to use the **gpt-4.1-mini** model.
-5. Copy the key and paste it into the **LLM** field in the app’s UI.
-6. Check the “lock” box next to it to secure it.
 
 ### Getting Your Google STT and TTS Keys
 For voice magic (Speech-to-Text and Text-to-Speech), you need Google Cloud key. One key can work for both. Here’s the deal:
@@ -73,6 +93,8 @@ The **Player** tab’s where you make this app *yours*. Five fields and a button
 - **Title**: Optional. Toss in your squadron title, and the AI might use it for some extra flair. No title? Leave it blank.
 - **Session Theme**: A quick 120-character-or-less vibe check for your session. Think “bounty hunters,” “explorers,” “merchants,” or “bloody pirates.” Keep it short and spicy.
 - **Journal and Bindings Directories**: The app auto-finds your game’s journal and bindings files 99.9% of the time. If you’ve got some weird custom setup, point to the right folders here.
+- 🐧 On Linux select the linked directories in the previous step.
+- **Save Configuration**: Saves your settings.
 
 ## Step 5: Fire It Up
 
