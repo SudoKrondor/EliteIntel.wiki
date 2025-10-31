@@ -11,7 +11,7 @@ This app runs on **Java**, that trusty platform Oracle keeps churning out. Stick
 
 To make sure it’s good to go:
 ## Windows 🪟
-1. Hold **Windows Key + R** to pop open the Run box.
+1. Hold **Windows Key + R** to pop open the Ru[Commodity-Searching.md](Commodity-Searching.md)n box.
 2. Type `cmd` and hit Enter to open the command line.
 3. Type `java -version` and press Enter. You should see something like `java 21.0.7 2025-04-15 LTS`. If not, double-check your install.
 4. To run the app double-tap the run.bat.
@@ -24,7 +24,7 @@ To make sure it’s good to go:
 
    and
 
-    `ln -s jounral -> '~/snap/steam/common/.local/share/Steam/steamapps/compatdata/359320/pfx/drive_c/users/steamuser/Saved Games/Frontier Developments/Elite Dangerous/'`
+    `ln -s journal -> '~/snap/steam/common/.local/share/Steam/steamapps/compatdata/359320/pfx/drive_c/users/steamuser/Saved Games/Frontier Developments/Elite Dangerous/'`
 
     **NOTE: Double check the paths above. Your Steam install path may be different.**
     
