@@ -24,16 +24,24 @@ To make sure it’s good to go:
 
    and
 
-    `ln -s journal -> '~/snap/steam/common/.local/share/Steam/steamapps/compatdata/359320/pfx/drive_c/users/steamuser/Saved Games/Frontier Developments/Elite Dangerous/'`
+    `ln -s ed-journal -> '~/snap/steam/common/.local/share/Steam/steamapps/compatdata/359320/pfx/drive_c/users/steamuser/Saved Games/Frontier Developments/Elite Dangerous/'`
 
-    **NOTE: Double check the paths above. Your Steam install path may be different.**
-    
+    **NOTE: Double check the paths above. Your Steam install path may be different.** To find exactl path do something like:
+    `find . -type f -name "*Journal*.log"` this will print out path to the journal files.
+    `find . -type f -name "T16000MHOTAS.binds"` this will print out path to where the control bindings are. 
 
-3. Type `java -version` and press Enter. You should see something like `java 21.0.7 2025-04-15 LTS`. If not, double-check your install.
-4. To run the app, run `java -jar elite_intel.jar` in terminal.
+---
+Got Java? Sweet. Now unzip the app package from my GitHub into any folder you like. 
+
+On Linux To run the app, run `java -jar elite_intel.jar` in terminal.
+
+If you are on Windows - spot a `run.bat` file—double-click that bad boy to fire things up. 
+Windows might ask if the app can talk to the network. Say yes, or it won’t connect to the 
+cloud services and you’ll be flying solo. Alternatively, you can double-click `elite_intel.jar`, 
+and on some setups, that’ll work too. But `run.bat` is the surefire way to get the engines roaring.
 
 
-Got Java? Sweet. Now unzip the app package from my GitHub into any folder you like. You’ll spot a `run.bat` file—double-click that bad boy to fire things up. Windows might ask if the app can talk to the network. Say yes, or it won’t connect to the cloud services and you’ll be flying solo. Alternatively, you can double-click `elite_intel.jar`, and on some setups, that’ll work too. But `run.bat` is the surefire way to get the engines roaring.
+
 
 ## Step 2: Meet the UI
 
@@ -93,7 +101,8 @@ The **Player** tab’s where you make this app *yours*. Five fields and a button
 - **Title**: Optional. Toss in your squadron title, and the AI might use it for some extra flair. No title? Leave it blank.
 - **Session Theme**: A quick 120-character-or-less vibe check for your session. Think “bounty hunters,” “explorers,” “merchants,” or “bloody pirates.” Keep it short and spicy.
 - **Journal and Bindings Directories**: The app auto-finds your game’s journal and bindings files 99.9% of the time. If you’ve got some weird custom setup, point to the right folders here.
-- 🐧 On Linux select the linked directories in the previous step.
+- 🐧 On Linux select the linked directories in the previous step, or edit the paths in the player.conf file:
+ ``bindings_dir=/home/USER NAME/Games/ed-bindings`` and ``journal_dir=/home/USER NAME/Games/ed-journal``
 - **Save Configuration**: Saves your settings.
 
 ## Step 5: Fire It Up
