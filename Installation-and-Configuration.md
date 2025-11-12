@@ -15,7 +15,8 @@ To make sure it’s good to go:
 2. Type `cmd` and hit Enter to open the command line.
 3. Type `java -version` and press Enter. You should see something like `java 21.0.7 2025-04-15 LTS`. If not, double-check your install.
 4. To run the app double-tap the run.bat.
-
+5. DONE
+---
 ## Linux 🐧
 1. Install Java 21 or newer. 
 2. Create sim links for the journal and bindings directory:
@@ -30,12 +31,14 @@ To make sure it’s good to go:
     `find . -type f -name "*Journal*.log"` this will print out path to the journal files.
     `find . -type f -name "T16000MHOTAS.binds"` this will print out path to where the control bindings are. 
 
+
+3. Got Java in your path? Sweet. Now unzip the app package from my GitHub into any folder you like. 
+
+4. Run `java -jar elite_intel.jar` in terminal.
+5. DONE
+
 ---
-Got Java in your path? Sweet. Now unzip the app package from my GitHub into any folder you like. 
-
-Run `java -jar elite_intel.jar` in terminal.
-
-----
+## 4 Chads 💪
 If you want to build the latest from source:
 ```shell
 # Clone the repo and build the app
@@ -58,7 +61,7 @@ java -jar app-shadow/lib/elite_intel.jar
 # └── system.conf
 
 ```
-
+NOTE: Building from source requires Java 21, Gradle 9 or better and Gradle Wrapper 8.7 or better.
 
 
 
