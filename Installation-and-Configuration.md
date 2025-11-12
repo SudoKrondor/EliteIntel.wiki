@@ -26,19 +26,38 @@ To make sure it’s good to go:
 
     `ln -s ed-journal -> '~/snap/steam/common/.local/share/Steam/steamapps/compatdata/359320/pfx/drive_c/users/steamuser/Saved Games/Frontier Developments/Elite Dangerous/'`
 
-    **NOTE: Double check the paths above. Your Steam install path may be different.** To find exactl path do something like:
+    **NOTE: Double check the paths above. Your Steam install path may be different.** To find exact path do something like:
     `find . -type f -name "*Journal*.log"` this will print out path to the journal files.
     `find . -type f -name "T16000MHOTAS.binds"` this will print out path to where the control bindings are. 
 
 ---
-Got Java? Sweet. Now unzip the app package from my GitHub into any folder you like. 
+Got Java in your path? Sweet. Now unzip the app package from my GitHub into any folder you like. 
 
-On Linux To run the app, run `java -jar elite_intel.jar` in terminal.
+Run `java -jar elite_intel.jar` in terminal.
 
-If you are on Windows - spot a `run.bat` file—double-click that bad boy to fire things up. 
-Windows might ask if the app can talk to the network. Say yes, or it won’t connect to the 
-cloud services and you’ll be flying solo. Alternatively, you can double-click `elite_intel.jar`, 
-and on some setups, that’ll work too. But `run.bat` is the surefire way to get the engines roaring.
+----
+If you want to build the latest from source:
+```shell
+# Clone the repo and build the app
+git clone https://github.com/stone-alex/EliteIntel.git && cd EliteIntel && sh gradlew build
+# Extract the app and run it
+cp app/build/distributions/app-shadow.tar ./
+tar -xvf app-shadow.tar
+# Run the app
+java -jar app-shadow/lib/elite_intel.jar
+# Alternatively, copy the elite_intel.jar file from the build/libs folder to any directory and run it.
+# it will create all the required missing directories and files in the same directory as the jar file:
+# ├── elite_intel.jar
+# ├── logs
+# │    └── elite-intel.log
+# ├── player.conf
+# ├── session
+# │    ├── player_session.json
+# │    ├── status.json
+# │    └── system_session.json
+# └── system.conf
+
+```
 
 
 
