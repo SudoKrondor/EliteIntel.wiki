@@ -21,20 +21,33 @@ To make sure it’s good to go:
 1. Install Java 21 or newer. 
 2. Create sim links for the journal and bindings directory:
 
-    `ln -s ed-bindings -> '~/snap/steam/common/.local/share/Steam/steamapps/common/Elite Dangerous/Products/elite-dangerous-odyssey-64/ControlSchemes/'`
-
+    ```shell 
+        ln -s ed-bindings -> '~/snap/steam/common/.local/share/Steam/steamapps/common/Elite Dangerous/Products/elite-dangerous-odyssey-64/ControlSchemes/'
+   ```
    and
-
-    `ln -s ed-journal -> '~/snap/steam/common/.local/share/Steam/steamapps/compatdata/359320/pfx/drive_c/users/steamuser/Saved Games/Frontier Developments/Elite Dangerous/'`
+   ```shell
+        ln -s ed-journal -> '~/snap/steam/common/.local/share/Steam/steamapps/compatdata/359320/pfx/drive_c/users/steamuser/Saved Games/Frontier Developments/Elite Dangerous/'
+   ```
 
     **NOTE: Double check the paths above. Your Steam install path may be different.** To find exact path do something like:
-    `find . -type f -name "*Journal*.log"` this will print out path to the journal files.
-    `find . -type f -name "T16000MHOTAS.binds"` this will print out path to where the control bindings are. 
+   ```shell 
+        find . -type f -name "*Journal*.log"
+   ``` 
+   this will print out path to the journal files.
+   ```shell 
+        find . -type f -name "T16000MHOTAS.binds"
+   ``` 
+   
+   this will print out path to where the control bindings are. 
 
 
 3. Got Java in your path? Sweet. Now unzip the app package from my GitHub into any folder you like. 
 
-4. Run `java -jar elite_intel.jar` in terminal.
+4. Run 
+    ```shell 
+        java -jar elite_intel.jar
+    ``` 
+    in terminal.
 5. DONE
 
 ---
