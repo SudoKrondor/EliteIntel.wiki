@@ -87,7 +87,8 @@ Once the app’s running, you’ll see a clean, no-nonsense UI with:
 - Three more checkboxes: “Show Detailed Log,” “Toggle Streaming Mode,” and “Privacy Mode.”
 - A readout screen for logs.
 
-Those three fields? They’re for your **API keys**—one for xAI or OpenAI (the AI brain) and two for Google Cloud (Speech-to-Text and Text-to-Speech). Let’s grab those keys. Yeah, these cloud services cost a bit. I ran this app like a madman for a month, 14 hours a day, and my bill was just under $30. That’s less than a fancy burger where I’m at. You’ll probably spend less, and it’s worth it for the galactic vibes.
+Those three fields? They’re for your **API keys** - one for xAI or OpenAI (the AI brain) and two for Google Cloud (Speech-to-Text and Text-to-Speech). Let’s grab those keys. Yeah, these cloud services cost a bit. Now much? I ran this app like a madman for a month, 14 hours a day, 
+and my bill was just under 30 dollars. That’s less than a fancy burger where I’m at. A casual user might end up with about 5$ a month cost.
 
 
 ### Choice A) Getting Your OpenAI API Key -recommended-
