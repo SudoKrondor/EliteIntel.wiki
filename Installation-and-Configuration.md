@@ -91,7 +91,7 @@ Those three fields? They’re for your **API keys** - one for xAI or OpenAI (the
 and my bill was just under 30 dollars. That’s less than a fancy burger where I’m at. A casual user might end up with about 5$ a month cost.
 
 
-### Choice A) Getting Your OpenAI API Key -recommended-
+### Choice A) Getting Your OpenAI API Key (more clinical)
 Alternatively, you can use OpenAI for the AI brainpower. Here’s how to set it up:
 1. Go to **https://platform.openai.com/**. 👉[OpenAI Platform](https://platform.openai.com/)👈
 2. Sign up or log in to your OpenAI account.
@@ -101,7 +101,7 @@ Alternatively, you can use OpenAI for the AI brainpower. Here’s how to set it 
 6. Check the “lock” box next to it to secure it.
 
 
-### Choice B) Getting Your xAI API Key -experimental-
+### Choice B) Getting Your xAI API Key (more roguelike)
 To hook up Elite Intel with xAI brainpower, you need an xAI API key. Here’s how:
 1. Head to **https://x.ai/api**. 👉[xAI Console](https://console.x.ai/)👈
 2. Sign up or log in to your xAI account.
