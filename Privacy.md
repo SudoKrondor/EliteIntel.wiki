@@ -28,8 +28,10 @@ We don’t collect personal info like your name, address, or favorite station to
 
 - *Audio & Text:* Your voice commands and text go to Google for STT and TTS to make the app’s voice features work. Google processes this data to convert audio to text or text to speech, then discards it unless they’ve got specific reasons outlined in their Privacy Policy (like improving services, but only if you opt in).
 
-- *Game Data:* We send game data to an LLM to give you smart, context-aware advice. It’s like asking an AI co-pilot to crunch the numbers on your next trade run. The data is processed by OpenAI or xAI, depending on which service you’re using, and follows their privacy rules.
-
+- *Game Data:* App does not automatically send every game event to an LLM. Instead, the app collects and stores locally only the data  
+  relevant to the app functionality. It sends snippets of that data to LLM for processing on user request. The LLM does not 
+  have direct access to any game data at all. Not even your commander name is being sent to the LLM. The AI will refer to you
+  by your title, honorific, or by the nickname that you provide in the app settings.
 
 # Where Does Your Data Go?
 Since EliteIntel is a middleman between you and some awesome third-party services, here’s where your data travels:
