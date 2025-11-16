@@ -6,18 +6,21 @@ Yo, commander, you’ve snagged the Elite Intel app from my GitHub, and now you�
 
 ## Step 1: Get Java Sorted
 
-This app runs on **Java**, that trusty platform Oracle keeps churning out. Stick with **Oracle Java 21**—it’s the latest Long-Term Support (LTS) version, solid as a rock. If you don’t have Java yet, grab it from Oracle’s site and install it. Easy.
+This app runs on **Java**, that trusty platform Oracle keeps churning out. 
+Stick with **Oracle Java 21**—it’s the latest Long-Term Support (LTS) version, solid as a rock. 
+If you don’t have Java yet, grab it from Oracle’s site and install it. Easy.
 👉[Download Java Here](https://www.oracle.com/java/technologies/downloads/)👈
 
 To make sure it’s good to go:
-## Windows 🪟
+## Step 2 Windows 🪟
 1. Hold **Windows Key + R** to pop open the Run box.
 2. Type `cmd` and hit Enter to open the command line.
 3. Type `java -version` and press Enter. You should see something like `java 21.0.7 2025-04-15 LTS`. If not, double-check your install.
-4. To run the app double-tap the run.bat.
-5. DONE
+4. Unzip the app package from my GitHub into any folder you like.
+5. To run the app double-tap the run.bat.
+6. DONE - now procure the API keys (see below) and you are all set!
 ---
-## Linux 🐧
+## Step 2 Linux 🐧
 1. Install Java 21 or newer. 
 2. Create sim links for the journal and bindings directory:
 
@@ -51,8 +54,9 @@ To make sure it’s good to go:
 5. DONE
 
 ---
-## 4 Chads 💪
-If you want to build the latest from source:
+## Step 2 (For Chads 💪)
+Want to stay on bleeding edge? (with all the latest bugs and features).
+Build the latest from source:
 ```shell
 # Clone the repo and build the app
 git clone https://github.com/stone-alex/EliteIntel.git && cd EliteIntel && sh gradlew build
@@ -78,7 +82,7 @@ NOTE: Building from source requires Java 21, Gradle 9 or better and Gradle Wrapp
 
 
 
-## Step 2: Meet the UI
+## Step 3: Meet the UI
 
 Once the app’s running, you’ll see a clean, no-nonsense UI with:
 - Three text fields for API keys (more on that in a sec).
@@ -121,7 +125,7 @@ For voice magic (Speech-to-Text and Text-to-Speech), you need Google Cloud key. 
 6. Paste the key into the **Speech to Text** and **Text to Speech** fields in the app’s UI.
 7. Check the “lock” boxes to secure them.
 
-## Step 3: Configure the System Tab
+## Step 4: Configure the System Tab
 
 Here’s what’s what in the **System** tab:
 - **Save Configuration**: Saves your API keys. Make sure those “lock” checkboxes are ticked so you don’t accidentally wipe them. And yo, keep those keys private—don’t share ‘em!
@@ -130,7 +134,7 @@ Here’s what’s what in the **System** tab:
 - **Toggle Streaming Mode**: Stops the AI from reacting unless you say its voice name or prefix commands with “computer.” Perfect for streaming on Twitch or YouTube, or when you’re winged up and don’t want the AI butting in. Say “Turn streaming mode on” or “computer, turn streaming mode off” to flip it. Heads-up: Speech-to-Text still transcribes everything, so the more you yak, the more you pay.
 - **Privacy Mode**: Shuts off Speech-to-Text completely. No transcription, no cloud chatter—total silence. You can’t toggle this back on with voice, so uncheck it manually when you’re ready.
 
-## Step 4: Set Up the Player Tab
+## Step 5: Set Up the Player Tab
 
 The **Player** tab’s where you make this app *yours*. Five fields and a button:
 - **Alternative Name**: Got an in-game name like xXGalaxySlayerXx42 that’s a tongue-twister? Swap it for something like “Star Lord” so the AI doesn’t choke.
@@ -141,7 +145,7 @@ The **Player** tab’s where you make this app *yours*. Five fields and a button
  ``bindings_dir=/home/USER NAME/Games/ed-bindings`` and ``journal_dir=/home/USER NAME/Games/ed-journal``
 - **Save Configuration**: Saves your settings.
 
-## Step 5: Fire It Up
+## Step 6: Fire It Up
 
 Hit “Start Services,” and the app will ask you to speak into your mic for a quick 10-second calibration. Done? You’re golden. Launch Elite Dangerous, and you’re ready to fly with your AI co-pilot. Mess around, have fun, and keep those controls tight—this thing’s your buddy, not your autopilot. Run into issues? Ping me, and let’s sort it out. o7, commander!
 👉[**Discord**](https://discord.gg/3qAqBENsBm).👈
