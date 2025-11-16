@@ -18,10 +18,10 @@ To make sure it’s good to go:
 3. Type `java -version` and press Enter. You should see something like `java 21.0.7 2025-04-15 LTS`. If not, double-check your install.
 4. Unzip the app package from my GitHub into any folder you like.
 5. To run the app double-tap the run.bat.
-6. DONE - now procure the API keys (see below) and you are all set!
+6. DONE - now go to step 3 to procure the API keys (see below) and you are all set!
 ---
 ## Step 2 Linux 🐧
-1. Install Java 21 or newer. 
+1. Install Java 21 or newer. (see your distro's package manager or download from Oracle's site) 
 2. Create sim links for the journal and bindings directory:
 
     ```shell 
@@ -43,15 +43,15 @@ To make sure it’s good to go:
    
    this will print out path to where the control bindings are. 
 
-
-3. Got Java in your path? Sweet. Now unzip the app package from my GitHub into any folder you like. 
+3. Unzip the app package from my GitHub into any folder you like.
 
 4. Run 
     ```shell 
         java -jar elite_intel.jar
     ``` 
     in terminal.
-5. DONE
+5. DONE proceed to step 3 to procure the API keys (see below) and you are all set!
+
 
 ---
 ## Step 2 (For Chads 💪)
