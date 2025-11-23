@@ -157,9 +157,8 @@ public synchronized void start() {
     }
 
     try {
-        String apiKey = ConfigManager.getInstance().getSystemKey(ConfigManager.TTS_API_KEY);
+        String apiKey = SystemSession.getInstance().getTtsApiKey();
         if (apiKey == null || apiKey.trim().isEmpty()) {
-            log.error("TTS API key missing in system.conf");
             return;
         }
 

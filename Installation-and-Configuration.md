@@ -70,12 +70,8 @@ java -jar app-shadow/lib/elite_intel.jar
 # ├── elite_intel.jar
 # ├── logs
 # │    └── elite-intel.log
-# ├── player.conf
-# ├── session
-# │    ├── player_session.json
-# │    ├── status.json
-# │    └── system_session.json
-# └── system.conf
+# ├── db
+# │    ├── database.db
 
 ```
 NOTE: Building from source requires Java 21, Gradle 9 or better and Gradle Wrapper 8.7 or better.
@@ -141,8 +137,7 @@ The **Player** tab’s where you make this app *yours*. Five fields and a button
 - **Title**: Optional. Toss in your squadron title, and the AI might use it for some extra flair. No title? Leave it blank.
 - **Session Theme**: A quick 120-character-or-less vibe check for your session. Think “bounty hunters,” “explorers,” “merchants,” or “bloody pirates.” Keep it short and spicy.
 - **Journal and Bindings Directories**: The app auto-finds your game’s journal and bindings files 99.9% of the time. If you’ve got some weird custom setup, point to the right folders here.
-- 🐧 On Linux select the linked directories in the previous step, or edit the paths in the player.conf file:
- ``bindings_dir=/home/USER NAME/Games/ed-bindings`` and ``journal_dir=/home/USER NAME/Games/ed-journal``
+- 🐧 On Linux select the linked directories in the previous step.
 - **Save Configuration**: Saves your settings.
 
 ## Step 6: Fire It Up
