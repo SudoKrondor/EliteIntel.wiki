@@ -27,6 +27,16 @@ Beyond basic controls, EI’s got some fancy voice commands that do more than ju
 - **Navigate to Landing Zone**: Say, “Navigate to landing zone.” EI guides you to your last known ground landing coords (not a station pad, but that sweet dirt spot you parked on).
 - **Navigate to Bio Sample**: Say, “Navigate to last codex entry” or “Navigate to bio sample.” EI takes you to the nearest bio codex entry you’ve scanned. If you’re hunting a specific genus (like Frutexa), it’ll prioritize matching entries or let you know, “No matching codex entries found.”
 - **Navigate to Coordinates [Latitude/Longitude]**: Say, “Navigate to coordinates 41.4325/-75.2309.” EI guides you from orbit to within 50 meters of the spot, even in pitch-black darkness. Landing on a dark planet with no markers? That’s the ultimate pilot flex. Nail it with instruments or practice ‘til you’re a pro.
+- **Find nearest Human/Guardian tech broker**: Say "Find nearest Human tech broker" or "Find nearest Guardian tech broker" EI will find the nearest one to you and plot route. Once you are there you can ask EI "remind me where we need to go", to get a reminder of the station or port.
+- **Find a mining location to get some Tritium**: Say "Find where we can mine some carrier fuel within X light years". EI will find a star system with a planet that has Tritium reach rings within the radius specified and plot a route for you.
+- **Run biome analysis on star system / planet name**: EI will analyze the biome data and will let you know what species are probable at that location.
+- **Plot a Fleet Carrier route to a star system**: Open Gallaxy map, select a star, copy the name in to clipboard (last button in the column on the right), and ask EI to plot freet carrier route. If the star is in Spansh, it will plot your route.
+- **Use plotted fleet carrier route**: Open Gallaxy map in fleet carrier mode, and ask EI to enter next Fleet Carrier destination.
+- **How long can my fleet carrier operate?**: Ask EI "open fleet carrier data and tell me how long can we operate". It will calculate how many weeks you have for ops.
+- **What is the current range of my fleet carrier?**: Ask EI "What is the range of our fleet carrier". It will look at available data for tritium fuel in depo and your carrier storage to calculate worst case scenario range.
+- **Navigate to coordinates on a planet**: Ask EI "Navigate to latitude X longitude Y" and fly on instruments. (require good flying skill to pull that off, especially on a dark side of the planet).
+- **Where can I buy carrier fuel**: Just ask that. And EI will plot a route to a market with a best price within range.
+- Other queries are being worked on, including trade routes and more.
 
 ## Pilot’s Survival Guide
 
