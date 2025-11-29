@@ -90,7 +90,7 @@ Once the app’s running, you’ll see a clean, no-nonsense UI with:
 Those three fields? They’re for your **API keys** - one for xAI or OpenAI (the AI brain) and two for Google Cloud (Speech-to-Text and Text-to-Speech). Let’s grab those keys. Yeah, these cloud services cost a bit. Now much? I ran this app like a madman for a month, 14 hours a day, 
 and my bill was just under 30 dollars. That’s less than a fancy burger where I’m at. A casual user might end up with about 5$ a month cost.
 
-NOTE: **The off-line Text to Speech (TTS) is now available. See [Piper TTS](OffLineVoiceProcessor) installation instructions.**
+👉👉👉 NOTE: **The off-line Text to Speech (TTS) is now available. See [Piper TTS](OffLineVoiceProcessor) installation instructions.** 👈👈👈
 
 
 ### Choice A) Getting Your OpenAI API Key (more clinical)
