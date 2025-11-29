@@ -1,4 +1,5 @@
-# How Much Does Elite Intel Really Cost to run against Cloud LLMs?
+# Software is free, but LLMs are not.
+## How Much Does Elite Intel Really Cost to Run?
 (Real numbers – Grok-4 fast-reasoning, November 2025)
 
 | Type of voice command / event                                      | What happens behind the scenes                                  | Approx. cost per event (USD) | Cost in plain English                              |
