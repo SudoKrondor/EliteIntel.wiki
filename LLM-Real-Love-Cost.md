@@ -11,12 +11,12 @@
 
 ## Real-life play session costs
 
-| Session length / style                          | Approx. number of voice interactions | Total cost (USD)    | Real-world comparison                      |
-|-------------------------------------------------|--------------------------------------|---------------------|--------------------------------------------|
-| 2-hour casual run                               | ~300 light commands + 20 analyses    | **💲0.04 – 💲0.06** | Cheaper than one piece of candy            |
-| 6-hour hardcore expedition day (talkative)      | ~1,200 interactions                  | **💲0.18 – 💲0.25** | Less than a bottle of water or a candy bar |
-| 30-hour fleet-carrier trip across the galaxy    | ~6,000 interactions                  | **💲0.90 – 💲1.30** | Cheaper than a large McDonald’s coffee     |
-| One full MONTH of daily flying (2–3 h sessions) | ~30,000 interactions                 | **💲5 – $💲8**      | A Drink from Starbucks                     |
+| Session length / style                          | Approx. number of voice interactions | Total cost in (USD)  | Real-world comparison                      |
+|-------------------------------------------------|--------------------------------------|----------------------|--------------------------------------------|
+| 2-hour casual run                               | ~300 light commands + 20 analyses    | **💲0.04 – 0.06**  | Cheaper than one piece of candy            |
+| 6-hour hardcore expedition day (talkative)      | ~1,200 interactions                  | **💲0.18 – 0.25**  | Less than a bottle of water or a candy bar |
+| 30-hour fleet-carrier trip across the galaxy    | ~6,000 interactions                  | **💲0.90 – 1.30**  | Cheaper than a large McDonald’s coffee     |
+| One full MONTH of daily flying (2–3 h sessions) | ~30,000 interactions                 | **💲5.00 – 8.00**  | A Drink from Starbucks                     |
 
 ## Bottom line for the average Commander
 
