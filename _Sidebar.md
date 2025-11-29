@@ -5,7 +5,7 @@
 * ## [Users](#)
     * ### [General Operation](General-Operation)
     * ### [Customize you AI](Customizing-your-AI)
-    * ### [OFF LINE Txt to Speech](OffLineVoiceProcessor)
+    * ### [OFF LINE Text to Speech](OffLineVoiceProcessor)
     * ### [Discovery](Discovery-Assistance)
     * ### [Navigation](Navigation-Assistance)
     * ### [Pirate Missions](Pirate-Massacre-Mission-Tracking)
