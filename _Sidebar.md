@@ -1,5 +1,5 @@
 * ## [About](#)
-    * ### [💲 LLM Cost (really cheep)](LLM-Real-Love-Cost)
+    * ### [💲 LLM Cost (cheap)](LLM-Real-Love-Cost)
     * ### [🧐 Privacy Policy](Privacy)
     * ### [🛠️ Installation](Installation-and-Configuration)
 * ## [Users](#)
