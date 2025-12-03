@@ -1,4 +1,4 @@
-# Trade Route Plotting – Maximize Your Profits, Commander!
+# Trade Route Plotting – Maximize Your Profits!
 
 Elite Intel now turns your humble cargo hold into a Ferengi profit machine. Hop into your trade ship, tell your loyal side-kick “Plot me a profitable trade route,” and let the credits roll in while you buy low, sell high, and laugh all the way to the bank.
 
