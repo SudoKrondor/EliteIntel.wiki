@@ -70,8 +70,6 @@ java -jar app-shadow/lib/elite_intel.jar
 # ├── elite_intel.jar
 # ├── logs
 # │    └── elite-intel.log
-# ├── db
-# │    ├── database.db
 
 ```
 NOTE: Building from source requires Java 21, Gradle 9 or better and Gradle Wrapper 8.7 or better.
@@ -143,6 +141,10 @@ The **Player** tab’s where you make this app *yours*. Five fields and a button
 - **Save Configuration**: Saves your settings.
 
 ## Step 6: Fire It Up
+Your local data is stored in the local database. The database file is located in:
+- Linux: `~/.elite-intel/elite-intel.db`
+- Windows: `%APPDATA%\elite-intel\elite-intel.db`
+
 
 Hit “Start Services,” and the app will ask you to speak into your mic for a quick 10-second calibration. Done? You’re golden. Launch Elite Dangerous, and you’re ready to fly with your AI co-pilot. Mess around, have fun, and keep those controls tight—this thing’s your buddy, not your autopilot. Run into issues? Ping me, and let’s sort it out. o7, commander!
 👉[**Discord**](https://discord.gg/3qAqBENsBm).👈
