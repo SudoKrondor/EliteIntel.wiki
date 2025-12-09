@@ -18,4 +18,4 @@
     * ### [☕ Implement an Alternative STT](Implementing-an-Alternative-STT)
     * ### [☕ Implement an Alternative TTS](Implementing-an-Alternative-STT)
 * ## [Contacts](#)
-    * ### [Alex Stone](Contact) 
+    * ### [📧 Alex Stone](Contact) 
