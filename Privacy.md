@@ -15,7 +15,7 @@ with your info.
 # What Data Do We Handle?
 We don’t collect personal info like your name, address, or favorite station to grab a Lavian Brandy.
 ## Here’s what EliteIntel does deal with:
-- *API Keys:* To talk to our STT, TTS, and LLM services, we use API keys stored in the SQLite database on your device. These keys are like access codes to the galaxy’s best tech, and we only send them in request headers to the services (Google for STT/TTS, OpenAI or xAI for LLM).
+- *API Keys:* To talk to our STT, TTS, and LLM services, we use API keys stored encrypted in the SQLite database on your device. These keys are like access codes to the galaxy’s best tech, and we only send them in request headers to the services (Google for STT/TTS, OpenAI or xAI for LLM).
 
 - *Audio Data (STT):* When you use voice commands, your audio gets sent to Google’s Speech-to-Text service to turn it into text. We don’t store or mess with this audio ourselves—it goes straight to Google and follows their Privacy Policy (more on that below).
 
