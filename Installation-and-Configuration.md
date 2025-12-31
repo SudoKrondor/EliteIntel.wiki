@@ -103,7 +103,7 @@ After installation use `java -jar ~/.var/app/elite-intel/elite_intel.jar` to run
 When new version is released, re-run the script to update the app. No parameters are required.
 NOTE: Building from source requires Java 21, Gradle 9 or better and Gradle Wrapper 8.7 or better.
 
-[User Interface / Configuration](UI-and-Configuration-Options.md)
+[User Interface / Configuration](UI-and-Configuration-Options)
 
 Run into issues? Ping me, and let’s sort it out. o7, commander!
 👉[**Discord**](https://discord.gg/3qAqBENsBm).👈
