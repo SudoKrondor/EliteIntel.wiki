@@ -2,6 +2,7 @@
     * ### [💲 LLM Cost (cheap)](LLM-Real-Live-Cost)
     * ### [🧐 Privacy Policy](Privacy)
     * ### [🛠️ Installation](Installation-and-Configuration)
+    * ### [🛠️ Configuration](UI-and-Configuration-Options)
 * ## [Users](#)
     * ### [👤 General Operation](General-Operation)
     * ### [🛠️ Customize you AI](Customizing-your-AI)
