@@ -54,25 +54,55 @@ To make sure it’s good to go:
 
 
 ---
-## Step 2 (For Chads 💪)
-Want to stay on bleeding edge? (with all the latest bugs and features).
+## Step 2 (For Linux Chads 💪)
 Build the latest from source:
+Require git and Java 21. (or newer)
+The app will be installed in `~/.var/app/elite-intel/`.
+The settings / database are in `~/.local/share/elite-intel/db`.
 ```shell
-# Clone the repo and build the app
-git clone https://github.com/stone-alex/EliteIntel.git && cd EliteIntel && sh gradlew build
-# Extract the app and run it
-cp app/build/distributions/app-shadow.tar ./
-tar -xvf app-shadow.tar
-# Run the app
-java -jar app-shadow/lib/elite_intel.jar
-# Alternatively, copy the elite_intel.jar file from the build/libs folder to any directory and run it.
-# it will create all the required missing directories and files in the same directory as the jar file:
-# ├── elite_intel.jar
-# ├── logs
-# │    └── elite-intel.log
+#!/usr/bin/env bash
+set -euo pipefail
+
+BUILD_DIR="${HOME}/temp"
+REPO_DIR="${BUILD_DIR}/EliteIntel"
+TARGET_DIR="$HOME/.var/app/elite-intel"
+DICT_TARGET="${TARGET_DIR}/dictionary"
+
+mkdir -p "${BUILD_DIR}"
+cd "${BUILD_DIR}"
+
+rm -rf EliteIntel
+
+# Clone and directly checkout the latest tag
+git clone --single-branch https://github.com/stone-alex/EliteIntel.git
+cd EliteIntel
+
+git fetch --tags
+
+LATEST_TAG=$(git describe --tags --abbrev=0)
+echo "=== Checking out latest tag: $LATEST_TAG ==="
+git checkout "$LATEST_TAG"
+
+echo "=== Building EliteIntel ($LATEST_TAG) ==="
+sh gradlew --no-daemon clean build   # note: ./gradlew if executable bit is set, else sh gradlew
+
+echo "=== Extracting and installing ==="
+mkdir -p "${TARGET_DIR}" "${DICT_TARGET}"
+
+tar -xf app/build/distributions/app-shadow.tar
+
+cp -v app-shadow/lib/elite_intel.jar "${TARGET_DIR}/"
+cp -v dictionary/stt-correction-dictionary.txt "${DICT_TARGET}/"
+
+echo "✓ EliteIntel $LATEST_TAG installed → ${TARGET_DIR}/elite_intel.jar"
+echo "✓ run java -jar ${TARGET_DIR}/elite_intel.jar to start the app"
+
 
 ```
+After installation use `java -jar ~/.var/app/elite-intel/elite_intel.jar` to run the app.
+When new version is released, re-run the script to update the app. No parameters are required.
 NOTE: Building from source requires Java 21, Gradle 9 or better and Gradle Wrapper 8.7 or better.
+
 
 
 
