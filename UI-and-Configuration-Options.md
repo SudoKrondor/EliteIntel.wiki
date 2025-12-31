@@ -55,7 +55,7 @@ Here’s what’s what in the **Settings** tab:
 - **Commander Name**: this is an alternative name for the AI to refer to you, if your in-game name is a tongue-twister.
 - **Title**: Optional field, if you are in a squadron, and you guys have in-squad titles. This is another way for the AI to refer to you.
 - **Session Theme**: A short descdription for AI to understand what you are doing this session. Example: "Exploration and Discovery", or "Bounty Hunting", or "Pirating" or "Colonisation", or "Trade" etc.
-- **Journal and Bindings Directories**: On Windows, most likely the app will detect your journal and bindings folders automatically. On Linux, you need to select the linked directories as indicated in [Installation](Installation-and-Configuration.md) guide.
+- **Journal and Bindings Directories**: On Windows, most likely the app will detect your journal and bindings folders automatically. On Linux, you need to select the linked directories as indicated in [Installation](Installation-and-Configuration) guide.
 
 
 ## Step 3: AI Tab
