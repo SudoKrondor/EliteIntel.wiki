@@ -4,7 +4,9 @@ Yo, commander, you’ve snagged the Elite Intel app from my GitHub, and now you�
 This app runs on **Java**, that trusty platform Oracle keeps churning out. 
 Stick with **Oracle Java 21**—it’s the latest Long-Term Support (LTS) version, solid as a rock. 
 If you don’t have Java yet, grab it from Oracle’s site and install it. Easy.
-👉[Download Java Here](https://www.oracle.com/java/technologies/downloads/)👈
+
+👉[**Download Java Here**](https://www.oracle.com/java/technologies/downloads/)👈
+
 
 To make sure it’s good to go:
 1. Hold **Windows Key + R** to pop open the Run box.
