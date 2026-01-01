@@ -1,5 +1,3 @@
-# Installation and Configuration: Get Your Elite Intel Up and Running
-
 Yo, commander, you’ve snagged the Elite Intel app from my GitHub, and now you’re staring at it like it’s a Thargoid artifact. No stress—let’s get this beast humming so you can cruise the galaxy with your AI wingman. Here’s the lowdown, gamer to gamer.
 
 ## Step 1: Windows 🪟
