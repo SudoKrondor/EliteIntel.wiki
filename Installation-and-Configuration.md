@@ -1,6 +1,6 @@
 Yo, commander, you’ve snagged the Elite Intel app from my GitHub, and now you’re staring at it like it’s a Thargoid artifact. No stress—let’s get this beast humming so you can cruise the galaxy with your AI wingman. Here’s the lowdown, gamer to gamer.
 
-## Step 1: Windows 🪟
+## Windows 🪟
 This app runs on **Java**, that trusty platform Oracle keeps churning out. 
 Stick with **Oracle Java 21**—it’s the latest Long-Term Support (LTS) version, solid as a rock. 
 If you don’t have Java yet, grab it from Oracle’s site and install it. Easy.
@@ -15,18 +15,19 @@ To make sure it’s good to go:
 4. 👉[**Download The App Here**](https://github.com/stone-alex/elite-companion/releases) 👈
 5. Unzip the app package from my GitHub into any folder you like.
 6. To run the app double-tap the run.bat.
-7. 🏁 DONE - [Configure the app](UI-and-Configuration-Options)
+7. 🏁 DONE - [**Configure the app**](UI-and-Configuration-Options)
 ---
 
+For offline Text To Speech (TTS) you will need to [Install Piper-TTS](OffLineVoiceProcessor).
 
 
-## Step 1 Linux 🐧
-### Easy Installation courtesy of [hrHVN](https://github.com/hrHVN)
+
+## Linux 🐧
+### Easy Installation courtesy of [hrHVN](https://github.com/hrHVN). No sudo required!
 1. Download the installer script from my GitHub. 
     ```shell 
         curl -L -o elite-intel-installer.sh https://raw.githubusercontent.com/stone-alex/EliteIntel/linux/install.sh
     ```
-     
 
 2. Make the script executable. 
    ```shell
@@ -39,7 +40,7 @@ To make sure it’s good to go:
    ``` 
    app is installed in `~/.var/app/elite.intel.app`
    
-4. 🏁 DONE - [Configure the app](UI-and-Configuration-Options)
+4. 🏁 DONE - [**Configure the app**](UI-and-Configuration-Options)
 
 
 ---

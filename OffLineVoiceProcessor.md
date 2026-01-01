@@ -4,7 +4,7 @@ Elite Intel uses [**Piper**](https://github.com/rhasspy/piper) / [Piper TTS proj
 for ultra-fast, fully-offline text-to-speech. 
 **No API keys, no Google – just pure local voice running on your own machine.**
 
-### 🐧 Linux Install
+### 🐧 Linux Manual Install
 
 ```shell
 ## replace with whatever directory you want
@@ -41,7 +41,7 @@ aplay test.wav
 ```
 
 
-## 🪟 Windows
+## 🪟 Windows Manual Install
 
 1. Download the latest Windows build:  
    https://github.com/rhasspy/piper/releases/latest  
