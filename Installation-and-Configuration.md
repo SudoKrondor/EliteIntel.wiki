@@ -64,7 +64,7 @@ You can use the script to get assisted installation of Piper-TTS with the flag `
 ```shell
  bash elite-intel-installer.sh -T
 ```
-It is presumed that you have `Python3` installed beforehand, most Linux distros comes preinstalld with python, but nonetheless.
+It is presumed that you have `Python3` installed beforehand, most Linux distros come preinstalled with python, but nonetheless.
 
 ### Get more piper models
 This mode can also be used to download new voice models. The script will ask you what your initial intention is.
