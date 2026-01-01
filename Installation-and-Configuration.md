@@ -20,44 +20,67 @@ To make sure it’s good to go:
 5. To run the app double-tap the run.bat.
 6. DONE - now go to step 3 to procure the API keys (see below) and you are all set!
 ---
+
+
+
 ## Step 2 Linux 🐧
-1. Install Java 21 or newer. (see your distro's package manager or download from Oracle's site) 
-2. Create sim links for the journal and bindings directory:
-
+### Easy Installation currency of [hrHVN](https://github.com/hrHVN)
+1. Download the installer script from my GitHub. 
     ```shell 
-        ln -s ed-bindings -> '~/snap/steam/common/.local/share/Steam/steamapps/common/Elite Dangerous/Products/elite-dangerous-odyssey-64/ControlSchemes/'
-   ```
-   and
+        curl -L -o elite-intel-installer.sh https://raw.githubusercontent.com/stone-alex/EliteIntel/linux/install.sh
+    ```
+     
+
+2. Make the script executable. 
    ```shell
-        ln -s ed-journal -> '~/snap/steam/common/.local/share/Steam/steamapps/compatdata/359320/pfx/drive_c/users/steamuser/Saved Games/Frontier Developments/Elite Dangerous/'
+    chmod +x elite-intel-installer.sh
    ```
-
-    **NOTE: Double check the paths above. Your Steam install path may be different.** To find exact path do something like:
-   ```shell 
-        find . -type f -name "*Journal*.log"
-   ``` 
-   this will print out path to the journal files.
-   ```shell 
-        find . -type f -name "T16000MHOTAS.binds"
-   ``` 
    
-   this will print out path to where the control bindings are. 
-
-3. Unzip the app package from my GitHub into any folder you like.
-
-4. Run 
-    ```shell 
-        java -jar elite_intel.jar
-    ``` 
-    in terminal.
-5. DONE proceed to step 3 to procure the API keys (see below) and you are all set!
+3. Run the installer script. 
+   ```shell
+    ./elite-intel-installer.sh
+   ``` 
+   app is installed in `~/.var/app/elite.intel.app`
+   
+4. DONE - now go to step 3 to procure the API keys (see below) and you are all set!
 
 
 ---
+### To update the app run 
+```shell
+ bash elite-intel-installer.sh -u
+ ```
+
+### Uninstall EliteIntel
+You can **Delete** the app using this script, with the flag `-d`.
+This will primarily remove the installation folder and prompt you for confirmation to delete **ALL** the files, which is not recommended due to the secure storage of API-KEYS, and other profile data.
+
+Example: 
+```shell
+bash elite-intel-installer.sh -d
+```
+
+---
+## Install Piper-TTS (Optional, but Recommended)
+You can use the script to get assisted installation of Piper-TTS with the flag `-T`.
+It is presumed that you have `Python3` installed beforehand, most Linux distros comes preinstalld with python, but nonetheless.
+
+### Get more piper models
+This mode can also be used to download new voice models. The script will ask you what your initial intention is.
+Example: `$ bash elite-intel-installer.sh -T`
+
+`$ Do you want to do a fresh install, or download new models? (choose 'y' for install) [y/n]`
+
+Select `n` to download new models, otherwise you wil begin an installation process for Piper-TTS.
+
+----
+
+
+
 ## Step 2 (For Linux Chads 💪)
 Build the latest from source:
 Require git and Java 21. (or newer)
-The app will be installed in `~/.var/app/elite-intel/`.
+The app will be installed in `~/.var/app/elite.intel.app`.
 The settings / database are in `~/.local/share/elite-intel/db`.
 ```shell
 #!/usr/bin/env bash
@@ -65,7 +88,7 @@ set -euo pipefail
 
 BUILD_DIR="${HOME}/temp"
 REPO_DIR="${BUILD_DIR}/EliteIntel"
-TARGET_DIR="$HOME/.var/app/elite-intel"
+TARGET_DIR="$HOME/.var/app/elite.intel.app"
 DICT_TARGET="${TARGET_DIR}/dictionary"
 
 mkdir -p "${BUILD_DIR}"
@@ -99,8 +122,8 @@ echo "✓ run java -jar ${TARGET_DIR}/elite_intel.jar to start the app"
 
 
 ```
-After installation use `java -jar ~/.var/app/elite-intel/elite_intel.jar` to run the app.
-When new version is released, re-run the script to update the app. No parameters are required.
+After installation use `java -jar ~/.var/app/elite.intel.app/elite_intel.jar` to run the app.
+When a new version is released, re-run the script to update the app. No parameters are required.
 NOTE: Building from source requires Java 21, Gradle 9 or better and Gradle Wrapper 8.7 or better.
 
 [User Interface / Configuration](UI-and-Configuration-Options)
