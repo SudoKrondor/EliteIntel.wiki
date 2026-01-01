@@ -1,30 +1,27 @@
 # Installation and Configuration: Get Your Elite Intel Up and Running
 
-👉[**Download The App Here**](https://github.com/stone-alex/elite-companion/releases) 👈
-
 Yo, commander, you’ve snagged the Elite Intel app from my GitHub, and now you’re staring at it like it’s a Thargoid artifact. No stress—let’s get this beast humming so you can cruise the galaxy with your AI wingman. Here’s the lowdown, gamer to gamer.
 
-## Step 1: Get Java Sorted
-
+## Step 1: Windows 🪟
 This app runs on **Java**, that trusty platform Oracle keeps churning out. 
 Stick with **Oracle Java 21**—it’s the latest Long-Term Support (LTS) version, solid as a rock. 
 If you don’t have Java yet, grab it from Oracle’s site and install it. Easy.
 👉[Download Java Here](https://www.oracle.com/java/technologies/downloads/)👈
 
 To make sure it’s good to go:
-## Step 2 Windows 🪟
 1. Hold **Windows Key + R** to pop open the Run box.
 2. Type `cmd` and hit Enter to open the command line.
-3. Type `java -version` and press Enter. You should see something like `java 21.0.7 2025-04-15 LTS`. If not, double-check your install.
-4. Unzip the app package from my GitHub into any folder you like.
-5. To run the app double-tap the run.bat.
-6. DONE - now go to step 3 to procure the API keys (see below) and you are all set!
+3. Type `java -version` and press Enter. You should see something like `java 21.0.7 2025-04-15 LTS`. If not, double-check your install. 
+4. 👉[**Download The App Here**](https://github.com/stone-alex/elite-companion/releases) 👈
+5. Unzip the app package from my GitHub into any folder you like.
+6. To run the app double-tap the run.bat.
+7. 🏁 DONE - [Configure the app](UI-and-Configuration-Options)
 ---
 
 
 
-## Step 2 Linux 🐧
-### Easy Installation currency of [hrHVN](https://github.com/hrHVN)
+## Step 1 Linux 🐧
+### Easy Installation courtesy of [hrHVN](https://github.com/hrHVN)
 1. Download the installer script from my GitHub. 
     ```shell 
         curl -L -o elite-intel-installer.sh https://raw.githubusercontent.com/stone-alex/EliteIntel/linux/install.sh
@@ -42,7 +39,7 @@ To make sure it’s good to go:
    ``` 
    app is installed in `~/.var/app/elite.intel.app`
    
-4. DONE - now go to step 3 to procure the API keys (see below) and you are all set!
+4. 🏁 DONE - [Configure the app](UI-and-Configuration-Options)
 
 
 ---
@@ -77,7 +74,7 @@ Select `n` to download new models, otherwise you wil begin an installation proce
 
 
 
-## Step 2 (For Linux Chads 💪)
+## (For Linux Chads 💪)
 Build the latest from source:
 Require git and Java 21. (or newer)
 The app will be installed in `~/.var/app/elite.intel.app`.
