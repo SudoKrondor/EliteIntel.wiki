@@ -43,12 +43,12 @@ To make sure it’s good to go:
 
 
 ---
-### To update the app run 
+### To Update: 
 ```shell
  bash elite-intel-installer.sh -u
  ```
 
-### Uninstall EliteIntel
+### To Uninstall:
 You can **Delete** the app using this script, with the flag `-d`.
 This will primarily remove the installation folder and prompt you for confirmation to delete **ALL** the files, which is not recommended due to the secure storage of API-KEYS, and other profile data.
 
@@ -58,15 +58,20 @@ bash elite-intel-installer.sh -d
 ```
 
 ---
-## Install Piper-TTS (Optional, but Recommended)
+## Install Piper-TTS (offline text to speech)
 You can use the script to get assisted installation of Piper-TTS with the flag `-T`.
+```shell
+ bash elite-intel-installer.sh -T
+```
 It is presumed that you have `Python3` installed beforehand, most Linux distros comes preinstalld with python, but nonetheless.
 
 ### Get more piper models
 This mode can also be used to download new voice models. The script will ask you what your initial intention is.
-Example: `$ bash elite-intel-installer.sh -T`
-
-`$ Do you want to do a fresh install, or download new models? (choose 'y' for install) [y/n]`
+Example: 
+```shell 
+bash elite-intel-installer.sh -T
+Do you want to do a fresh install, or download new models? (choose 'y' for install) [y/n]
+```
 
 Select `n` to download new models, otherwise you wil begin an installation process for Piper-TTS.
 
