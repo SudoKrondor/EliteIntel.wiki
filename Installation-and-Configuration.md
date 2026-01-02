@@ -26,7 +26,7 @@ For offline Text To Speech (TTS) you will need to [Install Piper-TTS](OffLineVoi
 ### Easy Installation courtesy of [hrHVN](https://github.com/hrHVN). No sudo required!
 1. Download the installer script from my GitHub. 
     ```shell 
-        curl -L -o elite-intel-installer.sh https://raw.githubusercontent.com/stone-alex/EliteIntel/linux/install.sh
+        curl -L -o elite-intel-installer.sh https://raw.githubusercontent.com/stone-alex/EliteIntel/master/linux/installer.sh
     ```
 
 2. Make the script executable. 
