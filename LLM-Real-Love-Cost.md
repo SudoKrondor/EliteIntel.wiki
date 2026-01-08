@@ -24,7 +24,7 @@
 - The most expensive part of this setup is the electricity running your rig, not the LLM.
 - Even if you role-play nonstop, you’re looking at **One cup of coffee change per month**, not rent money.
 
-Fly safe, talk as much as you want — the co-pilot is basically free. o7
+Fly safe, talk as much as you want — the Sidekick is basically free. o7
 
 Pricing source (Nov 2025):
 - Input tokens:         $0.20 / million

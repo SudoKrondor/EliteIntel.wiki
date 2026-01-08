@@ -1,6 +1,6 @@
 # Obscure System Commands You Didn’t Know You Needed
 
-What’s good, Commander? EliteIntel (EI) keeps its UI leaner than a stripped-down Sidewinder—no clunky menus or endless settings to fiddle with. But don’t let that fool ya; this app’s packed with hidden tricks you can toggle or trigger with a quick voice command. These obscure commands are like secret handshake moves for your co-pilot, and they’re all TOS-compliant, so no worries about the *Elite Dangerous* rulebook. Let’s dive into the cool stuff you can do just by chatting with EI!
+What’s good, Commander? EliteIntel (EI) keeps its UI leaner than a stripped-down Sidewinder—no clunky menus or endless settings to fiddle with. But don’t let that fool ya; this app’s packed with hidden tricks you can toggle or trigger with a quick voice command. These obscure commands are like secret handshake moves for your Sidekick, and they’re all TOS-compliant, so no worries about the *Elite Dangerous* rulebook. Let’s dive into the cool stuff you can do just by chatting with EI!
 
 ## Toggleable Goodies
 

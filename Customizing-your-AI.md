@@ -25,7 +25,7 @@ Switch it up by saying “switch profile to [Imperial/Federation/Alliance]” or
 
 ## Personalities: Crank Up the Attitude
 
-Here’s where Elite Intel gets spicy. You’ve got four personalities to choose from: **Professional**, **Friendly**, **Unhinged**, and **Rogue**. Each one’s a different flavor of co-pilot.
+Here’s where Elite Intel gets spicy. You’ve got four personalities to choose from: **Professional**, **Friendly**, **Unhinged**, and **Rogue**. Each one’s a different flavor of Sidekick.
 
 - **Professional**: Straight-laced, no-nonsense military vibes. This AI’s all business—dry facts, no chit-chat, no slang. It’s like flying with a drill sergeant who lives for the mission.
 - **Friendly**: Your old space pal. This mode loves to chat about anything—game stuff, sure, but also what’s the best Pink Floyd album (Dark Side, obviously), whether monkeys are cool, or how Elite’s fake science stacks up to the real deal. Ask away; it’s game for anything.
@@ -48,4 +48,4 @@ text into audio. Though command handling and audio response run in parallel, the
 
 ## Pro Tips for Customization
 
-Experiment with combos! Want a proper Imperial vibe? Go Imperial profile, Betty’s voice, and Professional personality. Feeling like a Federation rebel? Federation profile, Jake’s voice, and Unhinged personality. Mix and match till it feels right. The AI’s built to roll with your style, but it’s still your co-pilot, not the one flying the ship. Keep those controls tight, and have fun messing around with the settings. Got a wild combo or a bug to report? Hit me up, and let’s keep this app soaring. o7, commander.
+Experiment with combos! Want a proper Imperial vibe? Go Imperial profile, Betty’s voice, and Professional personality. Feeling like a Federation rebel? Federation profile, Jake’s voice, and Unhinged personality. Mix and match till it feels right. The AI’s built to roll with your style, but it’s still your Sidekick, not the one flying the ship. Keep those controls tight, and have fun messing around with the settings. Got a wild combo or a bug to report? Hit me up, and let’s keep this app soaring. o7, commander.

@@ -1,6 +1,6 @@
 # Navigation Assistance
 
-Yo, Commander! EliteIntel (EI) is your trusty co-pilot for getting around the galaxy in *Elite Dangerous*. Need to hit specific coords on a planet or plot a long haul for your Fleet Carrier? EI’s got your back with some sweet, ToS-compliant tricks to make your travels less of a headache. Let’s dive into how EI helps you zip to galactic X, Y, Z coords or nail those lat/long spots on a rock, plus some exobiology goodies.
+Yo, Commander! EliteIntel (EI) is your trusty Sidekick for getting around the galaxy in *Elite Dangerous*. Need to hit specific coords on a planet or plot a long haul for your Fleet Carrier? EI’s got your back with some sweet, ToS-compliant tricks to make your travels less of a headache. Let’s dive into how EI helps you zip to galactic X, Y, Z coords or nail those lat/long spots on a rock, plus some exobiology goodies.
 
 ## Fleet Carrier Road Trips
 

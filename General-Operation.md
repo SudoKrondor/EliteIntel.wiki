@@ -1,6 +1,6 @@
 # General Operation
 
-Elite Intel is designed to be intuitive, but understanding a few key concepts will help you get the most out of your AI co-pilot. No need to memorize commands—just talk naturally, and let the AI do the heavy lifting. Here’s how to make it work for you.
+Elite Intel is designed to be intuitive, but understanding a few key concepts will help you get the most out of your AI Sidekick. No need to memorize commands—just talk naturally, and let the AI do the heavy lifting. Here’s how to make it work for you.
 
 ## Game Controls and Commands
 
@@ -26,6 +26,6 @@ Elite Intel isn’t just a tool; it’s a conversationalist—except in Professi
 
 ## Final Notes
 
-Experiment with commands and queries to discover what Elite Intel can do. Be clear, stay in control, and have fun. It’s your co-pilot, not your commander. If you hit quirks or have questions, reach out, and let’s improve it together. o7, commander.
+Experiment with commands and queries to discover what Elite Intel can do. Be clear, stay in control, and have fun. It’s your Sidekick, not your commander. If you hit quirks or have questions, reach out, and let’s improve it together. o7, commander.
 
 👉[**Discord**](https://discord.gg/3qAqBENsBm).👈

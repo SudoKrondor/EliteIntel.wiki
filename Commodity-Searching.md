@@ -1,6 +1,6 @@
 # Commodity Searching
 
-Hey, Commander! Need to hunt down some Tritium, Painite, or maybe something obscure like Grandidierite for that sweet trade profit? EliteIntel (EI) is here to help you sniff out the best markets without breaking any *Elite Dangerous* ToS rules. It’s not perfect (thanks, EDSM), but it’s a damn fine co-pilot for tracking down commodities. Let’s walk through how to score those goods like a pro trader.
+Hey, Commander! Need to hunt down some Tritium, Painite, or maybe something obscure like Grandidierite for that sweet trade profit? EliteIntel (EI) is here to help you sniff out the best markets without breaking any *Elite Dangerous* ToS rules. It’s not perfect (thanks, EDSM), but it’s a damn fine Sidekick for tracking down commodities. Let’s walk through how to score those goods like a pro trader.
 
 ## Finding Your Goods
 

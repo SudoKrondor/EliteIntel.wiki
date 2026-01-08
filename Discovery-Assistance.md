@@ -1,6 +1,6 @@
 # Discovery Assistance
 
-Welcome to the wild frontier, Commander! Elite Intel (EI), your trusty co-pilot, is here to make exploring the uncharted voids of *Elite Dangerous* a breeze. Whether you're the first ape-descendant to set foot in a star system or just poking around a partially mapped corner of the galaxy, EI’s got your back. Below, we highlight some of the juiciest discovery features to get you started. Buckle up, and let’s dive into the cosmos!
+Welcome to the wild frontier, Commander! Elite Intel (EI), your trusty Sidekick, is here to make exploring the uncharted voids of *Elite Dangerous* a breeze. Whether you're the first ape-descendant to set foot in a star system or just poking around a partially mapped corner of the galaxy, EI’s got your back. Below, we highlight some of the juiciest discovery features to get you started. Buckle up, and let’s dive into the cosmos!
 
 ## Exploring the Unknown
 
