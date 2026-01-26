@@ -5,7 +5,7 @@ The minimum required GPU must have 24GB or VRAM and decent speed, at least RTX 3
 Tested LLM is `qwen2.5:14b`
 http://localhost:11434
 
-## Linux setup
+## 🐧 Linux setup
 1) Install Ollama
     ```shell
     curl -fsSL https://ollama.com/install.sh | sh
@@ -35,7 +35,7 @@ If you use other models, let me know which ones work best, chances are many will
 If you do not have hardware to run the local LLM you have a choice of xAI Grok or Open AI Chat GPT 4. (Grok works better.)
 
 ___
-## MicroSlop Windows setup
+## 🪟 MicroSlop Windows setup
 1) Install Ollama
     - Go to https://ollama.com/download (it will show the Windows option automatically).
     - Download OllamaSetup.exe and run it.
