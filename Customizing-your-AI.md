@@ -3,6 +3,7 @@
 Alright, commander, let’s get your Elite Intel feeling less like a clunky 1960s sci-fi bot and more like the slick ship computer from late ‘80s Star Trek. This thing’s got personality, and you can tweak it to match your style in the black. Let’s break it down, gamer to gamer.
 
 ## Voices: Pick Your Galactic Vibe
+(only available with Google TTS, Local TTS will only do one voice)
 
 Elite Intel’s got 14 voices to choose from, so you’re not stuck with some generic “Commander” drone. No shade to other tools (*cough* Voice Attack), but this AI doesn’t slap “Commander” on every sentence like it’s a legal requirement. Instead, it’ll call you by your in-game name (unless you override it with something pronounceable), your highest military rank (Federation or Imperial, whichever’s higher), or, if you’re in chill mode, maybe even “dude,” “bro,” “sys,” or “mate.” Yeah, it’s that cool.
 
@@ -14,6 +15,7 @@ Here’s the voice lineup:
 Want to switch? Just say “set voice to [name],” “change voice to [name],” or “swap voice to [name].” Like, “set voice to Betty” and boom, you’ve got a British wingman.
 
 ## Profiles: Pick Your Faction Flair
+(Only available with cloud LLMs and Google TTS, local LLM / TTS will perform in **Federation cadence**)
 
 You’ve got three profiles to match your galactic allegiance: **Imperial**, **Federation**, and **Alliance**. Each one tweaks the AI’s cadence and slang to fit the vibe.
 
@@ -24,6 +26,7 @@ You’ve got three profiles to match your galactic allegiance: **Imperial**, **F
 Switch it up by saying “switch profile to [Imperial/Federation/Alliance]” or something close enough. The AI’s smart; it’ll figure it out.
 
 ## Personalities: Crank Up the Attitude
+(Only available with cloud LLMs and Google TTS, local LLM / TTS will perform in **Professional** personality)
 
 Here’s where Elite Intel gets spicy. You’ve got four personalities to choose from: **Professional**, **Friendly**, **Unhinged**, and **Rogue**. Each one’s a different flavor of Sidekick.
 

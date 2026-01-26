@@ -2,18 +2,110 @@
 # Meet the UI
 
 Once the app’s running, you’ll see a clean, no-nonsense UI with:
-- Three text fields for API keys (more on that in a sec).
-- Checkboxes labeled “lock” next to them.
-- Two buttons: “Save Configuration” and “Start Services.”
-- Three more checkboxes: “Show Detailed Log,” “Toggle Streaming Mode,” and “Privacy Mode.”
-- A readout screen for logs.
+### AI tab.
+- Start / Stop service
+- Recalibrate Audio (run this to calibrate the app to your room noise level, mic / audio setup)
+- Streaming mode on/off. When ON app will ignore you unless you say word "Computer"
+- Voice Input on/off. Turns the listening on/off. When Off, App will not hear you at all.
 
-Those three fields? They’re for your **API keys** - one for xAI or OpenAI (the AI brain) and two for Google Cloud (Speech-to-Text and Text-to-Speech). Let’s grab those keys. Yeah, these cloud services cost a bit. Now much? I ran this app like a madman for a month, 14 hours a day,
-and my bill was just under 30 dollars. That’s less than a fancy burger where I’m at. A casual user might end up with about 5$ a month cost.
+### Player Tab
+- Commander name - if your in-game name is unpronounceable for Text to Speech.
+- Title - basically another way AI will address you by.
+- Session Theme - something short and sweet like "Hunting Pirates" or "Trading Commodies" so AI get's the session vibe.
+- Journal and Bindings directory. On MicroSlop Windows it will default to common location, on Linux, make sim-links see [installation instructions](Installation-and-Configuration)
+- Optional - share your in game data to the community (EDDN). The app uses community data to help you find things, help others. 
 
-👉👉👉 NOTE: **The off-line Text to Speech (TTS) is now available. See [Piper TTS](https://github.com/stone-alex/EliteIntel/wiki/OffLineVoiceProcessor) installation instructions.** 👈👈👈
+### Settings Tab
+- Three text fields for API keys (more on that in a sec). (Cloud LLM - cost money - requires key)
+    - leave blank for LLM if you want to use local LLM
+    - leave blank for TTS if you want to use local TTS
+    - "Locked" check box locks the field to prevent accidental changes.
+- Three fields for setting up local LLM (Local LLM free and private - no key)
+    - LLM address defaults to localhost, replace with IP of your other PC if you run it separately
+    - Command LLM (responsible for figuring out what you say in the mic - 12b might do the trick)
+    - Query LLM (responsible for data analysis - 14b bare minimum)
+- One field for STT (Speech to Text) at the moment it is required, and only Google STT supported.
+- One field for TTS (Text to Speech) also Google, same key as STT
+- One field for Local TTS (Piper) leave the TTS key field blanks to use local TTS. Install Piper, see [installation instructions](Installation-and-Configuration).  
+- Speech Throttle
+    - How fast/slow you want the TTS to vocalize.
+- One field for EDSM
+    - Optional, use if you have EDSM key and want to share data with the community. Just another way to give back some love. (if you wish)
 
 
+    
+👉👉👉 See [Piper TTS](https://github.com/stone-alex/EliteIntel/wiki/OffLineVoiceProcessor) installation instructions for off-line Text To Speech 👈👈👈
+
+## Local LLM
+Private local LLM requires Ollama setup. You can set it up on your gaming PC, or on a second computer that has a GPU. 
+The minimum required GPU must have 24GB or VRAM and decent speed, at least RTX 3090 class or better.
+Tested LLM is `qwen2.5:14b`
+http://localhost:11434
+
+## Linux setup
+1) Install Ollama
+    ```shell
+    curl -fsSL https://ollama.com/install.sh | sh
+    ```
+2) Once Ollama is installed, pull the model:
+    ```shell
+    ollama pull qwen2.5:14b
+    ```
+3) Optional: Tweak the service.
+Open / create a configuration file for Ollama service:
+   ```shell
+   sudo nano /etc/systemd/system/ollama.service.d/override.conf 
+   ```
+4) Here is my configuration, you can add your tweaks here if you know what you are doing:
+```shell
+[Service]
+Environment="OLLAMA_MAX_VRAM=18000000000"   # Limit how much VRAM to use. 
+Environment="OLLAMA_DEBUG=0"                # optional, for troubleshooting 1 = on, 0 = off
+Environment="OLLAMA_NUM_PARALLEL=2"         # runs 2 processes at once, no more
+Environment="OLLAMA_KV_CACHE_TYPE=q8_0"     # cashing parameters
+# Environment="OLLAMA_NUM_GPU_LAYERS=10"    # For layered models
+```
+That's it.
+NOTE: I have tested the application running on the same machine with the game using qwen2.5:14b. You may want to try qwen2.5:32b if you have a second machine dedicated to run LLM only. Minimum requirement is 14b. Anything less will hallucinate.
+If you use other models, let me know which ones work best, chances are many will hallucinate. I found that qwen2.5 specifically works the best. 
+
+If you do not have hardware to run the local LLM you have a choice of xAI Grok or Open AI Chat GPT 4. (Grok works better.)
+
+___
+## MicroSlop Windows setup
+1) Install Ollama
+    - Go to https://ollama.com/download (it will show the Windows option automatically).
+    - Download OllamaSetup.exe and run it.
+    - No administrator rights are required.
+    - It installs into your user directory (%LOCALAPPDATA%\Programs\Ollama by default) and adds ollama to your PATH.
+    - Ollama will start running in the background (you'll see a tray icon) and auto-start on login.
+
+2) Once Ollama is installed, pull the model (open Command Prompt or PowerShell):
+```shell
+ollama pull qwen2.5:14b
+```
+3) Optional: Tweak the configuration.
+    - On Windows, these settings are done via user environment variables (no systemd override file).
+    - First, quit Ollama completely: right-click the tray icon → Quit (or end the process in Task Manager).
+    - Open Settings (Windows 11) or Control Panel (Windows 10) → search for "environment variables".
+    - Click Edit environment variables for your account (user variables, not system).
+    - Add or edit these variables ONE AT A TIME (click New for each):
+```text
+OLLAMA_MAX_VRAM=18000000000     # Limit how much VRAM to use.
+OLLAMA_DEBUG=0                  # optional, for troubleshooting (1 = on, 0 = off)
+OLLAMA_NUM_PARALLEL=2           # runs 2 processes at once, no more
+OLLAMA_KV_CACHE_TYPE=q8_0       # caching parameters
+OLLAMA_NUM_GPU_LAYERS=10      # For layered models (Optional)
+```
+
+
+## Local TTS
+See [Off Line Text To Speech installation guide](OffLineVoiceProcessor)
+
+___
+
+## No hardware to run local LLM? No problem.
+___
 ### Choice A) Getting Your OpenAI API Key (more clinical)
 Alternatively, you can use OpenAI for the AI brainpower. Here’s how to set it up:
 1. Go to **https://platform.openai.com/**. 👉[OpenAI Platform](https://platform.openai.com/)👈

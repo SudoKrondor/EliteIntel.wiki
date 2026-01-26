@@ -2,6 +2,10 @@
 ## How Much Does Elite Intel Really Cost to Run?
 (Real numbers – Grok-4 fast-reasoning, November 2025)
 
+FREE if you run against local LLM (well electricity and hardware cost of course)
+
+Cloud LLM cost breakdown based on real usage:
+
 | Type of voice command / event                                      | What happens behind the scenes                                  | Approx. cost per event (USD) | Cost in plain English                              |
 |--------------------------------------------------------------------|------------------------------------------------------------------|------------------------------|----------------------------------------------------|
 | Normal command or quick query<br>(“Open FSS”, “Honk”, “Jump”, “How much fuel?”) | Tiny fresh prompt + huge cached system prompt + tiny answer     | **$0.00006 – $0.00009**   | Less than **one tenth of a cent**<br>10,000–15,000 of these = 1 ¢ |
@@ -13,10 +17,10 @@
 
 | Session length / style                          | Approx. number of voice interactions | Total cost in (USD)  | Real-world comparison                      |
 |-------------------------------------------------|--------------------------------------|----------------------|--------------------------------------------|
-| 2-hour casual run                               | ~300 light commands + 20 analyses    | **💲0.04 – 0.06**  | Cheaper than one piece of candy            |
-| 6-hour hardcore expedition day (talkative)      | ~1,200 interactions                  | **💲0.18 – 0.25**  | Less than a bottle of water or a candy bar |
-| 30-hour fleet-carrier trip across the galaxy    | ~6,000 interactions                  | **💲0.90 – 1.30**  | Cheaper than a large McDonald’s coffee     |
-| One full MONTH of daily flying (2–3 h sessions) | ~30,000 interactions                 | **💲5.00 – 8.00**  | A Drink from Starbucks                     |
+| 2-hour casual run                               | ~300 light commands + 20 analyses    | **💲0.04 – 0.06**    | Cheaper than one piece of candy            |
+| 6-hour hardcore expedition day (talkative)      | ~1,200 interactions                  | **💲0.18 – 0.25**    | Less than a bottle of water or a candy bar |
+| 30-hour fleet-carrier trip across the galaxy    | ~6,000 interactions                  | **💲0.90 – 1.30**    | Cheaper than a large McDonald’s coffee     |
+| One full MONTH of daily flying (4 h sessions)   | ~30,000 interactions                 | **💲5.00 – 8.00**    | A Drink from Starbucks                     |
 
 ## Bottom line for the average Commander
 
