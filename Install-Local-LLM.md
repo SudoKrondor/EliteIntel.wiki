@@ -2,7 +2,7 @@
 ## Local LLM
 Private local LLM requires Ollama setup. You can set it up on your gaming PC, or on a second computer that has a GPU.
 The minimum required GPU must have 24GB or VRAM and decent speed, at least RTX 3090 class or better.
-Tested LLM is `qwen2.5:14b`
+Tested LLM is `qwen2.5:14b` Minimum required. Prefered LLM is `qwen2.5:32b` if your hardware can pull it. 
 http://localhost:11434
 
 ## 🐧 Linux setup
@@ -14,6 +14,11 @@ http://localhost:11434
     ```shell
     ollama pull qwen2.5:14b
     ```
+   or, if your GPU can pull it, use the recommended:
+    ```shell
+    ollama pull qwen2.5:32b
+    ```
+   
 3) Optional: Tweak the service.
    Open / create a configuration file for Ollama service:
    ```shell
@@ -47,6 +52,11 @@ ___
 ```shell
 ollama pull qwen2.5:14b
 ```
+or, if your GPU can pull it, use the recommended:
+```shell
+ollama pull qwen2.5:32b
+```
+
 3) Optional: Tweak the configuration.
     - On Windows, these settings are done via user environment variables (no systemd override file).
     - First, quit Ollama completely: right-click the tray icon → Quit (or end the process in Task Manager).
