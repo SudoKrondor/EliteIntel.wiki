@@ -35,10 +35,6 @@ Environment="OLLAMA_KV_CACHE_TYPE=q8_0"     # cashing parameters
 # Environment="OLLAMA_NUM_GPU_LAYERS=10"    # For layered models
 ```
 That's it.
-NOTE: I have tested the application running on the same machine with the game using qwen2.5:14b. You may want to try qwen2.5:32b if you have a second machine dedicated to run LLM only. Minimum requirement is 14b. Anything less will hallucinate.
-If you use other models, let me know which ones work best, chances are many will hallucinate. I found that qwen2.5 specifically works the best.
-
-If you do not have hardware to run the local LLM you have a choice of xAI Grok or Open AI Chat GPT 4. (Grok works better.)
 
 ___
 ## 🪟 MicroSlop Windows setup
