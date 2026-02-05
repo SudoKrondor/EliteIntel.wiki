@@ -1,8 +1,9 @@
-
 ## Local LLM
 Private local LLM requires Ollama setup. You can set it up on your gaming PC, or on a second computer that has a GPU.
 The minimum required GPU must have 24GB or VRAM and decent speed, at least RTX 3090 class or better.
-Tested LLM is `qwen2.5:14b` Minimum required. Prefered LLM is `qwen2.5:32b` if your hardware can pull it. 
+- Tested LLMs are `tulu3:8b` (12GB GPU required) and `qwen2.5:14b` (24GB GPU required) 
+- Prefered LLM is `qwen2.5:32b` if you have a home lab AI dedicated machine. (two 24GB load-balanced GPUs required) 
+
 http://localhost:11434
 
 ## 🐧 Linux setup
