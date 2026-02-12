@@ -132,4 +132,7 @@ For manual installation of the offline Text To Speech (TTS) you will need to [In
 
 
 Run into issues? Ping me, and let’s sort it out. o7, commander!
-👉[**Discord**](https://discord.gg/3qAqBENsBm).👈
+👉[**Matrix**](https://matrix.to/#/#krondor:matrix.org)👈
+
+👉[~~Discord~~ - deprecated❗](https://discord.gg/3qAqBENsBm).👈
+

@@ -101,4 +101,7 @@ Your local data is stored in the local database. The database file is located in
  
 
 Run into issues? Ping me, and let’s sort it out. o7, commander!
-👉[**Discord**](https://discord.gg/3qAqBENsBm).👈
+👉[**Matrix**](https://matrix.to/#/#krondor:matrix.org)👈
+
+👉[~~Discord~~ - deprecated❗](https://discord.gg/3qAqBENsBm).👈
+

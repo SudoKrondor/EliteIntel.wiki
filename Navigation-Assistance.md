@@ -53,3 +53,8 @@ Chasing bio samples like Fungoida in some gnarly mountain range? EI’s got a ga
 - **Spansh Quirks**: If Spansh doesn’t know your system, try nearby stars to get your route rolling.
 
 With EI in your corner, you’re ready to conquer the galaxy or nail that perfect planetary landing. Fly safe and have fun out there, Commander!
+
+### Matrix
+👉[**Matrix**](https://matrix.to/#/#krondor:matrix.org)👈
+
+👉[~~Discord~~ - deprecated❗](https://discord.gg/3qAqBENsBm).👈

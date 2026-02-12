@@ -65,3 +65,8 @@ NOTE: In the app, just do not provide TTS key. And Piper will be used by default
 Personalities and voice switching features are not supported. Defaults to "Professional / Federation"
 
 👉You can [download voices here](https://huggingface.co/rhasspy/piper-voices/tree/main/en)👈
+
+### Matrix
+👉[**Matrix**](https://matrix.to/#/#krondor:matrix.org)👈
+
+👉[~~Discord~~ - deprecated❗](https://discord.gg/3qAqBENsBm).👈

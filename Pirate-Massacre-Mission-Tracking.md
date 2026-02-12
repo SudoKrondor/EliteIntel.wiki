@@ -33,3 +33,8 @@ EI’s not your mom—it won’t nag if you accidentally (or not-so-accidentally
 - **Mix It Up**: If you’re flipping between lawdog and lawbreaker, toggle that *Rogue* personality to keep EI’s vibe in sync with your style.
 
 That’s the deal, Commander! With EI tracking your pirate massacre missions, you’re free to focus on the fun part—blowing stuff up and cashing in. Fly dangerous, and happy hunting!
+
+### Matrix
+👉[**Matrix**](https://matrix.to/#/#krondor:matrix.org)👈
+
+👉[~~Discord~~ - deprecated❗](https://discord.gg/3qAqBENsBm).👈

@@ -49,4 +49,6 @@ Final Tips
 Experiment. Play with it. See what it can do. But always stay in control. If the AI misfires or doesn’t get you, no big deal—just keep flying. Got questions or quirks? Hit me up, and let’s make this app even better. o7, commander.
 
 
-👉[**Discord**](https://discord.gg/3qAqBENsBm).👈
+👉[**Matrix**](https://matrix.to/#/#krondor:matrix.org)👈
+
+👉[~~Discord~~ - deprecated❗](https://discord.gg/3qAqBENsBm).👈

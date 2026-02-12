@@ -67,3 +67,8 @@ OLLAMA_NUM_PARALLEL=2           # runs 2 processes at once, no more
 OLLAMA_KV_CACHE_TYPE=q8_0       # caching parameters
 OLLAMA_NUM_GPU_LAYERS=10      # For layered models (Optional)
 ```
+
+### Matrix
+👉[**Matrix**](https://matrix.to/#/#krondor:matrix.org)👈
+
+👉[~~Discord~~ - deprecated❗](https://discord.gg/3qAqBENsBm).👈

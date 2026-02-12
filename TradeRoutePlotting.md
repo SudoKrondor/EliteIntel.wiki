@@ -46,3 +46,8 @@ Elite Intel now turns your humble cargo hold into a Ferengi profit machine. Hop 
    (Future feature: “Sell whatever junk I’m carrying to the highest bidder” is on the wish list – Rome wasn’t looted in a day.)
 
 Fly prosperous, rake in those credits, and may your hold always be full on the outbound leg! o7
+
+### Matrix
+👉[**Matrix**](https://matrix.to/#/#krondor:matrix.org)👈
+
+👉[~~Discord~~ - deprecated❗](https://discord.gg/3qAqBENsBm).👈

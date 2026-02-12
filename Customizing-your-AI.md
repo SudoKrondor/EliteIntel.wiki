@@ -52,3 +52,8 @@ text into audio. Though command handling and audio response run in parallel, the
 ## Pro Tips for Customization
 
 Experiment with combos! Want a proper Imperial vibe? Go Imperial profile, Betty’s voice, and Professional personality. Feeling like a Federation rebel? Federation profile, Jake’s voice, and Unhinged personality. Mix and match till it feels right. The AI’s built to roll with your style, but it’s still your Sidekick, not the one flying the ship. Keep those controls tight, and have fun messing around with the settings. Got a wild combo or a bug to report? Hit me up, and let’s keep this app soaring. o7, commander.
+
+### Matrix
+👉[**Matrix**](https://matrix.to/#/#krondor:matrix.org)👈
+
+👉[~~Discord~~ - deprecated❗](https://discord.gg/3qAqBENsBm).👈

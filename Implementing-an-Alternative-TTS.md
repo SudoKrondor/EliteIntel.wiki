@@ -475,3 +475,9 @@ What’s happening here?
 ---
 
 If your audio plays with crystal-clear quality and no clicks, you’ve docked at the final station. Congratulations, *Elite Programmer*! You’ve mastered TTS integration, ready to guide commanders across the galaxy with flawless voice synthesis.
+
+
+### Matrix
+👉[**Matrix**](https://matrix.to/#/#krondor:matrix.org)👈
+
+👉[~~Discord~~ - deprecated❗](https://discord.gg/3qAqBENsBm).👈

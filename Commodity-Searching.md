@@ -25,3 +25,8 @@ Trading’s not always smooth sailing, and EI’s working with some limitations.
 - **Community Love**: Found a weird commodity name tripping up the STT? Add it to the dictionary and share that back with me, so I can help others. We’re all in this together!
 
 Fly smart, trade smarter, and good luck out there, Commander!
+
+### Matrix
+👉[**Matrix**](https://matrix.to/#/#krondor:matrix.org)👈
+
+👉[~~Discord~~ - deprecated❗](https://discord.gg/3qAqBENsBm).👈

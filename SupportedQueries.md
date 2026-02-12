@@ -60,3 +60,8 @@ you mean and pick the right query behind the scenes.
 *"What’s growing on this rock?"* → AI runs biome + bio-sample analysis.
 
 Fly safe, Commander! o7
+
+### Matrix
+👉[**Matrix**](https://matrix.to/#/#krondor:matrix.org)👈
+
+👉[~~Discord~~ - deprecated❗](https://discord.gg/3qAqBENsBm).👈

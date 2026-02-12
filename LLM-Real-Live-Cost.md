@@ -34,3 +34,9 @@ Pricing source (Nov 2025):
 - Input tokens:         $0.20 / million
 - Cached input tokens:  $0.05 / million
 - Output tokens:        $0.50 / million
+
+
+### Matrix
+👉[**Matrix**](https://matrix.to/#/#krondor:matrix.org)👈
+
+👉[~~Discord~~ - deprecated❗](https://discord.gg/3qAqBENsBm).👈

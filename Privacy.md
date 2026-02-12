@@ -60,3 +60,7 @@ If we update this policy (say, to add support for a new service or feature), we�
 # Got Questions?
 We’re not hiding in a black hole. If you’ve got questions about this policy or how EliteIntel works, open an issue on GitHub or ping us in the Elite Dangerous community. Fly safe, Commander!
 
+### Matrix
+👉[**Matrix**](https://matrix.to/#/#krondor:matrix.org)👈
+
+👉[~~Discord~~ - deprecated❗](https://discord.gg/3qAqBENsBm).👈

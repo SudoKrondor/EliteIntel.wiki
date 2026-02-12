@@ -25,5 +25,8 @@ qfZ8v7s1ttPQFNKKHnEp3Ea9IQAAkyABAKELPLtTurB8cyWVSuBnGPAJ+VFyBWPT
 
 ```
 
-### Discord
-👉[**Discord**](https://discord.gg/3qAqBENsBm).👈
+### Matrix
+👉[**Matrix**](https://matrix.to/#/#krondor:matrix.org)👈
+
+👉[~~Discord~~ - deprecated❗](https://discord.gg/3qAqBENsBm).👈
+

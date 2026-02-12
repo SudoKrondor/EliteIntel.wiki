@@ -206,3 +206,8 @@ Mastered that? Congrats, commander—you’re promoted to *Elite Programmer*!
 ## Wrap-Up
 
 That’s the deal, *Elite* coder. You’ve got the blueprint to slot your LLM into Elite Intel’s core. Commands trigger actions, queries deliver answers, and chats keep the vibe alive. Test it, tweak it, and ping me on Discord if you hit a snag. Let’s make this AI the slickest Sidekick in the galaxy. o7!
+
+### Matrix
+👉[**Matrix**](https://matrix.to/#/#krondor:matrix.org)👈
+
+👉[~~Discord~~ - deprecated❗](https://discord.gg/3qAqBENsBm).👈

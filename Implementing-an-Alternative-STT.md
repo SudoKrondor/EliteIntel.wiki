@@ -312,3 +312,7 @@ Mastered this? Congratulations, commander—you’re an *Elite Programmer*! Your
 ## Wrap-Up
 
 That’s the blueprint, *Elite Programmer*! Your STT module’s now the slickest Sidekick in the galaxy, turning player mumbles into crystal-clear commands. Test it, tweak it, and ping me on Discord if you hit an asteroid. Let’s keep this app boosting through the stars. o7!
+### Matrix
+👉[**Matrix**](https://matrix.to/#/#krondor:matrix.org)👈
+
+👉[~~Discord~~ - deprecated❗](https://discord.gg/3qAqBENsBm).👈
