@@ -1,22 +1,14 @@
 Yo, commander, you’ve snagged the Elite Intel app from my GitHub, and now you’re staring at it like it’s a Thargoid artifact. No stress—let’s get this beast humming so you can cruise the galaxy with your AI wingman. Here’s the lowdown, gamer to gamer.
 
 ## Windows 🪟
-This app runs on **Java**, that trusty platform Oracle keeps churning out. 
-Stick with **Oracle Java 21**—it’s the latest Long-Term Support (LTS) version, solid as a rock. 
-If you don’t have Java yet, grab it from Oracle’s site and install it. Easy.
-
-👉[**Download Java Here**](https://www.oracle.com/java/technologies/downloads/)👈
-
-
-To make sure it’s good to go:
-1. Hold **Windows Key + R** to pop open the Run box.
-2. Type `cmd` and hit Enter to open the command line.
-3. Type `java -version` and press Enter. You should see something like `java 21.0.7 2025-04-15 LTS`. If not, double-check your install. 
-4. 👉[**Download The App Here**](https://github.com/stone-alex/elite-companion/releases) 👈
-5. Unzip the app package from my GitHub into any folder you like.
-6. To run the app double-tap the run.bat.
-7. 🏁 DONE - [**Configure the app**](UI-and-Configuration-Options)
+1. Grab the [👉**installer here**👈](https://github.com/stone-alex/EliteIntel/releases).
+2. download, click - next - next - done 🏁.
+3. Now the hard part - getting your STT and LLM keys etc. See this guide: [**Configure the app**](UI-and-Configuration-Options) (recommended) 
+4. If you want to run local LLM see [**this guide**](Install-Local-LLM) (requires good strong hardware)
+5. If you want off line text to speech see [**this guide**](OffLineVoiceProcessor) (limited vocalization options)
 ---
+
+
 
 ## Linux 🐧
 ### Easy Installation courtesy of [hrHVN](https://github.com/hrHVN). No sudo required!
