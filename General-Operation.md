@@ -28,6 +28,5 @@ Elite Intel isn’t just a tool; it’s a conversationalist—except in Professi
 
 Experiment with commands and queries to discover what Elite Intel can do. Be clear, stay in control, and have fun. It’s your Sidekick, not your commander. If you hit quirks or have questions, reach out, and let’s improve it together. o7, commander.
 
-👉[**Matrix**](https://matrix.to/#/#krondor:matrix.org)👈
-
-👉[~~Discord~~ - deprecated❗](https://discord.gg/3qAqBENsBm).👈
+----
+Community 👉[**Matrix**](https://matrix.to/#/#krondor:matrix.org)👈

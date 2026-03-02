@@ -46,7 +46,5 @@ EI’s not just about one planet—it’s your galactic tour guide:
 
 This is just a taste of EI’s discovery prowess. Happy exploring, Commander!
 
-### Matrix
-👉[**Matrix**](https://matrix.to/#/#krondor:matrix.org)👈
-
-👉[~~Discord~~ - deprecated❗](https://discord.gg/3qAqBENsBm).👈
+----
+Community 👉[**Matrix**](https://matrix.to/#/#krondor:matrix.org)👈

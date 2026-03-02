@@ -32,11 +32,6 @@ Yo, commander, you’ve snagged the Elite Intel app from my GitHub, and now you�
 
 
 ---
-### To Update: 
-```shell
- bash elite-intel-installer.sh -u
- ```
-
 ### To Uninstall:
 You can **Delete** the app using this script, with the flag `-d`.
 This will primarily remove the installation folder and prompt you for confirmation to delete **ALL** the files, which is not recommended due to the secure storage of API-KEYS, and other profile data.
@@ -66,9 +61,7 @@ Select `n` to download new models, otherwise you wil begin an installation proce
 
 ----
 
-
-
-## (For Linux Chads 💪)
+## (Build from source on Linux 💪)
 Build the latest from source:
 Require git and Java 21. (or newer)
 The app will be installed in `~/.var/app/elite.intel.app`.
@@ -123,8 +116,7 @@ For manual installation of the offline Text To Speech (TTS) you will need to [In
 
 
 
+----
 Run into issues? Ping me, and let’s sort it out. o7, commander!
-👉[**Matrix**](https://matrix.to/#/#krondor:matrix.org)👈
 
-👉[~~Discord~~ - deprecated❗](https://discord.gg/3qAqBENsBm).👈
-
+Community 👉[**Matrix**](https://matrix.to/#/#krondor:matrix.org)👈

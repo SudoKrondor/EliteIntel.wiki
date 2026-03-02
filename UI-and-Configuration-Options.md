@@ -100,8 +100,7 @@ Your local data is stored in the local database. The database file is located in
 - Windows: `%APPDATA%\elite-intel\db\`
  
 
+----
 Run into issues? Ping me, and let’s sort it out. o7, commander!
-👉[**Matrix**](https://matrix.to/#/#krondor:matrix.org)👈
 
-👉[~~Discord~~ - deprecated❗](https://discord.gg/3qAqBENsBm).👈
-
+Community 👉[**Matrix**](https://matrix.to/#/#krondor:matrix.org)👈

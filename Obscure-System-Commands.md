@@ -48,7 +48,5 @@ Beyond basic controls, EI’s got some fancy voice commands that do more than ju
 
 With these obscure commands in your pocket, you’re basically flying with a cheat code for convenience. Get out there, tweak your settings, and own the galaxy, Commander!
 
-### Matrix
-👉[**Matrix**](https://matrix.to/#/#krondor:matrix.org)👈
-
-👉[~~Discord~~ - deprecated❗](https://discord.gg/3qAqBENsBm).👈
+----
+Community 👉[**Matrix**](https://matrix.to/#/#krondor:matrix.org)👈

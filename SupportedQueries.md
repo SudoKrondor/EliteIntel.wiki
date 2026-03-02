@@ -61,7 +61,5 @@ you mean and pick the right query behind the scenes.
 
 Fly safe, Commander! o7
 
-### Matrix
-👉[**Matrix**](https://matrix.to/#/#krondor:matrix.org)👈
-
-👉[~~Discord~~ - deprecated❗](https://discord.gg/3qAqBENsBm).👈
+----
+Community 👉[**Matrix**](https://matrix.to/#/#krondor:matrix.org)👈

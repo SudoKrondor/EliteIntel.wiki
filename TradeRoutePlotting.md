@@ -47,7 +47,5 @@ Elite Intel now turns your humble cargo hold into a Ferengi profit machine. Hop 
 
 Fly prosperous, rake in those credits, and may your hold always be full on the outbound leg! o7
 
-### Matrix
-👉[**Matrix**](https://matrix.to/#/#krondor:matrix.org)👈
-
-👉[~~Discord~~ - deprecated❗](https://discord.gg/3qAqBENsBm).👈
+----
+Community 👉[**Matrix**](https://matrix.to/#/#krondor:matrix.org)👈

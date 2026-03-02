@@ -66,7 +66,5 @@ Personalities and voice switching features are not supported. Defaults to "Profe
 
 👉You can [download voices here](https://huggingface.co/rhasspy/piper-voices/tree/main/en)👈
 
-### Matrix
-👉[**Matrix**](https://matrix.to/#/#krondor:matrix.org)👈
-
-👉[~~Discord~~ - deprecated❗](https://discord.gg/3qAqBENsBm).👈
+----
+Community 👉[**Matrix**](https://matrix.to/#/#krondor:matrix.org)👈

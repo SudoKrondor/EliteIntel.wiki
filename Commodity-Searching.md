@@ -26,7 +26,5 @@ Trading’s not always smooth sailing, and EI’s working with some limitations.
 
 Fly smart, trade smarter, and good luck out there, Commander!
 
-### Matrix
-👉[**Matrix**](https://matrix.to/#/#krondor:matrix.org)👈
-
-👉[~~Discord~~ - deprecated❗](https://discord.gg/3qAqBENsBm).👈
+----
+Community 👉[**Matrix**](https://matrix.to/#/#krondor:matrix.org)👈
