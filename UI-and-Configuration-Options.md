@@ -65,6 +65,18 @@ To hook up Elite Intel with xAI brainpower, you need an xAI API key. Here’s ho
 6. Check the “lock” box next to it to keep it safe.
 
 
+### Choice C) Getting Your Cloude API Key (works best with friendly or rogue)
+To use Anthropics Claude LLM:
+1. Go to **https://platform.claude.com** 👉[Claude Platform](https://platform.claude.com)👈
+2. Sign in with Email or Google account. 
+   **NOTE: This is a passwordless login. they will send you a secret login link via email every time.**
+   
+3. Navigate to Settings | Billing. Put some budget on the account BEFORE you make key. 👈 that is important! The key will not work if you make it on un-budgeted account and add funds later.
+4. Normally there will be a prompt to make a key when you put your first budget in. If:
+5. Go to API Keys. and make a key. 
+6. Enter the key in the UI, check the "lock" and start or re-start services.
+
+
 ### Getting Your Google STT and TTS Keys
 For voice magic (Speech-to-Text and Text-to-Speech), you need Google Cloud key. One key can work for both. Here’s the deal:
 1. Go to **https://cloud.google.com**. 👉[Google Cloud Console](https://console.cloud.google.com/)👈

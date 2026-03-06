@@ -15,7 +15,7 @@ with your info.
 # What Data Do We Handle?
 We don’t collect personal info like your name, address, or favorite station to grab a Lavian Brandy.
 ## Here’s what EliteIntel does deal with:
-- *API Keys:* To talk to our STT, TTS, and LLM services, we use API keys stored encrypted in the SQLite database on your device. These keys are like access codes to the galaxy’s best tech, and we only send them in request headers to the services (Google for STT/TTS, OpenAI or xAI for LLM).
+- *API Keys:* To talk to our STT, TTS, and LLM services, we use API keys stored encrypted in the SQLite database on your device. These keys are like access codes to the galaxy’s best tech, and we only send them in request headers to the services (Google for STT/TTS, Claude, OpenAI or xAI for LLM).
 
 - *Audio Data (STT):* When you use voice commands, your audio gets sent to Google’s Speech-to-Text service to turn it into text. We don’t store or mess with this audio ourselves—it goes straight to Google and follows their Privacy Policy (more on that below).
 
@@ -49,7 +49,7 @@ You’re the captain of your ship, so you’ve got control:
 
 - *Third-Party Policies:* Read up on Google’s, OpenAI’s, or xAI’s privacy policies to understand how they handle data. We rely on them to process your audio, text, and game data, so their rules apply.
 
-- *Delete Your Data:* Since we don’t store your data, there’s nothing for us to delete. If you’re worried about data held by Google, OpenAI, or xAI, check their policies for how to manage it.
+- *Delete Your Data:* Since we don’t store your data, there’s nothing for us to delete. If you’re worried about data held by Google, Claude, OpenAI, or xAI, check their policies for how to manage it.
 
 # Security: Keeping Your Data Safe
 We’re not storing your data, but we still treat those API keys like precious cargo. They’re kept in your local database and only sent securely in request headers. Our app follows Elite Dangerous’s Terms of Service, so no shady stuff here. Plus, being open-source means the community can keep us honest—check our code anytime!
