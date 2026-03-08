@@ -12,38 +12,41 @@ Once the app’s running, you’ll see a clean, no-nonsense UI with:
 - Commander name - if your in-game name is unpronounceable for Text to Speech.
 - Title - basically another way AI will address you by.
 - Session Theme - something short and sweet like "Hunting Pirates" or "Trading Commodies" so AI get's the session vibe.
-- Journal and Bindings directory. On MicroSlop Windows it will default to common location, on Linux, make sim-links see [installation instructions](Installation-and-Configuration)
-- Optional - share your in game data to the community (EDDN). The app uses community data to help you find things, help others. 
+- Journal and Bindings directory. On MicroSlop Windows it will default to common location, on Linux, make sim-links see [installation instructions](Installation-and-Configuration) 
 
 ### Settings Tab
-- Three text fields for API keys (more on that in a sec). (Cloud LLM - cost money - requires key)
-    - leave blank for LLM if you want to use local LLM
-    - leave blank for TTS if you want to use local TTS
+You can run the app completely OFF LINE using local services. But if you want to use Cloud services. 
+The first three fields there for the keys. (More on how to get keys below).
+Cloud services cost money and are charged based on usage, but off-load processing from your computer
+
+- Three text fields for API keys. 
+    - Enter LLM Key or leave blank if you are using local LLM. Supported cloud services are Anthropic/Claude, xAI/Grok and Open AI/ChatGPT
+    - Enter Google Key for Cloud STT or leave blank for STT if you want to use built in Speech To Text.
+    - Enter Google Key for TTS or leave blank for TTS if you want to use local [Piper TTS](OffLineVoiceProcessor).
     - "Locked" check box locks the field to prevent accidental changes.
-- Three fields for setting up local LLM (Local LLM free and private - no key)
+
+- Four fields for setting up local LLM (Local LLM free and private - no key)
+    - [Install local LLM](Install-Local-LLM)  
     - LLM address defaults to localhost, replace with IP of your other PC if you run it separately
-    - Command LLM (responsible for figuring out what you say in the mic - 12b might do the trick)
+    - Command LLM (responsible for figuring out what you say in the mic - 8b might do the trick)
     - Query LLM (responsible for data analysis - 14b bare minimum)
-- One field for STT (Speech to Text) at the moment it is required, and only Google STT supported.
-- One field for TTS (Text to Speech) also Google, same key as STT
-- One field for Local TTS (Piper) leave the TTS key field blanks to use local TTS. Install Piper, see [installation instructions](Installation-and-Configuration).  
-- Speech Throttle
-    - How fast/slow you want the TTS to vocalize.
-- One field for EDSM
-    - Optional, use if you have EDSM key and want to share data with the community. Just another way to give back some love. (if you wish)
+    - [Piper TTS](OffLineVoiceProcessor) a local Text To Speech, defaults to http://localhost:5000/ 
+    
 
-
+### Local STT 
+Comes packaged with the installer. No additional configuration is needed.
 
 ### Local TTS    
 👉👉👉 See [Piper TTS](https://github.com/stone-alex/EliteIntel/wiki/OffLineVoiceProcessor) installation instructions for offline Text To Speech 👈👈👈
 
 ### Local LLM
 👉👉👉 See [Local LLM](Install-Local-LLM) installation instructions for offline LLM 👈👈👈
-
+ 
 
 ___
 
-## No hardware to run local LLM? No problem.
+## No hardware to run local LLM/STT/TTS? No problem. 
+Use Cloud services. Here is how to get the keys
 ___
 ### Choice A) Getting Your OpenAI API Key (more clinical)
 Alternatively, you can use OpenAI for the AI brainpower. Here’s how to set it up:
