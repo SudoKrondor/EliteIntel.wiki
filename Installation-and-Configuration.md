@@ -27,9 +27,20 @@ Yo, commander, you’ve snagged the Elite Intel app from my GitHub, and now you�
     ./elite-intel-installer.sh
    ``` 
    app is installed in `~/.var/app/elite.intel.app`
-   
-4. 🏁 DONE - [**Configure the app**](UI-and-Configuration-Options)
 
+4. Run the installer script with -W to install local Speech To Text. (No need to start/stop this service)
+   ```shell
+    ./elite-intel-installer.sh -W
+   ``` 
+   app is installed in `~/.var/app/elite.intel.app`
+
+5. Run the installer script with -T to install local Text To Speech. (This will also create a shortcut to start it)
+   ```shell
+    ./elite-intel-installer.sh -T
+   ``` 
+   app is installed in `~/.var/app/elite.intel.app`
+   
+6. 🏁 DONE - [**Configure the app**](UI-and-Configuration-Options)
 
 ---
 ### To Uninstall:
