@@ -20,9 +20,9 @@ The first three fields there for the keys. (More on how to get keys below).
 Cloud services cost money and are charged based on usage, but off-load processing from your computer
 
 - Three text fields for API keys. 
-    - Enter LLM Key or leave blank if you are using local LLM. Supported cloud services are Anthropic/Claude, xAI/Grok and Open AI/ChatGPT
-    - Enter Google Key for Cloud STT or leave blank for STT if you want to use built in Speech To Text.
-    - Enter Google Key for TTS or leave blank for TTS if you want to use local [Piper TTS](OffLineVoiceProcessor).
+    - 🧠 Enter LLM Key or leave blank if you are using local LLM. Supported cloud services are Anthropic/Claude, xAI/Grok and Open AI/ChatGPT
+    - 🎤 Enter Google Key for Cloud STT or leave blank for STT if you want to use built in Speech To Text.
+    - 🔊 Enter Google Key for TTS or leave blank for TTS if you want to use local [Piper TTS](OffLineVoiceProcessor).
     - "Locked" check box locks the field to prevent accidental changes.
 
 - Four fields for setting up local LLM (Local LLM free and private - no key)
@@ -31,16 +31,17 @@ Cloud services cost money and are charged based on usage, but off-load processin
     - Command LLM (responsible for figuring out what you say in the mic - 8b might do the trick)
     - Query LLM (responsible for data analysis - 14b bare minimum)
     - [Piper TTS](OffLineVoiceProcessor) a local Text To Speech, defaults to http://localhost:5000/ 
-    
 
-### Local STT 
+
+### 🧠 Local LLM
+👉👉👉 See [Local LLM](Install-Local-LLM) installation instructions for offline LLM 👈👈👈
+
+### 🎤 Local STT 
 Comes packaged with the installer. No additional configuration is needed.
 
-### Local TTS    
+### 🔊 Local TTS    
 👉👉👉 See [Piper TTS](https://github.com/stone-alex/EliteIntel/wiki/OffLineVoiceProcessor) installation instructions for offline Text To Speech 👈👈👈
 
-### Local LLM
-👉👉👉 See [Local LLM](Install-Local-LLM) installation instructions for offline LLM 👈👈👈
  
 
 ___
