@@ -1,64 +1,63 @@
 # EliteIntel Privacy Policy
-Hey there, Commander! Welcome to EliteIntel, your sidekick for navigating the wilds of Elite Dangerous. 
-We’re all about making your galactic adventures smoother, and we take your privacy as seriously as a 
-Thargoid invasion. This policy explains what data we handle, how we use it, and what it means for 
-you—all in plain English (or, well, plain Basic). No legal jargon, just the facts, like a good nav beacon.
+
+Hey there, Commander! Welcome to EliteIntel, your sidekick for navigating the wilds of Elite Dangerous.
+We're all about making your galactic adventures smoother, and we take your privacy as seriously as a
+Thargoid invasion. This policy explains what data we handle, how we use it, and what it means for
+you - all in plain English (or, well, plain Basic). No legal jargon, just the facts, like a good nav beacon.
+
 *Last Updated: October 25, 2025*
 
-# What’s This All About?
-EliteIntel is an open-source app (check out our code here on GitHub) that helps you get the most out of 
-Elite Dangerous. To do that, we use some fancy tech like speech-to-text (STT), text-to-speech (TTS), and 
-large language models (LLM) to process game data and give you helpful insights. But don’t worry—we’re not 
-scooping up your data to sell to the highest bidder at Hutton Orbital. Here’s the lowdown on what we do 
-with your info.
+## What's This All About?
+EliteIntel is an open-source app (check out the code on [GitHub](https://github.com/stone-alex/EliteIntel)) that helps you get the most out of Elite Dangerous. To do that, we use speech-to-text (STT), text-to-speech (TTS), and large language models (LLM) to process game data and give you helpful insights.
 
-# What Data Do We Handle?
-We don’t collect personal info like your name, address, or favorite station to grab a Lavian Brandy.
-## Here’s what EliteIntel does deal with:
-- *API Keys:* To talk to our STT, TTS, and LLM services, we use API keys stored encrypted in the SQLite database on your device. These keys are like access codes to the galaxy’s best tech, and we only send them in request headers to the services (Google for STT/TTS, Claude, OpenAI or xAI for LLM).
+The app is designed to run **completely offline** if you choose - local STT (Whisper), local LLM (Ollama), and local TTS (Piper). In that configuration, nothing leaves your machine. If you use cloud services, here's exactly what goes where.
 
-- *Audio Data (STT):* When you use voice commands, your audio gets sent to Google’s Speech-to-Text service to turn it into text. We don’t store or mess with this audio ourselves—it goes straight to Google and follows their Privacy Policy (more on that below).
+## What Data Do We Handle?
 
-- *Text Data (TTS):* When we turn text into speech for you, that text gets sent to Google’s Text-to-Speech service. Again, we don’t keep it; Google handles it per their rules.
- 
-- *Game Data (LLM):* We send relevant Elite Dangerous game data (like mission details or market info) to an LLM provider (either OpenAI or xAI, depending on your setup) to generate helpful responses. This data stays game-focused and is subject to the provider’s privacy policy.
+We don't collect personal info like your name, address, or favorite station to grab a Lavian Brandy. Here's what EliteIntel does deal with:
 
-# How Do We Use This Data?
-- *API Keys:* These stay in your local database and are only used to authenticate requests to Google, OpenAI, or xAI. Think of them as your ship’s access pass to the galaxy’s tech network.
+- **API Keys:** Used to talk to cloud STT, TTS, and LLM services. Stored encrypted in a local SQLite database on your device. Only sent in request headers to the relevant services (Google for STT/TTS; xAI, OpenAI, or Anthropic for LLM).
 
-- *Audio & Text:* Your voice commands and text go to Google for STT and TTS to make the app’s voice features work. Google processes this data to convert audio to text or text to speech, then discards it unless they’ve got specific reasons outlined in their Privacy Policy (like improving services, but only if you opt in).
+- **Audio Data (STT):** When you use Google STT, your audio is sent to Google's Speech-to-Text service to convert to text. We don't store or handle this audio ourselves. If you use Whisper (local STT), audio never leaves your machine.
 
-- *Game Data:* App does not automatically send every game event to an LLM. Instead, the app collects and stores locally only the data  
-  relevant to the app functionality. It sends snippets of that data to LLM for processing on user request. The LLM does not 
-  have direct access to any game data at all. Not even your commander name is being sent to the LLM. The AI will refer to you
-  by your title, honorific, or by the nickname that you provide in the app settings.
+- **Text Data (TTS):** When using Google TTS, the response text is sent to Google's Text-to-Speech service. If you use Piper (local TTS), nothing leaves your machine.
 
-# Where Does Your Data Go?
-Since EliteIntel is a middleman between you and some awesome third-party services, here’s where your data travels:
-- *Google (STT/TTS):* Audio and text for voice features go to Google Cloud’s STT and TTS services. Google’s Privacy Policy governs how they handle it. Good news: Google typically doesn’t keep your audio or text after processing unless you’ve opted into data retention for specific purposes (we don’t enable this by default).
+- **Game Data (LLM):** Relevant Elite Dangerous data (mission details, market info, scan results, etc.) is sent to your configured LLM to generate helpful responses. This data is game-focused. Your Commander name is never sent - the AI refers to you by your configured title, honorific, or nickname only.
 
-- *OpenAI or xAI (LLM):* Game data sent to the LLM goes to either OpenAI , depending on your configuration. They process it to generate responses, and their privacy policies explain what happens next.
+## How Do We Use This Data?
 
-- *Nowhere Else:* We don’t store your data outside of your computer, share it with random third parties, or use it for anything sneaky. Our code’s open-source, so you can peek under the hood at github.com/stone-alex/EliteIntel to confirm!
+- **API Keys:** Stay in your local database and are only used to authenticate requests to third-party services.
 
-# Your Rights & Choices
-You’re the captain of your ship, so you’ve got control:
-- *Check the Code:* Since EliteIntel is open-source, you can review how we handle data on GitHub. No secrets here!
+- **Audio & Text:** Sent to Google for STT/TTS processing only. Google processes it and discards it unless their own policies specify otherwise (data retention for service improvement is off by default in standard API usage).
 
-- *Configure Your Setup:* You choose which LLM provider (OpenAI or xAI) to use, and you manage the API keys in your local database. Want to switch providers? Just update your config.
+- **Game Data:** The app does not automatically stream every game event to the LLM. It collects and stores relevant data locally, then sends targeted snippets to the LLM when you ask a question or issue a command. The LLM has no persistent access to your game data.
 
-- *Third-Party Policies:* Read up on Google’s, OpenAI’s, or xAI’s privacy policies to understand how they handle data. We rely on them to process your audio, text, and game data, so their rules apply.
+## Where Does Your Data Go?
 
-- *Delete Your Data:* Since we don’t store your data, there’s nothing for us to delete. If you’re worried about data held by Google, Claude, OpenAI, or xAI, check their policies for how to manage it.
+- **Google (STT/TTS):** Audio and text go to Google Cloud services. Governed by [Google's Privacy Policy](https://policies.google.com/privacy).
 
-# Security: Keeping Your Data Safe
-We’re not storing your data, but we still treat those API keys like precious cargo. They’re kept in your local database and only sent securely in request headers. Our app follows Elite Dangerous’s Terms of Service, so no shady stuff here. Plus, being open-source means the community can keep us honest—check our code anytime!
+- **xAI / OpenAI / Anthropic (LLM):** Game data snippets go to whichever cloud LLM you've configured. Governed by their respective privacy policies.
 
-# Changes to This Policy
-If we update this policy (say, to add support for a new service or feature), we’ll let you know via the GitHub repo or in-app. Keep an eye on github.com/stone-alex/EliteIntel for the latest.
+- **Nowhere else:** We don't store your data outside your computer, sell it, or share it with anyone. The code is open-source - you can check every line at [github.com/stone-alex/EliteIntel](https://github.com/stone-alex/EliteIntel).
 
-# Got Questions?
-We’re not hiding in a black hole. If you’ve got questions about this policy or how EliteIntel works, open an issue on GitHub or ping us in the Elite Dangerous community. Fly safe, Commander!
+## Your Rights & Choices
+
+- **Check the Code:** Open-source. No secrets.
+- **Go Fully Offline:** Use Whisper + Ollama + Piper and nothing ever leaves your machine.
+- **Configure Your Providers:** Choose which cloud LLM (if any) you use. Manage keys in your local database.
+- **Delete Your Data:** We don't store it, so there's nothing for us to delete. For data held by Google, xAI, OpenAI, or Anthropic, refer to their respective policies.
+
+## Security
+
+API keys are stored encrypted in a local database and only transmitted securely in request headers. The app follows Elite Dangerous's Terms of Service - no memory reading, no overlays, no shady stuff. Being open-source means the community can (and does) keep us honest.
+
+## Changes to This Policy
+
+If we update this policy (new service support, new features), we'll note it in the GitHub repo and/or in-app. Keep an eye on [github.com/stone-alex/EliteIntel](https://github.com/stone-alex/EliteIntel).
+
+## Got Questions?
+
+Open an issue on GitHub or ping us on Matrix. Fly safe, Commander!
 
 ----
 Community 👉[**Matrix**](https://matrix.to/#/#krondor:matrix.org)👈

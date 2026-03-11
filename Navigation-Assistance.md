@@ -4,7 +4,7 @@ Yo, Commander! EliteIntel (EI) is your trusty Sidekick for getting around the ga
 
 ## Fleet Carrier Road Trips
 
-So, you wanna take your Fleet Carrier on a galactic joyride? Full-on autopilot route plotting is a no-go—ToS says nope to memory hacks and macros. But EI’s got a slick workaround using [Spansh](https://spansh.co.uk) to plan your jumps without breaking the rules. Here’s the deal:
+So, you wanna take your Fleet Carrier on a galactic joyride? Full-on autopilot route plotting is a no-go-ToS says nope to memory hacks and macros. But EI’s got a slick workaround using [Spansh](https://spansh.co.uk) to plan your jumps without breaking the rules. Here’s the deal:
 
 1. **Pop Open the Galaxy Map**: Any map works, doesn’t have to be the fancy Fleet Carrier one.
 2. **Pick Your Target Star**: Find your destination system, hit that “Copy Name” button (last one on the right in the Galaxy Map UI). Boom, star name’s on your clipboard, like you just Ctrl+C’d it.
@@ -20,19 +20,19 @@ Got your route? Here’s how to cruise:
 2. **Get the Next Stop**: Say, “Enter next Fleet Carrier destination.” EI pastes the next system’s name for you.
 3. **Jump!**: Schedule the jump in-game. Rinse and repeat for each leg of the trip.
 
-Why the manual map-opening? The Fleet Carrier map’s buried in menus—on-foot, carrier panel, ship info tab, you name it. EI’s ToS-compliant, so it can’t auto-open that stuff (no memory reading here). You gotta do the clicky-clicky, but EI handles the rest.
+Why the manual map-opening? The Fleet Carrier map’s buried in menus-on-foot, carrier panel, ship info tab, you name it. EI’s ToS-compliant, so it can’t auto-open that stuff (no memory reading here). You gotta do the clicky-clicky, but EI handles the rest.
 
 ## Planet-Hopping to Lat/Long
 
-Need to hit a specific spot on a planet or moon, like some juicy material coords or a bio sample your buddy hyped up on Discord? No nav marker? No prob. Overlays are ToS-banned, but EI’s voice guidance is your wingman. Here’s how to nail it:
+Need to hit a specific spot on a planet or moon, like some juicy material coords or a bio sample your buddy shared on Matrix? No nav marker? No prob. Overlays are ToS-banned, but EI’s voice guidance is your wingman. Here’s how to nail it:
 
 1. **Start the Trek**: Tell EI, “Navigate to latitude 41.4325 longitude -75.2309” (or whatever coords you got). It’ll talk you down from orbit to dirt.
-2. **Orbit Cruising**: Keep your ship at a chill medium speed in supercruise. EI’s text-to-speech has a tiny lag, so don’t zip too fast or you’ll miss the turn. Too slow, though, and you might drop out early. Dark side of the planet? That’s a proper pilot’s challenge—fly by instruments and feel like a boss.
-3. **Glide Time**: When you’re ~400 km out, EI’ll toss in glide angle updates, like “Steep glide angle, -40 degrees.” Your call to glide or swing around for a better angle—EI’s just the navigator, you’re the hotshot pilot.
+2. **Orbit Cruising**: Keep your ship at a chill medium speed in supercruise. EI’s text-to-speech has a tiny lag, so don’t zip too fast or you’ll miss the turn. Too slow, though, and you might drop out early. Dark side of the planet? That’s a proper pilot’s challenge-fly by instruments and feel like a boss.
+3. **Glide Time**: When you’re ~400 km out, EI’ll toss in glide angle updates, like “Steep glide angle, -40 degrees.” Your call to glide or swing around for a better angle-EI’s just the navigator, you’re the hotshot pilot.
 4. **On the Ground**: Post-glide, EI guides you to within 1,000 meters of the spot, then says, “Find a parking spot.” Landed? EI keeps directing in your SRV or on foot ‘til you’re 50 meters from the target.
 5. **Bail Anytime**: Wanna stop? Just say, “Cancel navigation.” EI’s AI gets you, no need for exact words.
 
-**Pro Tip**: If you’re a crack pilot, you’ll stick the landing first try. If not, no sweat—practice makes lethal.
+**Pro Tip**: If you’re a crack pilot, you’ll stick the landing first try. If not, no sweat-practice makes lethal.
 
 ## Exobiology Shenanigans
 
@@ -47,7 +47,7 @@ Chasing bio samples like Fungoida in some gnarly mountain range? EI’s got a ga
 
 ## Pilot’s Survival Guide
 
-- **Talk Like a Human**: EI’s smart enough to get your vibe, so just chat naturally—no need for robotic commands.
+- **Talk Like a Human**: EI’s smart enough to get your vibe, so just chat naturally-no need for robotic commands.
 - **ToS-Safe**: EI steers clear of shady stuff like overlays or memory hacks. All legit, all the time.
 - **Dark Side Flex**: Navigating a planet’s dark side? That’s your chance to shine as an instrument-flying legend.
 - **Spansh Quirks**: If Spansh doesn’t know your system, try nearby stars to get your route rolling.

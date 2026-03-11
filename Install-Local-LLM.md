@@ -1,72 +1,100 @@
 ## Local LLM
-Private local LLM requires Ollama setup. You can set it up on your gaming PC, or on a second computer that has a GPU.
-The minimum required GPU must have 24GB or VRAM and decent speed, at least RTX 3090 class or better.
-- Tested LLMs are `tulu3:8b` (12GB GPU required) and `qwen2.5:14b` (24GB GPU required) 
-- Prefered LLM is `qwen2.5:32b` if you have a home lab AI dedicated machine. (two 24GB load-balanced GPUs required) 
 
-http://localhost:11434
+Running a local LLM keeps everything private, offline, and free (beyond electricity and hardware). It requires [Ollama](https://ollama.com) and a capable GPU.
 
-## 🐧 Linux setup
-1) Install Ollama
+### Minimum Hardware
+To run the game *and* Elite Intel on the **same machine**, you need at minimum an **NVIDIA RTX 3060 with 12 GB VRAM**. That's the floor - it'll run, but don't expect headroom to spare.
+
+### Recommended Models
+| Model | VRAM Required | Notes |
+|---|---|---|
+| `tulu3:8b` | 12 GB | Works for both command and query LLMs. Minimum viable setup. |
+| `qwen2.5:14b` | 24 GB | Better query quality. RTX 3090 class recommended. |
+| `qwen2.5:32b` | 2× 24 GB | Best results. Dedicated AI machine with load-balanced GPUs. |
+
+> **Tip:** You can point Elite Intel at an Ollama instance running on a **separate PC** on your network. If you have a home lab or a spare box with a good GPU, that's a great option - the game PC doesn't carry the load at all.
+
+---
+
+## 🐧 Linux Setup
+
+1. **Install Ollama:**
     ```shell
     curl -fsSL https://ollama.com/install.sh | sh
     ```
-2) Once Ollama is installed, pull the model:
+
+2. **Pull a model:**
+    ```shell
+    ollama pull tulu3:8b
+    ```
+    Or go bigger if your GPU can handle it:
     ```shell
     ollama pull qwen2.5:14b
-    ```
-   or, if your GPU can pull it, use the recommended:
-    ```shell
     ollama pull qwen2.5:32b
     ```
-   
-3) Optional: Tweak the service.
-   Open / create a configuration file for Ollama service:
+
+3. **Optional: Tune the Ollama service.**
+   Create or edit the systemd override file:
    ```shell
-   sudo nano /etc/systemd/system/ollama.service.d/override.conf 
+   sudo nano /etc/systemd/system/ollama.service.d/override.conf
    ```
-4) Here is my configuration, you can add your tweaks here if you know what you are doing:
-```shell
-[Service]
-Environment="OLLAMA_MAX_VRAM=18000000000"   # Limit how much VRAM to use. 
-Environment="OLLAMA_DEBUG=0"                # optional, for troubleshooting 1 = on, 0 = off
-Environment="OLLAMA_NUM_PARALLEL=2"         # runs 2 processes at once, no more
-Environment="OLLAMA_KV_CACHE_TYPE=q8_0"     # cashing parameters
-# Environment="OLLAMA_NUM_GPU_LAYERS=10"    # For layered models
-```
-That's it.
 
-___
-## 🪟 MicroSlop Windows setup
-1) Install Ollama
-    - Go to https://ollama.com/download (it will show the Windows option automatically).
-    - Download OllamaSetup.exe and run it.
-    - No administrator rights are required.
-    - It installs into your user directory (%LOCALAPPDATA%\Programs\Ollama by default) and adds ollama to your PATH.
-    - Ollama will start running in the background (you'll see a tray icon) and auto-start on login.
+4. **Example configuration:**
+    ```shell
+    [Service]
+    Environment="OLLAMA_MAX_VRAM=18000000000"   # Limit VRAM usage (bytes)
+    Environment="OLLAMA_DEBUG=0"                # 1 = on, 0 = off
+    Environment="OLLAMA_NUM_PARALLEL=2"         # Max parallel processes
+    Environment="OLLAMA_KV_CACHE_TYPE=q8_0"     # Cache parameters
+    # Environment="OLLAMA_NUM_GPU_LAYERS=10"    # For layered models
+    ```
 
-2) Once Ollama is installed, pull the model (open Command Prompt or PowerShell):
-```shell
-ollama pull qwen2.5:14b
-```
-or, if your GPU can pull it, use the recommended:
-```shell
-ollama pull qwen2.5:32b
-```
+That's it for Linux.
 
-3) Optional: Tweak the configuration.
-    - On Windows, these settings are done via user environment variables (no systemd override file).
-    - First, quit Ollama completely: right-click the tray icon → Quit (or end the process in Task Manager).
-    - Open Settings (Windows 11) or Control Panel (Windows 10) → search for "environment variables".
-    - Click Edit environment variables for your account (user variables, not system).
-    - Add or edit these variables ONE AT A TIME (click New for each):
-```text
-OLLAMA_MAX_VRAM=18000000000     # Limit how much VRAM to use.
-OLLAMA_DEBUG=0                  # optional, for troubleshooting (1 = on, 0 = off)
-OLLAMA_NUM_PARALLEL=2           # runs 2 processes at once, no more
-OLLAMA_KV_CACHE_TYPE=q8_0       # caching parameters
-OLLAMA_NUM_GPU_LAYERS=10      # For layered models (Optional)
-```
+---
+
+## 🪟 Windows Setup
+
+1. **Install Ollama:**
+   - Go to 👉[https://ollama.com/download](https://ollama.com/download)👈 (Windows option shown automatically).
+   - Download and run `OllamaSetup.exe`. No admin rights required.
+   - Installs to `%LOCALAPPDATA%\Programs\Ollama` and adds `ollama` to your PATH.
+   - Ollama runs in the background (tray icon) and auto-starts on login.
+
+2. **Pull a model** (open Command Prompt or PowerShell):
+    ```shell
+    ollama pull tulu3:8b
+    ```
+    Or go bigger:
+    ```shell
+    ollama pull qwen2.5:14b
+    ollama pull qwen2.5:32b
+    ```
+
+3. **Optional: Tune the configuration.**
+   - Quit Ollama first: right-click tray icon → Quit (or kill it in Task Manager).
+   - Open **Settings → search "environment variables"**.
+   - Click **Edit environment variables for your account**.
+   - Add these one at a time (click New for each):
+    ```
+    OLLAMA_MAX_VRAM=18000000000     # Limit VRAM usage (bytes)
+    OLLAMA_DEBUG=0                  # 1 = on, 0 = off
+    OLLAMA_NUM_PARALLEL=2           # Max parallel processes
+    OLLAMA_KV_CACHE_TYPE=q8_0       # Cache parameters
+    OLLAMA_NUM_GPU_LAYERS=10        # For layered models (optional)
+    ```
+
+---
+
+## Wiring it up in Elite Intel
+
+Once Ollama is running, head to the **Settings tab** in Elite Intel:
+- Leave the **LLM Key** field blank.
+- Check **☑ Use** next to the local LLM option for whichever role you want local (commands, queries, or both). Unchecking one routes that prompt type to cloud instead - so you can mix local commands with a cloud query LLM or vice versa.
+- Set **LLM Address** to `localhost` (or the IP of your Ollama machine if it's on another PC).
+- Set **Command LLM** - handles interpreting your voice commands. `tulu3:8b` works well.
+- Set **Query LLM** - handles data analysis. `tulu3:8b` minimum; bigger models give better results.
+- Hit **Stop → Start** on the AI tab to apply changes.
 
 ----
 Community 👉[**Matrix**](https://matrix.to/#/#krondor:matrix.org)👈

@@ -1,122 +1,130 @@
-
 # Meet the UI
 
-Once the app’s running, you’ll see a clean, no-nonsense UI with:
-### AI tab.
-- Start / Stop service
-- Recalibrate Audio (run this to calibrate the app to your room noise level, mic / audio setup)
-- Streaming mode on/off. When ON app will ignore you unless you say word "Computer"
-- Voice Input on/off. Turns the listening on/off. When Off, App will not hear you at all.
+Once the app's running, you'll see a clean, no-nonsense UI with three tabs: **AI**, **Player**, and **Settings**.
+
+---
+
+### AI Tab
+This is the main/default tab.
+
+- **Start / Stop Services** - Toggles the AI stack on/off. Any time you change service settings, stop and restart here - services don't reload automatically.
+- **Recalibrate Audio** - Calibrates the app to your room noise level, mic, and audio setup. Do this on first run and any time your hardware changes. Worth it.
+- **Streaming Mode on/off** - When ON, the app ignores you unless you say "Computer" first. Great for Twitch/YouTube streams or when winged up with others.
+- **Voice Input on/off** - Turns listening on/off completely. When Off, the app won't hear you at all.
 
 ### Player Tab
-- Commander name - if your in-game name is unpronounceable for Text to Speech.
-- Title - basically another way AI will address you by.
-- Session Theme - something short and sweet like "Hunting Pirates" or "Trading Commodies" so AI get's the session vibe.
-- Journal and Bindings directory. On MicroSlop Windows it will default to common location, on Linux, make sim-links see [installation instructions](Installation-and-Configuration) 
+- **Commander Name** - If your in-game name is unpronounceable for Text-to-Speech, put something easier here.
+- **Title** - Another way the AI will address you. Squadron rank, honorific, whatever floats your ship.
+- **Session Theme** - Something short like "Hunting Pirates" or "Deep Space Exploration" so the AI gets the session vibe from the start.
+- **Journal and Bindings Directory** - On Windows this defaults to the standard location automatically. On Linux, set up symlinks as described in the [installation guide](Installation-and-Configuration).
 
 ### Settings Tab
-You can run the app completely OFF LINE using local services. But if you want to use Cloud services. 
-The first three fields there for the keys. (More on how to get keys below).
-Cloud services cost money and are charged based on usage, but off-load processing from your computer
+This is where you wire up the services. The app can run **fully offline** using local services, use cloud services, or **mix and match however you like**.
 
-- Three text fields for API keys. 
-    - 🧠 Enter LLM Key or leave blank if you are using local LLM. Supported cloud services are Anthropic/Claude, xAI/Grok and Open AI/ChatGPT
-    - 🎤 Enter Google Key for Cloud STT or leave blank for STT if you want to use built in Speech To Text.
-    - 🔊 Enter Google Key for TTS or leave blank for TTS if you want to use local [Piper TTS](OffLineVoiceProcessor).
-    - "Locked" check box locks the field to prevent accidental changes.
+Each local service has its own **☑ Use** checkbox. When checked, the app uses the local service. When unchecked, it falls back to cloud (and will complain in the AI tab console if no key is provided for that service). This means you can, for example, run a local LLM for commands but cloud for queries, or use Whisper locally while routing TTS to Google. Mix freely. Stop and restart services on the AI tab any time you change these.
 
-- Four fields for setting up local LLM (Local LLM free and private - no key)
-    - [Install local LLM](Install-Local-LLM)  
-    - LLM address defaults to localhost, replace with IP of your other PC if you run it separately
-    - Command LLM (responsible for figuring out what you say in the mic - 8b might do the trick)
-    - Query LLM (responsible for data analysis - 14b bare minimum)
-    - [Piper TTS](OffLineVoiceProcessor) a local Text To Speech, defaults to http://localhost:5000/ 
+---
 
+**🧠 LLM (AI Brain)**
 
-### 🧠 Local LLM
-👉👉👉 See [Local LLM](Install-Local-LLM) installation instructions for offline LLM 👈👈👈
+*Cloud option:* Enter your API key for xAI, OpenAI, or Anthropic/Claude. You cannot select specific models - the app uses a fixed model per provider:
+- **xAI**: `grok-4-1-fast-non-reasoning`
+- **OpenAI**: `gpt-4.1-mini` (commands) / `gpt-5.2` (queries)
+- **Anthropic/Claude**: see [cost guide](LLM-Real-Live-Cost) for notes
 
-### 🎤 Local STT 
-Comes packaged with the installer. No additional configuration is needed.
+*Local option:* Leave the key blank, fill in the local LLM fields below, and check **☑ Use** next to the local LLM. See [Local LLM guide](Install-Local-LLM).
+- **LLM Address** - defaults to `localhost`. Replace with the IP of another PC if Ollama runs on a separate box.
+- **Command LLM** - handles voice command interpretation. `tulu3:8b` works well.
+- **Query LLM** - handles data analysis. `tulu3:8b` is the minimum; bigger models give better results.
 
-### 🔊 Local TTS    
-👉👉👉 See [Piper TTS](https://github.com/stone-alex/EliteIntel/wiki/OffLineVoiceProcessor) installation instructions for offline Text To Speech 👈👈👈
+---
 
- 
+**🎤 Speech-to-Text (STT)**
 
-___
+*Local option (recommended):* Check **Built In Speech Recognition ☑ Use** to activate the Whisper STT engine. No key needed. Ships with the Windows installer; Linux users run `installer.sh -W`.
 
-## No hardware to run local LLM/STT/TTS? No problem. 
-Use Cloud services. Here is how to get the keys
-___
-### Choice A) Getting Your OpenAI API Key (more clinical)
-Alternatively, you can use OpenAI for the AI brainpower. Here’s how to set it up:
-1. Go to **https://platform.openai.com/**. 👉[OpenAI Platform](https://platform.openai.com/)👈
-2. Sign up or log in to your OpenAI account.
+*Cloud option (legacy):* Enter a Google Cloud key. Note that Google STT v1 is deprecated and Google may drop support for it in the future. Whisper is the better long-term bet.
+
+---
+
+**🔊 Text-to-Speech (TTS)**
+
+*Local option:* Check **☑ Use** next to Piper TTS and leave the Google TTS key blank. Piper address defaults to `http://localhost:5000/`. See [Piper TTS guide](OffLineVoiceProcessor).
+
+*Cloud option:* Enter a Google Cloud key for Google TTS (14 voices, full personality support).
+
+---
+
+**Lock checkboxes** - Tick these next to each key field to prevent accidental changes. Keep those keys private - the app encrypts and stores them in a local database.
+
+---
+
+## No Hardware for Local Services? No Problem.
+Use cloud. Here's how to get the keys.
+
+---
+
+### Choice A) Getting Your xAI API Key (more roguelike)
+1. Head to 👉[xAI Console](https://console.x.ai/)👈
+2. Sign up or log in.
 3. Navigate to the API section and generate a new API key.
-4. Ensure your account is authorized to use the **gpt-4.1-mini** model.
-5. Copy the key and paste it into the **LLM** field in the app’s UI.
-6. Check the “lock” box next to it to secure it.
+4. Add some tokens to your account. ($50 will last a very long time - see [cost breakdown](LLM-Real-Live-Cost).)
+5. Paste the key into the **LLM** field and check the lock box.
 
-
-### Choice B) Getting Your xAI API Key (more roguelike)
-To hook up Elite Intel with xAI brainpower, you need an xAI API key. Here’s how:
-1. Head to **https://x.ai/api**. 👉[xAI Console](https://console.x.ai/)👈
-2. Sign up or log in to your xAI account.
+### Choice B) Getting Your OpenAI API Key (more clinical)
+1. Go to 👉[OpenAI Platform](https://platform.openai.com/)👈
+2. Sign up or log in.
 3. Navigate to the API section and generate a new API key.
-4. Add tokens to your account. ($50 worth of tokens will last you for a nice long time)
-5. Copy that key and paste it into the **LLM** field in the app’s UI.
-6. Check the “lock” box next to it to keep it safe.
+4. Paste the key into the **LLM** field and check the lock box.
 
+### Choice C) Getting Your Anthropic/Claude API Key (works well with Friendly or Rogue)
+1. Go to 👉[Claude Platform](https://platform.claude.com)👈
+2. Sign in with email or Google. **Note: Passwordless login - they'll email you a magic link every time.**
+3. Go to **Settings → Billing** and add budget *before* creating a key. A key created on an unfunded account won't work even if you add credits later.
+4. Go to **API Keys** and create a key.
+5. Paste it into the **LLM** field, check the lock box, and start or restart services on the AI tab.
 
-### Choice C) Getting Your Cloude API Key (works best with friendly or rogue)
-To use Anthropics Claude LLM:
-1. Go to **https://platform.claude.com** 👉[Claude Platform](https://platform.claude.com)👈
-2. Sign in with Email or Google account. 
-   **NOTE: This is a passwordless login. they will send you a secret login link via email every time.**
-   
-3. Navigate to Settings | Billing. Put some budget on the account BEFORE you make key. 👈 that is important! The key will not work if you make it on un-budgeted account and add funds later.
-4. Normally there will be a prompt to make a key when you put your first budget in. If:
-5. Go to API Keys. and make a key. 
-6. Enter the key in the UI, check the "lock" and start or re-start services.
+### Getting Your Google TTS Key (optional / legacy STT)
+One Google Cloud key works for both STT and TTS if you use them.
 
+> ⚠️ **Google STT note:** The app uses Google STT v1, which is deprecated. Google may drop support at some point. The built-in Whisper STT is recommended instead and requires no Google account or API key.
 
-### Getting Your Google STT and TTS Keys
-For voice magic (Speech-to-Text and Text-to-Speech), you need Google Cloud key. One key can work for both. Here’s the deal:
-1. Go to **https://cloud.google.com**. 👉[Google Cloud Console](https://console.cloud.google.com/)👈
-2. Sign in or create a Google Cloud account
-3. Create a new project in the Google Cloud Console.
-4. Enable the **Cloud Speech-to-Text API** and **Cloud Text-to-Speech API** for your project.
-5. Go to the “Credentials” section, create an API key, and copy it.
-6. Paste the key into the **Speech to Text** and **Text to Speech** fields in the app’s UI.
-7. Check the “lock” boxes to secure them.
+1. Go to 👉[Google Cloud Console](https://console.cloud.google.com/)👈
+2. Sign in or create an account.
+3. Create a new project.
+4. Enable the **Cloud Speech-to-Text API** and/or **Cloud Text-to-Speech API** for your project.
+5. Go to **Credentials**, create an API key, and copy it.
+6. **Important - restrict the key:** Click on the key you just created. On the key detail page, click the **Restrict key** radio button. A dropdown appears - tick the checkbox next to each API you enabled (STT and/or TTS), then hit **Save**.
+7. Paste the key into the **Speech to Text** and/or **Text to Speech** fields in the app. Check the lock boxes.
 
-## Step 1: Configure the Settings Tab
+---
 
-Here’s what’s what in the **Settings** tab:
-- **Enter your keys**. If you are using Piper TTS, leave the TTS key field blank.
-- **Save Configuration**: Saves your API keys. Make sure those “lock” checkboxes are ticked so you don’t accidentally wipe them. And yo, keep those keys private—don’t share ‘em! The app encrypts your keys and stores them inside local database.
+## Step-by-Step First-Time Setup
 
+### Step 1: Settings Tab
+- Enter your cloud keys, or configure local services and check their **☑ Use** boxes.
+- Tick the lock checkboxes next to any keys you've entered.
+- Mix and match freely - local for some services, cloud for others. Just make sure the right **☑ Use** boxes reflect what you want.
 
-## Step 2: Set Up the Player Tab
-- **Commander Name**: this is an alternative name for the AI to refer to you, if your in-game name is a tongue-twister.
-- **Title**: Optional field, if you are in a squadron, and you guys have in-squad titles. This is another way for the AI to refer to you.
-- **Session Theme**: A short description for AI to understand what you are doing this session. Example: "Exploration and Discovery", or "Bounty Hunting", or "Pirating" or "Colonisation", or "Trade" etc.
-- **Journal and Bindings Directories**: On Windows, most likely the app will detect your journal and bindings folders automatically. On Linux, you need to select the linked directories as indicated in [Installation](Installation-and-Configuration) guide.
+### Step 2: Player Tab
+- **Commander Name**: Alternative name if your callsign is a TTS tongue-twister.
+- **Title**: Squadron rank or honorific. Optional.
+- **Session Theme**: Short description of your session. Examples: "Exploration and Discovery", "Bounty Hunting", "Trade Run", "Colonisation".
+- **Journal and Bindings Directories**: Windows auto-detects. Linux users, see the [Installation guide](Installation-and-Configuration) for symlink setup.
 
+### Step 3: AI Tab
+- **Recalibrate Audio**: Do this first, and every time your hardware changes.
+- **Start Services**: Fires everything up. Start talking.
+- **Streaming Mode**: Prefix commands with "Computer" when streaming or winged up.
+- **Voice Input Off**: Kills listening entirely. Toggle back on manually.
 
-## Step 3: AI Tab
-- **Start Services**: Toggles the cloud services on/off. Hit this to get the AI listening.
-- **Toggle Streaming Mode**: Stops the AI from reacting unless you say its voice name or prefix commands with “computer.” Perfect for streaming on Twitch or YouTube, or when you’re winged up and don’t want the AI butting in. Say “Turn streaming mode on” or “computer, turn streaming mode off” to flip it. Heads-up: Speech-to-Text still transcribes everything, so the more you yak, the more you pay.
-- **Privacy Mode**: Shuts off Speech-to-Text completely. No transcription, no cloud chatter—total silence. You can’t toggle this back on with voice, so uncheck it manually when you’re ready.
+---
 
-
-Your local data is stored in the local database. The database file is located in:
-- Linux: `~/.local/share/elite-intel/elite-intel/db/`
-- Windows: `%APPDATA%\elite-intel\db\`
- 
+Your local data lives here:
+- **Linux:** `~/.local/share/elite-intel/elite-intel/db/`
+- **Windows:** `%APPDATA%\elite-intel\db\`
 
 ----
-Run into issues? Ping me, and let’s sort it out. o7, commander!
+Run into issues? Drop by Matrix and let's sort it out. Bug reports and pull requests always welcome! o7, commander!
 
 Community 👉[**Matrix**](https://matrix.to/#/#krondor:matrix.org)👈

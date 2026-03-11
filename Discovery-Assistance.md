@@ -4,11 +4,11 @@ Welcome to the wild frontier, Commander! Elite Intel (EI), your trusty Sidekick,
 
 ## Exploring the Unknown
 
-Picture this: you’ve just dropped out of hyperspace into a star system so fresh it’s not even a blip on EDSM. You’re the pioneer here, Commander—first of your kind to gaze upon this stellar wonder. EI’s got you covered:
+Picture this: you’ve just dropped out of hyperspace into a star system so fresh it’s not even a blip on EDSM. You’re the pioneer here, Commander-first of your kind to gaze upon this stellar wonder. EI’s got you covered:
 
 - **Undiscovered Systems**: As soon as you exit hyperspace, EI checks if the system is uncharted. If no one’s been here before and discovery announcements are enabled, it’ll give you a heads-up: “Congrats, you’re the first! Let’s make history.”
 - **Toggle Announcements**: Want to control the chatter? Just say, “Discovery announcements ON” or “Discovery announcements OFF” to toggle automated exploration announcements. Perfect for when you want silence to soak in the cosmic vibes or need those alerts back on for the thrill of discovery.
-- **FSS Scanning**: Fly a safe distance from the parent star, then say something like, “Open FSS and give us a good scan.” As long as “FSS” and “Scan” are in your command, EI will fire up the Filtered Spectrum Scanner and run a preliminary sweep. Now it’s your turn to play the explorer mini-game—hunt for planets, moons, and signals like a galactic detective.
+- **FSS Scanning**: Fly a safe distance from the parent star, then say something like, “Open FSS and give us a good scan.” As long as “FSS” and “Scan” are in your command, EI will fire up the Filtered Spectrum Scanner and run a preliminary sweep. Now it’s your turn to play the explorer mini-game-hunt for planets, moons, and signals like a galactic detective.
 - **Post-Scan Analysis**: Once you’ve identified all bodies in the system, EI crunches the data. Ask it, “Which planets have bio signals?” or “Any juicy geological sites?” EI will summarize the best worlds to visit, like a travel agent for extraterrestrial hotspots. For example, it might point out a planet with seven bio species and another with six, so you can prioritize your adventure.
 
 ## Surface Exploration Made Easy
@@ -35,7 +35,7 @@ Got specific coordinates from a previous scan or a hot tip? Just tell EI, “Nav
 
 ## System-Wide Insights
 
-EI’s not just about one planet—it’s your galactic tour guide:
+EI’s not just about one planet-it’s your galactic tour guide:
 
 - **Sample Tracking**: Ask, “What bio samples have we collected?” EI will report your progress, like “You’ve collected 3 samples from Planet A and 2 from Planet B, with 1 sample left on Planet C.” This persists even if you leave and return to the system.
 - **Profit Estimates**: Curious about your payday? Ask, “What’s the potential profit from this system?” EI estimates your earnings based on the data you’ve gathered.

@@ -1,52 +1,84 @@
-# Obscure System Commands You Didn’t Know You Needed
+# Obscure System Commands You Didn't Know You Needed
 
-What’s good, Commander? EliteIntel (EI) keeps its UI leaner than a stripped-down Sidewinder—no clunky menus or endless settings to fiddle with. But don’t let that fool ya; this app’s packed with hidden tricks you can toggle or trigger with a quick voice command. These obscure commands are like secret handshake moves for your Sidekick, and they’re all TOS-compliant, so no worries about the *Elite Dangerous* rulebook. Let’s dive into the cool stuff you can do just by chatting with EI!
+What's good, Commander? EliteIntel keeps its UI leaner than a stripped-down Sidewinder - no clunky menus, no endless settings. But don't let that fool you; this app is packed with tricks you can toggle or trigger with a quick voice command. All TOS-compliant, all accessible just by chatting. Let's get into the good stuff.
 
-## Toggleable Goodies
+## Toggleable Settings
 
-EI’s got some slick settings you can flip on or off with natural language. Just talk like you would to a buddy at the bar. Here’s the rundown:
+Flip these on or off just by talking naturally:
 
-- **Route Announcements [On/Off]**: Say, “Turn Route Announcements On.” EI’ll yap about your next jump—stuff like whether the star’s scoopable, system security level, or other handy tidbits. Flip it to “Off,” and it shuts up, but you can still ask about your route anytime. *Default: On*
-- **Discovery Announcements [On/Off]**: Say, “Turn Discovery Announcements On.” EI’ll ping you about cool finds, like being the first to map a system, high-value planets, or bio signals. Turn it “Off” to keep things quiet, but you can still grill EI for the deets whenever. *Default: On*
-- **Add Mining Target [Material Name]**: Try, “Add Mining Target Painite.” EI’ll flag prospector limpet hits for that material, so you know when you’ve struck gold (or Painite). No target set? It stays off. *Default: Off*
-- **Radio Chatter [On/Off]**: Say, “Turn On the Radio.” EI’ll vocalize spicy radio transmissions—like pirate threats before they try to gank you—while skipping boring stuff like cruise ship ads or “system channel entered” spam. Great for cargo runs to catch trouble early. *Default: Off*
+- **Route Announcements [On/Off]**: "Turn Route Announcements On." EI yaps about your next jump - whether the star's scoopable, system security, and other handy tidbits. Off = silence, but you can still ask anytime. *Default: On*
+- **Discovery Announcements [On/Off]**: "Turn Discovery Announcements On." EI pings you about first-mapped systems, high-value planets, bio signals, and the like. *Default: On*
+- **Mining and Material Announcements [On/Off]**: "Turn Mining Announcements On." EI flags prospector limpet hits and material finds. *Default: Off*
+- **Add Mining Target [Material Name]**: "Add Mining Target Painite." EI will flag hits for that specific material. No target set = stays off. *Default: Off*
+- **Radio Chatter [On/Off]**: "Turn On the Radio." EI vocalizes spicy radio transmissions - pirate threats before they try to gank you - while filtering out boring noise like cruise ship ads. Great for cargo runs. *Default: Off*
+- **Streaming Mode [On/Off]**: "Set Streaming Mode On." EI ignores you unless you prefix with "Computer." Perfect for Twitch/YouTube or when winged up. Say "Computer, turn streaming mode off" to flip it back.
+- **Night Vision [On/Off]**: "Night vision on." Toggles night vision in ship or SRV.
+- **Headlights [On/Off]**: "Headlights on."
+- **Drive Assist [On/Off]**: "Drive assist off."
 
-## Custom Commands That Slap
+## Navigation & Finding Things
 
-Beyond basic controls, EI’s got some fancy voice commands that do more than just mash buttons. These are built to save time, especially for VR pilots dealing with cloud lag. Here’s the good stuff:
+Beyond basic route plotting, EI's got smarts for hunting down specific things:
 
-- **Power Distribution**: Say, “All power to shields,” “engines,” “weapons,” or “Equalize power.” EI rebalances your pips in one go—no tedious single-pip commands that put VR players behind the curve thanks to that 750ms cloud delay. Shields for tanking, engines for zooming, weapons for blasting, or equalize to reset.
-- **Exit to HUD**: Stuck in menu hell? Say, “Exit to HUD” (or something close). EI backs you out of those nested menus faster than you can say “loop of shame,” aiming to land you on your heads-up display. No more spamming “UI Back” 20 times.
-- **FSS Scan**: Say, “Open FSS and scan” or just “Honk.” EI triggers a preliminary discovery scan to light up those system signals. Exploration made easy.
-- **Clear Codex Entries**: Wanna wipe your scanned codex entries for some reason? Say, “Clear Codex Entries.” Poof, they’re gone. Use with caution, though—why’d you wanna do that anyway?
-- **Clear Cache**: Say, “Clear Cache.” This nukes your session cache for a fresh start. It’s a big red button, so only use it if things are seriously borked. *Proceed with caution!*
-- **Plot Route to Fleet Carrier**: Got a carrier? Say, “Plot Route to Fleet Carrier.” EI charts a course to its last known system. Handy for getting back to your mobile base.
-- **Take Me Home**: Say, “Take Me Home.” EI plots a route to your home system (whatever you’ve set as your main hub). Perfect for when you’re homesick.
-- **Set Home System**: Say, “Set as home system.” EI marks your current system as your home base. Home is where the heart (or ship) is.
-- **Set Optimal Speed**: Say, “Set optimal speed.” EI cranks your throttle to 75%, triggering the game’s auto-speed adjuster in supercruise. Say it ~20 seconds from your target to dodge the dreaded loop of shame. No more overshooting stations!
-- **Navigate to Landing Zone**: Say, “Navigate to landing zone.” EI guides you to your last known ground landing coords (not a station pad, but that sweet dirt spot you parked on).
-- **Navigate to Bio Sample**: Say, “Navigate to last codex entry” or “Navigate to bio sample.” EI takes you to the nearest bio codex entry you’ve scanned. If you’re hunting a specific genus (like Frutexa), it’ll prioritize matching entries or let you know, “No matching codex entries found.”
-- **Navigate to Coordinates [Latitude/Longitude]**: Say, “Navigate to coordinates 41.4325/-75.2309.” EI guides you from orbit to within 50 meters of the spot, even in pitch-black darkness. Landing on a dark planet with no markers? That’s the ultimate pilot flex. Nail it with instruments or practice ‘til you’re a pro.
-- **Find nearest Human/Guardian tech broker**: Say "Find nearest Human tech broker" or "Find nearest Guardian tech broker" EI will find the nearest one to you and plot route. Once you are there you can ask EI "remind me where we need to go", to get a reminder of the station or port.
-- **Find a mining location to get some Tritium**: Say "Find where we can mine some carrier fuel within X light years". EI will find a star system with a planet that has Tritium reach rings within the radius specified and plot a route for you.
-- **Run biome analysis on star system / planet name**: EI will analyze the biome data and will let you know what species are probable at that location.
-- **Plot a Fleet Carrier route to a star system**: Open Gallaxy map, select a star, copy the name in to clipboard (last button in the column on the right), and ask EI to plot freet carrier route. If the star is in Spansh, it will plot your route.
-- **Use plotted fleet carrier route**: Open Gallaxy map in fleet carrier mode, and ask EI to enter next Fleet Carrier destination.
-- **How long can my fleet carrier operate?**: Ask EI "open fleet carrier data and tell me how long can we operate". It will calculate how many weeks you have for ops.
-- **What is the current range of my fleet carrier?**: Ask EI "What is the range of our fleet carrier". It will look at available data for tritium fuel in depo and your carrier storage to calculate worst case scenario range.
-- **Navigate to coordinates on a planet**: Ask EI "Navigate to latitude X longitude Y" and fly on instruments. (require good flying skill to pull that off, especially on a dark side of the planet).
-- **Where can I buy carrier fuel**: Just ask that. And EI will plot a route to a market with a best price within range.
-- Other queries are being worked on, including trade routes and more.
+- **Navigate to Coordinates**: "Navigate to latitude 41.4325 longitude -75.2309." EI guides you from orbit to within 50 meters, even on the dark side of a planet. That last part is a proper pilot challenge - instruments only.
+- **Navigate to Bio Sample / Codex Entry**: "Navigate to next bio sample" or "Navigate to nearest codex entry." EI takes you to the closest tagged biological. If you're hunting a specific genus (like Frutexa), it'll prioritize matching entries.
+- **Navigate to Landing Zone**: "Navigate to landing zone." Takes you to your last known ground landing coordinates.
+- **Navigate to Fleet Carrier**: "Navigate to carrier" or "Return to base." Plots a route to your carrier's last known system.
+- **Take Me Home**: "Take me home." Plots a route to your configured home system.
+- **Set Home System**: "Set as home system." Marks your current system as home base.
+- **Plot Fleet Carrier Route**: Open the galaxy map, select a star, copy its name (last button on the right in the Galaxy Map UI), then say "Calculate Fleet Carrier Route." If the system is in Spansh, EI builds the route.
+- **Enter Next Fleet Carrier Destination**: Open the Fleet Carrier galaxy map, click the top text field, then say "Enter next Fleet Carrier destination." EI pastes in the next system name.
+- **Find Nearest Human/Guardian Tech Broker**: "Find nearest Human tech broker." EI plots a route. Once there, say "Remind me where we need to go" for a station reminder.
+- **Find Nearest Material Trader**: "Find nearest raw material trader" / "encoded" / "manufactured." Same deal - finds and plots.
+- **Find Brain Trees**: "Find brain trees within 500 light years." EI scouts Guardian biology.
+- **Find Mining Location**: "Find where we can mine some Osmium within 200 light years." EI finds a system with the right rings and plots the route.
+- **Find Carrier Fuel (Tritium)**: "Find where we can mine some carrier fuel within 300 light years." EI hunts ring systems with Tritium.
+- **Find Commodity**: "Find where we can buy Bromellite within 150 light years." EI hits EDSM and plots to the best market.
+- **Find Nearest Vista Genomics**: "Find nearest Vista Genomics." Plots a route so you can cash in those bio samples.
+- **Find Nearest Fleet Carrier**: "Find nearest Fleet Carrier." Useful when you need one in a pinch.
 
-## Pilot’s Survival Guide
+## Combat & Mission Commands
 
-- **Talk Your Way**: EI’s AI gets you, so no need for robot-speak. Just chat naturally—“Yo, EI, set my home system” works fine.
-- **ToS-Safe**: All these commands are legit, no memory hacks or overlays. EI plays by the *Elite Dangerous* rules.
-- **VR Lag Hack**: Commands like power distribution and “Exit to HUD” are lifesavers for VR players stuck with cloud processing delays. EI’s got your back.
-- **Dark-Side Swagger**: Navigating to coords on a planet’s dark side? Channel your inner ace pilot. It’s tough, but pulling it off feels *so* good.
-- **Experiment Freely**: Try out these commands and see what clicks. EI’s flexible, so mess around and find your flow.
+- **Find Hunting Grounds**: "Find hunting grounds." EI scouts nearby Haz RES or combat zones that match your mission parameters.
+- **Plot Reconnaissance Route**: "Navigate / plot recon route to hunting ground." EI builds a scouting path to the target system.
+- **Navigate to Mission Provider**: "Navigate to system with matching mission provider" or "Navigate to a confirmed pirate massacre mission provider." EI routes you back to stack more missions.
+- **Navigate to Active Mission**: "Navigate to active mission." Takes you to the current objective.
+- **Confirm / Ignore Hunting Ground**: "Confirm hunting ground" or "Ignore hunting ground." Tells EI whether to use that location or skip it.
 
-With these obscure commands in your pocket, you’re basically flying with a cheat code for convenience. Get out there, tweak your settings, and own the galaxy, Commander!
+## Ship Control Shortcuts
+
+- **Power Distribution**: "All power to shields," "engines," "weapons," or "Equalize power." One command rebalances all pips - huge timesaver in VR where cloud processing lag adds up fast.
+- **Exit to HUD**: "Exit to HUD." Backs you out of nested menus fast. No more spamming UI Back 20 times.
+- **FSS Scan / Honk**: "Open FSS and scan" or just "Honk." Triggers the discovery scan.
+- **Set Optimal Speed**: "Set optimal speed." Cranks throttle to 75% for supercruise. Say it ~20 seconds from your target to dodge the loop of shame.
+- **Target Next System in Route**: "Target next system in route." EI selects the next waypoint on your plotted route.
+- **Wing Nav Lock**: "Wing nav lock." Locks onto a wingman's navigation.
+- **Target Subsystem**: "Target power plant." Locks subsystem targeting.
+- **Dismiss Ship / Get Extracted**: "Dismiss ship" / "Go to orbit" / "Return to surface, requesting extraction."
+
+## Utility & Session Commands
+
+- **Set a Reminder**: "Set reminder, pick up Painite from Hutton Orbital." EI stores it for the session. Ask "Remind me" at any point to hear it back.
+- **Clear Reminders**: "Clear reminders." Wipes the reminder queue.
+- **Clear Codex Entries**: "Clear codex entries." Wipes your scanned bio entries. Use with caution.
+- **Delete Codex Entry**: "Delete codex entry." Removes the most recent one.
+- **Clear Cache**: "Clear cache." Nukes the entire session cache. Big red button - only if things are seriously borked.
+- **Monetize Route**: "Monetize route." EI analyzes your plotted route for trade or exploration profit opportunities.
+- **Verify LLM Connection**: "Verify LLM connection." Quick check that the AI backend is reachable and responding.
+- **Interrupt / Silence**: "Interrupt," "Silence," or "Cancel." Stops the AI mid-sentence. Useful when it's being chatty and you need to focus.
+- **Biome Analysis**: "Run biome analysis on [star system / planet name]." EI tells you what species are probable at that location before you even land.
+- **Fleet Carrier Financials**: "Open fleet carrier data and tell me how long we can operate." EI calculates weeks of operation from current balance.
+- **Fleet Carrier Range**: "What is the range of our fleet carrier?" EI calculates worst-case range from tritium in depot and carrier storage.
+- **How Long Can the Carrier Operate?**: "Use reserve balance, how long can we run the carrier with 31 million credits per week?" You tell EI which balance to use; it does the math.
+
+## Pilot's Survival Guide
+
+- **Talk Your Way**: No robot-speak needed. "Yo EI, set my home system" works just fine.
+- **ToS-Safe**: All commands are legit - no memory reads, no overlays.
+- **VR Lag Lifesaver**: Power distribution and Exit to HUD are especially clutch for VR pilots dealing with cloud processing delays.
+- **Dark Side Swagger**: Navigating to coordinates on a planet's dark side? Channel your inner ace. It's tough, but landing on instruments in pitch black is deeply satisfying.
+
+With these commands in your pocket, you're flying with a cheat code for convenience. Get out there and own the galaxy, Commander!
 
 ----
 Community 👉[**Matrix**](https://matrix.to/#/#krondor:matrix.org)👈
