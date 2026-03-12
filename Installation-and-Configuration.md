@@ -1,10 +1,10 @@
-Yo, commander, you've snagged the Elite Intel app from my GitHub, and now you're staring at it like it's a Thargoid artifact. No stress—let's get this beast humming so you can cruise the galaxy with your AI wingman. Here's the lowdown, gamer to gamer.
+Yo, commander, you've snagged the Elite Intel app from my GitHub, and now you're staring at it like it's a Thargoid artifact. No stress-let's get this beast humming so you can cruise the galaxy with your AI wingman. Here's the lowdown, gamer to gamer.
 
 ## Windows 🪟
 1. Grab the [👉**installer here**👈](https://github.com/stone-alex/EliteIntel/releases).
-2. Download, click — next — next — done 🏁.
+2. Download, click - next - next - done 🏁.
    - **Whisper STT** (local speech recognition) and **Kokoro TTS** (local text-to-speech) are both included out of the box. No extra steps, no separate services to run.
-3. Now the slightly harder part — getting your LLM set up. You've got two options:
+3. Now the slightly harder part - getting your LLM set up. You've got two options:
    - **Go fully offline** (free, private): See the [**Local LLM guide**](Install-Local-LLM). Requires decent hardware.
    - **Use a cloud LLM** (easier, cheap): See the [**Configure the app**](UI-and-Configuration-Options) guide to grab your API keys.
 
@@ -18,7 +18,7 @@ The easiest way is to grab the installer script directly with curl:
 curl -L -o elite-intel-installer.sh https://raw.githubusercontent.com/stone-alex/EliteIntel/refs/heads/master/distribution/installer.sh
 ```
 
-Alternatively, download the zip from the [releases page](https://github.com/stone-alex/EliteIntel/releases) — the installer script is inside it.
+Alternatively, download the zip from the [releases page](https://github.com/stone-alex/EliteIntel/releases) - the installer script is inside it.
 
 **Make the script executable and run it:**
 ```shell
@@ -27,9 +27,9 @@ chmod +x elite-intel-installer.sh
 ```
 App installs to `~/.var/app/elite.intel.app`.
 
-Both **Whisper STT** and **Kokoro TTS** are bundled with the app — no extra installation needed. Enable them in the app via the **Settings tab ☑ Use** checkboxes.
+Both **Whisper STT** and **Kokoro TTS** are bundled with the app - no extra installation needed. Enable them in the app via the **Settings tab ☑ Use** checkboxes.
 
-🏁 DONE — [**Configure the app**](UI-and-Configuration-Options)
+🏁 DONE - [**Configure the app**](UI-and-Configuration-Options)
 
 ---
 
@@ -100,7 +100,7 @@ Re-run the build script to update when a new version drops. No parameters needed
 ## First Run Checklist
 Once installed and configured, do this before your first session:
 1. Start the app and open the **AI tab**
-2. Hit **Recalibrate Audio** — this tunes the audio engine to your room noise, mic, and audio setup. Worth doing every time your hardware changes.
+2. Hit **Recalibrate Audio** - this tunes the audio engine to your room noise, mic, and audio setup. Worth doing every time your hardware changes.
 3. Start Services and talk to your new Sidekick. o7
 
 [User Interface / Configuration](UI-and-Configuration-Options)

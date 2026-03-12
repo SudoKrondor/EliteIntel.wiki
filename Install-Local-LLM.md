@@ -3,7 +3,7 @@
 Running a local LLM keeps everything private, offline, and free (beyond electricity and hardware). It requires [Ollama](https://ollama.com) and a capable GPU.
 
 ### Minimum Hardware
-To run the game *and* Elite Intel on the **same machine**, you need at minimum an **NVIDIA RTX 3060 with 12 GB VRAM**. That's the floor — it'll run, but don't expect headroom to spare.
+To run the game *and* Elite Intel on the **same machine**, you need at minimum an **NVIDIA RTX 3060 with 12 GB VRAM**. That's the floor - it'll run, but don't expect headroom to spare.
 
 ### Recommended Models
 | Model | VRAM Required | Notes |
@@ -12,7 +12,7 @@ To run the game *and* Elite Intel on the **same machine**, you need at minimum a
 | `qwen2.5:14b` | 24 GB | Better query quality. RTX 3090 class recommended. |
 | `qwen2.5:32b` | 2× 24 GB | Best results. Dedicated AI machine with load-balanced GPUs. |
 
-> **Tip:** You can point Elite Intel at an Ollama instance running on a **separate PC** on your network. If you have a home lab or a spare box with a good GPU, that's a great option — the game PC doesn't carry the load at all.
+> **Tip:** You can point Elite Intel at an Ollama instance running on a **separate PC** on your network. If you have a home lab or a spare box with a good GPU, that's a great option - the game PC doesn't carry the load at all.
 
 ---
 
@@ -90,10 +90,10 @@ That's it for Linux.
 
 Once Ollama is running, head to the **Settings tab** in Elite Intel:
 - Leave the **LLM Key** field blank.
-- Check **☑ Use** next to the local LLM option for whichever role you want local (commands, queries, or both). Unchecking one routes that prompt type to cloud instead — so you can mix local commands with a cloud query LLM or vice versa.
+- Check **☑ Use** next to the local LLM option for whichever role you want local (commands, queries, or both). Unchecking one routes that prompt type to cloud instead - so you can mix local commands with a cloud query LLM or vice versa.
 - Set **LLM Address** to `localhost` (or the IP of your Ollama machine if it's on another PC).
-- Set **Command LLM** — handles interpreting your voice commands. `tulu3:8b` works well.
-- Set **Query LLM** — handles data analysis. `tulu3:8b` minimum; bigger models give better results.
+- Set **Command LLM** - handles interpreting your voice commands. `tulu3:8b` works well.
+- Set **Query LLM** - handles data analysis. `tulu3:8b` minimum; bigger models give better results.
 - Hit **Stop → Start** on the AI tab to apply changes.
 
 ----
