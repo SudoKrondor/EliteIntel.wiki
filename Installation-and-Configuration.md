@@ -15,15 +15,15 @@ Yo, commander, you've snagged the Elite Intel app from my GitHub, and now you're
 The easiest way is to grab the installer script directly with curl:
 
 ```shell
-curl -L -o elite-intel-installer.sh https://raw.githubusercontent.com/stone-alex/EliteIntel/refs/heads/master/distribution/installer.sh
+curl -L -o installer.sh https://raw.githubusercontent.com/stone-alex/EliteIntel/refs/heads/master/installers/installer.sh
 ```
 
 Alternatively, download the zip from the [releases page](https://github.com/stone-alex/EliteIntel/releases) - the installer script is inside it.
 
 **Make the script executable and run it:**
 ```shell
-chmod +x elite-intel-installer.sh
-./elite-intel-installer.sh
+chmod +x -installer.sh
+./installer.sh
 ```
 App installs to `~/.var/app/elite.intel.app`.
 
@@ -37,7 +37,7 @@ Both **Whisper STT** and **Kokoro TTS** are bundled with the app - no extra inst
 Use the `-d` flag to remove the app. It will prompt you before deleting config and API key data (not recommended to nuke those unless you're done for good).
 
 ```shell
-bash elite-intel-installer.sh -d
+bash installer.sh -d
 ```
 
 ---
