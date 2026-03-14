@@ -53,6 +53,7 @@ To run the game *and* Elite Intel on the **same machine**, you need at minimum a
    IOSchedulingPriority=5
     ```
 
+## Optimize tulu3:8b for gaming
 Optional but recommended if you are using tulu3:8b for both command and query LLMs:
 Make a gaming version with optimization.
 
@@ -109,14 +110,18 @@ That's it for Linux.
    - Open **Settings → search "environment variables"**.
    - Click **Edit environment variables for your account**.
    - Add these one at a time (click New for each):
+    ```shell
+   [Service]
+   Environment="OLLAMA_MAX_VRAM=12000000000"
+   Environment="OLLAMA_DEBUG=0"
+   Environment="OLLAMA_NUM_PARALLEL=1"
+   Environment="OLLAMA_MAX_LOADED_MODELS=1"
+   Environment="OLLAMA_CONTEXT_LENGTH=2048"
+   Environment="OLLAMA_KV_CACHE_TYPE=q4_0"
+   Nice=10
+   IOSchedulingClass=best-effort
+   IOSchedulingPriority=5
     ```
-    OLLAMA_MAX_VRAM=18000000000     # Limit VRAM usage (bytes)
-    OLLAMA_DEBUG=0                  # 1 = on, 0 = off
-    OLLAMA_NUM_PARALLEL=2           # Max parallel processes
-    OLLAMA_KV_CACHE_TYPE=q8_0       # Cache parameters
-    OLLAMA_NUM_GPU_LAYERS=10        # For layered models (optional)
-    ```
-
 ---
 
 ## Wiring it up in Elite Intel
