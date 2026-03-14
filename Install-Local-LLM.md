@@ -3,21 +3,21 @@
 Running a local LLM keeps everything private, offline, and free (beyond electricity and hardware). It requires [Ollama](https://ollama.com) and a capable GPU.
 
 ### Minimum Hardware
-To run the game *and* Elite Intel on the **same machine**, you need at minimum an **NVIDIA RTX 3060 with 12 GB VRAM**. That's the floor - it'll run, but don't expect headroom to spare.
+To run the game *and* LLM on the **same machine**, you need at minimum an **NVIDIA RTX 3060 with 12 GB VRAM**. That's the floor - it'll run, but don't expect headroom to spare.
 
 ### Recommended Models
-| Model | VRAM Required | Notes |
-|---|---|---|
-| `tulu3:8b` | 12 GB | Works for both command and query LLMs. Minimum viable setup. |
-| `qwen2.5:14b` | 24 GB | Better query quality. RTX 3090 class recommended. |
-| `qwen2.5:32b` | 2× 24 GB | Best results. Dedicated AI machine with load-balanced GPUs. |
+| Model | VRAM Required  | Notes |
+|---|----------------|---|
+| `tulu3:8b` | 6 GB           | Works for both command and query LLMs. Minimum viable setup. |
+| `qwen2.5:14b` | 24 GB          | Better query quality. RTX 3090 class recommended. |
+| `qwen2.5:32b` | 2× 24 GB       | Best results. Dedicated AI machine with load-balanced GPUs. |
 
 > **Tip:** You can point Elite Intel at an Ollama instance running on a **separate PC** on your network. If you have a home lab or a spare box with a good GPU, that's a great option - the game PC doesn't carry the load at all.
 
 ---
 
 ## 🐧 Linux Setup
-
+(Ollama version example, but you can use any LLM service that supports the [OpenAI API](https://platform.openai.com/docs/models/overview))
 1. **Install Ollama:**
     ```shell
     curl -fsSL https://ollama.com/install.sh | sh
@@ -53,7 +53,7 @@ To run the game *and* Elite Intel on the **same machine**, you need at minimum a
    IOSchedulingPriority=5
     ```
 
-## Optimize tulu3:8b for gaming
+## Optimize tulu3:8b for gaming on Linux
 Optional but recommended if you are using tulu3:8b for both command and query LLMs:
 Make a gaming version with optimization.
 
@@ -119,6 +119,7 @@ That's it for Linux.
     ```
 ---
 
+## Optimize tulu3:8b for gaming on Windows
 Make a custom version of tulu3:8b for gaming:
 - Create a new modelfile:
   - File can be anywhere on your drive, call it model.txt or whatever you want.
