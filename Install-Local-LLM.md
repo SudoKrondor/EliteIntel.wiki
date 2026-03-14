@@ -41,13 +41,46 @@ To run the game *and* Elite Intel on the **same machine**, you need at minimum a
 
 4. **Example configuration:**
     ```shell
-    [Service]
-    Environment="OLLAMA_MAX_VRAM=18000000000"   # Limit VRAM usage (bytes)
-    Environment="OLLAMA_DEBUG=0"                # 1 = on, 0 = off
-    Environment="OLLAMA_NUM_PARALLEL=2"         # Max parallel processes
-    Environment="OLLAMA_KV_CACHE_TYPE=q8_0"     # Cache parameters
-    # Environment="OLLAMA_NUM_GPU_LAYERS=10"    # For layered models
+   [Service]
+   Environment="OLLAMA_MAX_VRAM=12000000000"
+   Environment="OLLAMA_DEBUG=0"
+   Environment="OLLAMA_NUM_PARALLEL=1"
+   Environment="OLLAMA_MAX_LOADED_MODELS=1"
+   Environment="OLLAMA_CONTEXT_LENGTH=2048"
+   Environment="OLLAMA_KV_CACHE_TYPE=q4_0"
+   Nice=10
+   IOSchedulingClass=best-effort
+   IOSchedulingPriority=5
     ```
+
+Optional but recommended if you are using tulu3:8b for both command and query LLMs:
+Make a gaming version with optimization.
+
+```shell
+nano .config/ollama/tulu3-gaming.modelfile
+```
+and add this:
+```
+FROM tulu3:8b
+
+PARAMETER num_ctx 4096
+PARAMETER num_predict 512
+PARAMETER temperature 0.7
+```
+
+now create a new llm:
+
+``` 
+ollama create tulu3-gaming -f .config/ollama/tulu3-gaming.modelfile
+sudo systemctl daemon-reload
+sudo systemctl restart ollama.service
+```
+set tulu3-gaming instead of tulu3:8b in the app.
+
+
+
+
+
 
 That's it for Linux.
 
