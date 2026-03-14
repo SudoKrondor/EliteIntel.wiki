@@ -78,11 +78,6 @@ sudo systemctl restart ollama.service
 ```
 set tulu3-gaming instead of tulu3:8b in the app.
 
-
-
-
-
-
 That's it for Linux.
 
 ---
@@ -150,8 +145,8 @@ Once Ollama is running, head to the **Settings tab** in Elite Intel:
 - Leave the **LLM Key** field blank.
 - Check **☑ Use** next to the local LLM option for whichever role you want local (commands, queries, or both). Unchecking one routes that prompt type to cloud instead - so you can mix local commands with a cloud query LLM or vice versa.
 - Set **LLM Address** to `localhost` (or the IP of your Ollama machine if it's on another PC).
-- Set **Command LLM** - handles interpreting your voice commands. `tulu3:8b` works well.
-- Set **Query LLM** - handles data analysis. `tulu3:8b` minimum; bigger models give better results.
+- Set **Command LLM** - handles interpreting your voice commands. `tulu3:8b` (or your custom `tulu3-gaming`) works well.
+- Set **Query LLM** - handles data analysis. `tulu3:8b` (or your custom `tulu3-gaming`) minimum; bigger models give better results.
 - Hit **Stop → Start** on the AI tab to apply changes.
 
 ----
