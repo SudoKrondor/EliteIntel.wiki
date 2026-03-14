@@ -138,7 +138,7 @@ now in command line terminal make new model:
 ollama create tulu3-gaming -f C:\path\to\model.txt
 ```
 Restart Ollama.
-Put tulu3-gaming in the app for commands and query LLMs. 
+Put `tulu3-gaming:latest` in the app for commands and query LLMs. 
 
 ## Wiring it up in Elite Intel
 
@@ -149,8 +149,8 @@ Once Ollama is running, head to the **Settings tab** in Elite Intel:
 - **LLM Port** defaults to `11434` if you are running Ollama on another machine replace '11434' with the port number of your machine.
 - **LLM URI** do not forget `/api/chat` at the end if you are using Ollama.
 - **LLM Model** defaults to 'tulu3:8b
-- Set **Command LLM** - handles interpreting your voice commands. `tulu3:8b` (or your custom `tulu3-gaming`) works well.
-- Set **Query LLM** - handles data analysis. `tulu3:8b` (or your custom `tulu3-gaming`) minimum; bigger models give better results.
+- Set **Command LLM** - handles interpreting your voice commands. `tulu3:8b` (or your custom `tulu3-gaming:latest`) works well.
+- Set **Query LLM** - handles data analysis. `tulu3:8b` (or your custom `tulu3-gaming:latest`) minimum; bigger models give better results.
 - Hit **Stop → Start** on the AI tab to apply changes.
 
 ----
