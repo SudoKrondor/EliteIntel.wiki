@@ -145,7 +145,10 @@ Put tulu3-gaming in the app for commands and query LLMs.
 Once Ollama is running, head to the **Settings tab** in Elite Intel:
 - Leave the **LLM Key** field blank.
 - Check **☑ Use** next to the local LLM option for whichever role you want local (commands, queries, or both). Unchecking one routes that prompt type to cloud instead - so you can mix local commands with a cloud query LLM or vice versa.
-- Set **LLM Address** to `localhost` (or the IP of your Ollama machine if it's on another PC).
+- **LLM Address** defaults to `localhost` (`http://localhost:11434/api/chat`) if you are running Ollama on another machine replace 'localhost' with the IP address or hostname of your LLM machine.
+- **LLM Port** defaults to `11434` if you are running Ollama on another machine replace '11434' with the port number of your machine.
+- **LLM URI** do not forget `/api/chat` at the end if you are using Ollama.
+- **LLM Model** defaults to 'tulu3:8b
 - Set **Command LLM** - handles interpreting your voice commands. `tulu3:8b` (or your custom `tulu3-gaming`) works well.
 - Set **Query LLM** - handles data analysis. `tulu3:8b` (or your custom `tulu3-gaming`) minimum; bigger models give better results.
 - Hit **Stop → Start** on the AI tab to apply changes.
