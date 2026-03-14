@@ -42,7 +42,7 @@ To run the game *and* Elite Intel on the **same machine**, you need at minimum a
 4. **Example configuration:**
     ```shell
    [Service]
-   Environment="OLLAMA_MAX_VRAM=12000000000"
+   Environment="OLLAMA_MAX_VRAM=12000000000" # <-- you half of this if 12GB is all you have.
    Environment="OLLAMA_DEBUG=0"
    Environment="OLLAMA_NUM_PARALLEL=1"
    Environment="OLLAMA_MAX_LOADED_MODELS=1"
@@ -112,7 +112,7 @@ That's it for Linux.
    - Add these one at a time (click New for each):
     ```shell
    [Service]
-   Environment="OLLAMA_MAX_VRAM=12000000000"
+   Environment="OLLAMA_MAX_VRAM=12000000000" # <-- you half of this if 12GB is all you have.
    Environment="OLLAMA_DEBUG=0"
    Environment="OLLAMA_NUM_PARALLEL=1"
    Environment="OLLAMA_MAX_LOADED_MODELS=1"
