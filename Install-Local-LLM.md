@@ -42,7 +42,7 @@ To run the game *and* Elite Intel on the **same machine**, you need at minimum a
 4. **Example configuration:**
     ```shell
    [Service]
-   Environment="OLLAMA_MAX_VRAM=12000000000" # <-- you half of this if 12GB is all you have.
+   Environment="OLLAMA_MAX_VRAM=12000000000" # <-- This is your video ram allocated for LLM. Allocate at least 6GB (12GB in this example.)
    Environment="OLLAMA_DEBUG=0"
    Environment="OLLAMA_NUM_PARALLEL=1"
    Environment="OLLAMA_MAX_LOADED_MODELS=1"
@@ -112,7 +112,7 @@ That's it for Linux.
    - Add these one at a time (click New for each):
     ```shell
    [Service]
-   Environment="OLLAMA_MAX_VRAM=12000000000" # <-- you half of this if 12GB is all you have.
+   Environment="OLLAMA_MAX_VRAM=12000000000" # <-- This is your video ram allocated for LLM. Allocate at least 6GB (12GB in this example.)
    Environment="OLLAMA_DEBUG=0"
    Environment="OLLAMA_NUM_PARALLEL=1"
    Environment="OLLAMA_MAX_LOADED_MODELS=1"
@@ -123,6 +123,26 @@ That's it for Linux.
    IOSchedulingPriority=5
     ```
 ---
+
+Make a custom version of tulu3:8b for gaming:
+- Create a new modelfile:
+  - File can be anywhere on your drive, call it model.txt or whatever you want.
+  - Put this in it:
+  
+```
+FROM tulu3:8b
+
+PARAMETER num_ctx 4096
+PARAMETER num_predict 512
+PARAMETER temperature 0.7
+```
+
+now in command line terminal make new model:
+``` 
+ollama create tulu3-gaming -f C:\path\to\model.txt
+```
+Restart Ollama.
+Put tulu3-gaming in the app for commands and query LLMs. 
 
 ## Wiring it up in Elite Intel
 
