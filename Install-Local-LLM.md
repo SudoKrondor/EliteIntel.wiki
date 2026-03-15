@@ -46,7 +46,7 @@ To run the game *and* LLM on the **same machine**, you need at minimum an **NVID
    Environment="OLLAMA_DEBUG=0"
    Environment="OLLAMA_NUM_PARALLEL=1"
    Environment="OLLAMA_MAX_LOADED_MODELS=1"
-   Environment="OLLAMA_CONTEXT_LENGTH=4096"
+   Environment="OLLAMA_CONTEXT_LENGTH=4096" # note num_ctx in model override this.
    Environment="OLLAMA_KV_CACHE_TYPE=q8_0"
    Nice=10
    IOSchedulingClass=best-effort
@@ -119,7 +119,7 @@ That's it for Linux.
    OLLAMA_DEBUG=0
    OLLAMA_NUM_PARALLEL=1
    OLLAMA_MAX_LOADED_MODELS=1
-   OLLAMA_CONTEXT_LENGTH=4096
+   OLLAMA_CONTEXT_LENGTH=4096  # note num_ctx in model override this.
    OLLAMA_KV_CACHE_TYPE=q8_0
    Nice=10
    IOSchedulingClass=best-effort
