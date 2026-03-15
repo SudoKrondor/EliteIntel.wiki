@@ -32,7 +32,7 @@ Each local service has its own **☑ Use** checkbox. When checked, the app uses 
 - **OpenAI**: `gpt-4.1-mini` (commands) / `gpt-5.2` (queries)
 - **Anthropic/Claude**: see [cost guide](LLM-Real-Live-Cost) for notes
 
-*Local option:* Leave the key blank, fill in the local LLM fields below, and check **☑ Use** next to the local LLM. See [Local LLM guide](Install-Local-LLM).
+*Local option:* Leave the key blank, fill in the local LLM fields below, and check **☑ Use** next to the local LLM. See [Local LLM guide (Linux) ](Install-Local-LLM-Linux) / [Local LLM guide (Windows) ](Install-Local-LLM-Windows).
 - **LLM Address** - defaults to `localhost`. Replace with the IP of another PC if Ollama runs on a separate box.
 - **Command LLM** - handles voice command interpretation. `tulu3:8b` works well.
 - **Query LLM** - handles data analysis. `tulu3:8b` is the minimum; bigger models give better results.
