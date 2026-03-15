@@ -46,7 +46,7 @@ To run the game *and* LLM on the **same machine**, you need at minimum an **NVID
    Environment="OLLAMA_DEBUG=0"
    Environment="OLLAMA_NUM_PARALLEL=1"
    Environment="OLLAMA_MAX_LOADED_MODELS=1"
-   Environment="OLLAMA_CONTEXT_LENGTH=2048"
+   Environment="OLLAMA_CONTEXT_LENGTH=4096"
    Environment="OLLAMA_KV_CACHE_TYPE=q4_0"
    Nice=10
    IOSchedulingClass=best-effort
@@ -106,13 +106,12 @@ That's it for Linux.
    - Click **Edit environment variables for your account**.
    - Add these one at a time (click New for each):
     ```shell
-   [Service]
-   Environment="OLLAMA_MAX_VRAM=12000000000" # <-- This is your video ram allocated for LLM. Allocate at least 6GB (12GB in this example.)
-   Environment="OLLAMA_DEBUG=0"
-   Environment="OLLAMA_NUM_PARALLEL=1"
-   Environment="OLLAMA_MAX_LOADED_MODELS=1"
-   Environment="OLLAMA_CONTEXT_LENGTH=2048"
-   Environment="OLLAMA_KV_CACHE_TYPE=q4_0"
+   OLLAMA_MAX_VRAM=12000000000 # <-- This is your video ram allocated for LLM. Allocate at least 6GB (12GB in this example.)
+   OLLAMA_DEBUG=0
+   OLLAMA_NUM_PARALLEL=1
+   OLLAMA_MAX_LOADED_MODELS=1
+   OLLAMA_CONTEXT_LENGTH=4096
+   OLLAMA_KV_CACHE_TYPE=q4_0
    Nice=10
    IOSchedulingClass=best-effort
    IOSchedulingPriority=5
