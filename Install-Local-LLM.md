@@ -152,5 +152,13 @@ Once Ollama is running, head to the **Settings tab** in Elite Intel:
 - Set **Query LLM** - handles data analysis. `tulu3:8b` (or your custom `tulu3-gaming:latest`) minimum; bigger models give better results.
 - Hit **Stop → Start** on the AI tab to apply changes.
 
+
+## 2 GPS and you want to run ollama on one and game on the other?
+Set the environment variable `CUDA_VISIBLE_DEVICES` to the GPU you want to use.
+```text
+CUDA_VISIBLE_DEVICES=0   # use first GPU
+CUDA_VISIBLE_DEVICES=1   # use second GPU
+CUDA_VISIBLE_DEVICES=0,1 # use both
+```
 ----
 Community 👉[**Matrix**](https://matrix.to/#/#krondor:matrix.org)👈
