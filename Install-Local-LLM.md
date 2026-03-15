@@ -53,13 +53,13 @@ To run the game *and* LLM on the **same machine**, you need at minimum an **NVID
    IOSchedulingPriority=5
     ```
 ### NOTE
-The KV cache stores the attention keys and values computed for each token as the model generates a response — it grows with context length and eats a lot of VRAM.
+The KV cache stores the attention keys and values computed for each token as the model generates a response - it grows with context length and eats a lot of VRAM.
 By default the KV cache is stored in f16 (16-bit float). Setting it to q4_0 quantizes it down to 4-bit, which roughly cuts KV cache VRAM usage by ~75%.
 The tradeoff: slightly reduced output quality/coherence, especially on long contexts, in exchange for significantly lower VRAM usage. For most conversational use cases the quality difference is barely noticeable.
 
-- f16 — default, full precision
-- q8_0 — 8-bit, middle ground
-- q4_0 — 4-bit, most aggressive savings
+- f16 - default, full precision
+- q8_0 - 8-bit, middle ground
+- q4_0 - 4-bit, most aggressive savings
 
 --- 
 ## Optimize tulu3:8b for gaming on Linux
@@ -126,13 +126,13 @@ That's it for Linux.
    IOSchedulingPriority=5
     ```
 ### NOTE
-The KV cache stores the attention keys and values computed for each token as the model generates a response — it grows with context length and eats a lot of VRAM.
+The KV cache stores the attention keys and values computed for each token as the model generates a response - it grows with context length and eats a lot of VRAM.
 By default the KV cache is stored in f16 (16-bit float). Setting it to q4_0 quantizes it down to 4-bit, which roughly cuts KV cache VRAM usage by ~75%.
 The tradeoff: slightly reduced output quality/coherence, especially on long contexts, in exchange for significantly lower VRAM usage. For most conversational use cases the quality difference is barely noticeable.
 
-- f16 — default, full precision
-- q8_0 — 8-bit, middle ground
-- q4_0 — 4-bit, most aggressive savings
+- f16 - default, full precision
+- q8_0 - 8-bit, middle ground
+- q4_0 - 4-bit, most aggressive savings
 ---
 
 ## Optimize tulu3:8b for gaming on Windows
