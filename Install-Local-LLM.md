@@ -74,7 +74,7 @@ and add this:
 FROM tulu3:8b
 
 PARAMETER num_ctx 4096
-PARAMETER num_predict 512
+PARAMETER num_predict 1024
 PARAMETER temperature 0.7
 ```
 
