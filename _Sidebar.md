@@ -2,7 +2,7 @@
     * ### [🛠️ Installation](Installation-and-Configuration)
         * ### [🛠️ Configuration](UI-and-Configuration-Options)
     * ### [🆓 Local LLM Windows](Install-Local-LLM-Windows)
-    * ### [🆓 Local LLM Windows](Install-Local-LLM-Linux)
+    * ### [🆓 Local LLM Linux](Install-Local-LLM-Linux)
     * ### [💲 Cloud LLM Cost (cheap)](LLM-Real-Live-Cost)
     * ### [🧐 Privacy Policy](Privacy)
 * ## [Users](#)
