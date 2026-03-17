@@ -12,9 +12,7 @@ The whole stack-Speech-to-Text, AI brain, and Text-to-Speech-can run **completel
 
 First up, how does Elite Intel hear you? That's Speech-to-Text (STT). It grabs your voice through your mic, chews it up, and spits it out as text for the AI to process. Pro tip: a decent mic makes a huge difference. The app auto-detects your audio settings, but hit **Recalibrate Audio** on the AI tab before your first session-this tunes the audio engine to your room noise, mic, and audio setup for best results.
 
-**Whisper STT (recommended)**: Elite Intel ships with a built-in Whisper-based speech recognition engine, bundled in the app on both Windows and Linux - no extra downloads or flags needed. Just tick the **Built In Speech Recognition ☑ Use** checkbox on the Settings tab and you're off. No API keys, no cloud, works great.
-
-**Google STT (optional)**: Still supported if you prefer it or already have a key. Works well, but requires an internet connection and a Google Cloud API key.
+**Whisper STT**: Elite Intel ships with a built-in Whisper-based speech recognition engine, bundled in the app on both Windows and Linux - no extra downloads or flags needed. Just tick the **Built In Speech Recognition ☑ Use** checkbox on the Settings tab and you're off. No API keys, no cloud, works great.
 
 Either way, STT isn't perfect. *Elite Dangerous* has some seriously tongue-twisting commodity and system names, so if it keeps mishearing you, check the dictionary file in your EliteIntel install directory. Add corrections in the format `"grande"="grandidierite"` and they'll be applied automatically. Found a good one? Share it on Matrix so everyone benefits.
 

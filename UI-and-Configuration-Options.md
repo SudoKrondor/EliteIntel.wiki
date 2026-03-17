@@ -41,9 +41,7 @@ Each local service has its own **☑ Use** checkbox. When checked, the app uses 
 
 **🎤 Speech-to-Text (STT)**
 
-*Local option (recommended):* Check **Built In Speech Recognition ☑ Use** to activate the Whisper STT engine. No key needed. Bundled with the app on both Windows and Linux - nothing extra to install.
-
-*Cloud option (legacy):* Enter a Google Cloud key. Note that Google STT v1 is deprecated and Google may drop support for it in the future. Whisper is the better long-term bet.
+*Local option :* Check **Built In Speech Recognition ☑ Use** to activate the Whisper STT engine. No key needed. Bundled with the app on both Windows and Linux - nothing extra to install.
 
 ---
 
@@ -84,10 +82,7 @@ Use cloud. Here's how to get the keys.
 4. Go to **API Keys** and create a key.
 5. Paste it into the **LLM** field, check the lock box, and start or restart services on the AI tab.
 
-### Getting Your Google TTS Key (optional / legacy STT)
-One Google Cloud key works for both STT and TTS if you use them.
-
-> ⚠️ **Google STT note:** The app uses Google STT v1, which is deprecated. Google may drop support at some point. The built-in Whisper STT is recommended instead and requires no Google account or API key.
+### Getting Your Google TTS Key (14 hand picked voices)
 
 1. Go to 👉[Google Cloud Console](https://console.cloud.google.com/)👈
 2. Sign in or create an account.
