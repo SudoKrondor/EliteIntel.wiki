@@ -163,6 +163,11 @@ Hey Commander! This is a reference for the kinds of things you can ask or tell y
 - Describe trade profile.
 - Cancel / clear trade route.
 
+
+## 🆘 Help commands (Cloud LLMs only)
+- Help with <topic> (e.g. Help with pirate missions <- will explain how pirate missions features work)
+>
+
 ## 💬 General Chat
 Anything else! When no specific command or query matches, Elite Intel falls back to general conversation. Ask about game lore, real-world topics, your ship build, what to watch on Netflix - whatever. The AI's not just a command parser; it's a Sidekick.
 
