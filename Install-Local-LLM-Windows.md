@@ -16,6 +16,7 @@ To run Elite Dangerous *and* the LLM on the **same machine**, you need at minimu
 | Model | VRAM Required | Notes |
 |---|---|---|
 | `tulu3:8b` | 6 GB | Works for both command and query LLMs. Minimum viable setup. |
+| `qwen3.5:9b`    | 8 GB          | Works for both command and query LLMs. A good compromize for single GPU. with 24GB VRAM |
 | `qwen2.5:14b` | 24 GB | Better query quality. RTX 3090 class recommended. |
 | `qwen2.5:32b` | 2× 24 GB | Best results. Dedicated AI machine with load-balanced GPUs. |
 
