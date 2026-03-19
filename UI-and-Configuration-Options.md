@@ -9,6 +9,7 @@ This is the main/default tab.
 
 - **Start / Stop Services** - Toggles the AI stack on/off. Any time you change service settings, stop and restart here - services don't reload automatically.
 - **Recalibrate Audio** - Calibrates the app to your room noise level, mic, and audio setup. Do this on first run and any time your hardware changes. Worth it.
+- **OBS Overlay** - When ON, the app will display an animated black window. The window will show animated text from what you say to AI, and AI responses. Add that to your OBS as screen capture, add filter "Chroma Key", set color to black, set "Similarity", "Smoothness", and "Key Color Spill reduction" to 0. NOTE if you re-lauch the window, you will have to re-add it to OBS.  
 - **Wake Word on/off** - When ON, the app ignores you unless you say "Computer" first. Great for Twitch/YouTube streams or when winged up with others.
 - **Detailed log on/off** - Nerd mode on/off.
 
