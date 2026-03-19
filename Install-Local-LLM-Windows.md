@@ -60,14 +60,14 @@ On Windows, Ollama reads its config from **user environment variables** instead 
 3. Click **"Edit environment variables for your account"**.
 4. Click **New** for each variable below and add them one at a time:
 
-| Variable | Value | Notes                                           |
-|---|---|-------------------------------------------------|
+| Variable | Value         | Notes                                           |
+|---|---------------|-------------------------------------------------|
 | `OLLAMA_MAX_VRAM` | `12000000000` | allocates 12 GB for ollama - adjust to your GPU |
-| `OLLAMA_DEBUG` | `0` | No need for debug logs                          |
-| `OLLAMA_NUM_PARALLEL` | `1` | Single user, single slot                        |
-| `OLLAMA_MAX_LOADED_MODELS` | `1` | Don't keep stale models in VRAM                 |
-| `OLLAMA_CONTEXT_LENGTH` | `4096` | Default context window                          |
-| `OLLAMA_KV_CACHE_TYPE` | `q8_0` | Good VRAM savings, minimal quality hit          |
+| `OLLAMA_DEBUG` | `0`           | No need for debug logs                          |
+| `OLLAMA_NUM_PARALLEL` | `2`           | Two paralell requests to avoid collisions       |
+| `OLLAMA_MAX_LOADED_MODELS` | `1`           | Don't keep stale models in VRAM                 |
+| `OLLAMA_CONTEXT_LENGTH` | `8192`        | Default context window                          |
+| `OLLAMA_KV_CACHE_TYPE` | `q8_0`        | Good VRAM savings, minimal quality hit          |
 
 5. Click **OK** to save. Restart Ollama from the Start Menu or tray.
 
