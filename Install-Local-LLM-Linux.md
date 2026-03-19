@@ -39,6 +39,10 @@ That's it. Ollama installs as a systemd service and starts automatically.
 ```shell
 ollama pull tulu3:8b
 ```
+or (experimental)
+```shell
+ollama pull qwen3.5:9b
+```
 
 Or go bigger if your GPU can handle it:
 
