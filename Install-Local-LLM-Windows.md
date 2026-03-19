@@ -16,6 +16,7 @@ To run Elite Dangerous *and* the LLM on the **same machine**, you need at minimu
 | Model | VRAM Required | Notes |
 |---|---|---|
 | `tulu3:8b` | 6 GB | Works for both command and query LLMs. Minimum viable setup. |
+| `qwen3.5:9b`    | 8 GB          | Works for both command and query LLMs. A good compromize for single GPU. with 24GB VRAM |
 | `qwen2.5:14b` | 24 GB | Better query quality. RTX 3090 class recommended. |
 | `qwen2.5:32b` | 2× 24 GB | Best results. Dedicated AI machine with load-balanced GPUs. |
 
@@ -38,6 +39,11 @@ Open **Command Prompt** or **PowerShell** and run:
 ```shell
 ollama pull tulu3:8b
 ```
+or (experimental)
+```shell
+ollama pull qwen3.5:9b
+```
+
 
 Or go bigger if your GPU can handle it:
 
@@ -59,14 +65,14 @@ On Windows, Ollama reads its config from **user environment variables** instead 
 3. Click **"Edit environment variables for your account"**.
 4. Click **New** for each variable below and add them one at a time:
 
-| Variable | Value | Notes                                           |
-|---|---|-------------------------------------------------|
+| Variable | Value         | Notes                                           |
+|---|---------------|-------------------------------------------------|
 | `OLLAMA_MAX_VRAM` | `12000000000` | allocates 12 GB for ollama - adjust to your GPU |
-| `OLLAMA_DEBUG` | `0` | No need for debug logs                          |
-| `OLLAMA_NUM_PARALLEL` | `1` | Single user, single slot                        |
-| `OLLAMA_MAX_LOADED_MODELS` | `1` | Don't keep stale models in VRAM                 |
-| `OLLAMA_CONTEXT_LENGTH` | `4096` | Default context window                          |
-| `OLLAMA_KV_CACHE_TYPE` | `q8_0` | Good VRAM savings, minimal quality hit          |
+| `OLLAMA_DEBUG` | `0`           | No need for debug logs                          |
+| `OLLAMA_NUM_PARALLEL` | `2`           | Two paralell requests to avoid collisions       |
+| `OLLAMA_MAX_LOADED_MODELS` | `1`           | Don't keep stale models in VRAM                 |
+| `OLLAMA_CONTEXT_LENGTH` | `8192`        | Default context window                          |
+| `OLLAMA_KV_CACHE_TYPE` | `q8_0`        | Good VRAM savings, minimal quality hit          |
 
 5. Click **OK** to save. Restart Ollama from the Start Menu or tray.
 

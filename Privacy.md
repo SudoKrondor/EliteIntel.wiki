@@ -16,9 +16,7 @@ The app is designed to run **completely offline** if you choose - local STT (Whi
 
 We don't collect personal info like your name, address, or favorite station to grab a Lavian Brandy. Here's what EliteIntel does deal with:
 
-- **API Keys:** Used to talk to cloud STT, TTS, and LLM services. Stored encrypted in a local SQLite database on your device. Only sent in request headers to the relevant services (Google for STT/TTS; xAI, OpenAI, or Anthropic for LLM).
-
-- **Audio Data (STT):** When you use Google STT, your audio is sent to Google's Speech-to-Text service to convert to text. We don't store or handle this audio ourselves. If you use Whisper (local STT), audio never leaves your machine.
+- **API Keys:** Used to talk to cloud TTS and LLM services. Stored encrypted in a local SQLite database on your device. Only sent in request headers to the relevant services (Google for TTS; xAI, OpenAI, or Anthropic for LLM).
 
 - **Text Data (TTS):** When using Google TTS, the response text is sent to Google's Text-to-Speech service. If you use the built-in Kokoro TTS, nothing leaves your machine.
 
@@ -28,13 +26,13 @@ We don't collect personal info like your name, address, or favorite station to g
 
 - **API Keys:** Stay in your local database and are only used to authenticate requests to third-party services.
 
-- **Audio & Text:** Sent to Google for STT/TTS processing only. Google processes it and discards it unless their own policies specify otherwise (data retention for service improvement is off by default in standard API usage).
+- **Audio & Text:** Sent to Google for TTS processing only. Google processes it and discards it unless their own policies specify otherwise (data retention for service improvement is off by default in standard API usage).
 
 - **Game Data:** The app does not automatically stream every game event to the LLM. It collects and stores relevant data locally, then sends targeted snippets to the LLM when you ask a question or issue a command. The LLM has no persistent access to your game data.
 
 ## Where Does Your Data Go?
 
-- **Google (STT/TTS):** Audio and text go to Google Cloud services. Governed by [Google's Privacy Policy](https://policies.google.com/privacy).
+- **Google (TTS):** Audio and text go to Google Cloud services. Governed by [Google's Privacy Policy](https://policies.google.com/privacy).
 
 - **xAI / OpenAI / Anthropic (LLM):** Game data snippets go to whichever cloud LLM you've configured. Governed by their respective privacy policies.
 

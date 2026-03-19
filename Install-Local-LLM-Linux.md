@@ -13,11 +13,12 @@ To run Elite Dangerous *and* the LLM on the **same machine**, you need at minimu
 ### Recommended Models
 (Running Game and LLM on the same GPU)
 
-| Model | VRAM Required | Notes |
-|---|---|---|
-| `tulu3:8b` | 6 GB | Works for both command and query LLMs. Minimum viable setup. |
-| `qwen2.5:14b` | 24 GB | Better query quality. RTX 3090 class recommended. |
-| `qwen2.5:32b` | 2× 24 GB | Best results. Dedicated AI machine with load-balanced GPUs. |
+| Model         | VRAM Required | Notes                                                                                  |
+|---------------|---------------|----------------------------------------------------------------------------------------|
+| `tulu3:8b`    | 6 GB          | Works for both command and query LLMs. Minimum viable setup.                           |
+| `qwen3.5:9b`  | 8 GB          | Works for both command and query LLMs. A good compromize for single GPU. with 24GB VRAM |
+| `qwen2.5:14b` | 24 GB         | Better query quality. RTX 3090 class recommended.                                      |
+| `qwen2.5:32b` | 2× 24 GB      | Best results. Dedicated AI machine with load-balanced GPUs.                            |
 
 > **Tip:** You can point Elite Intel at an Ollama instance running on a **separate PC** on your network. If you have a home lab or a spare box with a good GPU, that's a great option - the game PC doesn't carry the load at all.
 
@@ -37,6 +38,10 @@ That's it. Ollama installs as a systemd service and starts automatically.
 
 ```shell
 ollama pull tulu3:8b
+```
+or (experimental)
+```shell
+ollama pull qwen3.5:9b
 ```
 
 Or go bigger if your GPU can handle it:
@@ -64,10 +69,16 @@ Paste this in:
 [Service]
 Environment="OLLAMA_MAX_VRAM=12000000000"
 Environment="OLLAMA_DEBUG=0"
-Environment="OLLAMA_NUM_PARALLEL=1"
+# Use 2 parallel requests for safety.
+Environment="OLLAMA_NUM_PARALLEL=2"
+
 Environment="OLLAMA_MAX_LOADED_MODELS=1"
-Environment="OLLAMA_CONTEXT_LENGTH=4096"
+Environment="OLLAMA_CONTEXT_LENGTH=8192"
+
+# If experiencing issues with VRAM,
 Environment="OLLAMA_KV_CACHE_TYPE=q8_0"
+# Else use "f16" for full precision.
+
 Nice=10
 IOSchedulingClass=best-effort
 IOSchedulingPriority=5
