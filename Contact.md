@@ -1,5 +1,11 @@
 ## Contact the developer.
 
+👉[**Matrix Community**](https://matrix.to/#/#krondor:matrix.org)👈
+
+👉[YouTube](https://www.youtube.com/@SudoKrondor)
+
+👉[Twitch](https://www.twitch.tv/sudokrondor)
+
 ### 📧 Email:
 ``` sudokrondor@protonmail.com ```
 
@@ -24,8 +30,3 @@ qfZ8v7s1ttPQFNKKHnEp3Ea9IQAAkyABAKELPLtTurB8cyWVSuBnGPAJ+VFyBWPT
 -----END PGP PUBLIC KEY BLOCK-----
 
 ```
-
-----
-Community 👉[**Matrix**](https://matrix.to/#/#krondor:matrix.org)👈
-
-
