@@ -9,8 +9,8 @@ This is the main/default tab.
 
 - **Start / Stop Services** - Toggles the AI stack on/off. Any time you change service settings, stop and restart here - services don't reload automatically.
 - **Recalibrate Audio** - Calibrates the app to your room noise level, mic, and audio setup. Do this on first run and any time your hardware changes. Worth it.
-- **Streaming Mode on/off** - When ON, the app ignores you unless you say "Computer" first. Great for Twitch/YouTube streams or when winged up with others.
-- **Voice Input on/off** - Turns listening on/off completely. When Off, the app won't hear you at all.
+- **Wake Word on/off** - When ON, the app ignores you unless you say "Computer" first. Great for Twitch/YouTube streams or when winged up with others.
+- **Detailed log on/off** - Nerd mode on/off.
 
 ### Player Tab
 - **Commander Name** - If your in-game name is unpronounceable for Text-to-Speech, put something easier here.
@@ -41,15 +41,15 @@ Each local service has its own **☑ Use** checkbox. When checked, the app uses 
 
 **🎤 Speech-to-Text (STT)**
 
-*Local option :* Check **Built In Speech Recognition ☑ Use** to activate the Whisper STT engine. No key needed. Bundled with the app on both Windows and Linux - nothing extra to install.
+No settings. Full auto. But run the calibration on the main tab.
 
 ---
 
 **🔊 Text-to-Speech (TTS)**
 
-*Local option (built-in):* Check **☑ Use** next to Kokoro TTS and leave the Google TTS key blank. No installation, no extra service to run - Kokoro is bundled with the app. Supports full voice selection and personality system.
+*Local option (built-in default):* Check **☑ Use** next to Kokoro TTS. No installation, no extra service to run - Kokoro is bundled with the app. Supports full voice selection and personality system.
 
-*Cloud option:* Enter a Google Cloud key for Google TTS (14 voices, full personality support).
+*Cloud option:* Enter a Google Cloud key for Google TTS (14 voices, full personality support). Uncheck the box next to Kokoro TTS to use Google TTS instead.  
 
 ---
 
