@@ -15,7 +15,7 @@ Yo, commander, you've snagged the Elite Intel app from my GitHub, and now you're
 1. Grab the installer script directly with curl:
 
 ```shell
-curl -L -o installer.sh https://raw.githubusercontent.com/stone-alex/EliteIntel/refs/heads/master/installers/installer.sh
+curl -L -o installer.sh https://raw.githubusercontent.com/stone-alex/EliteIntel/refs/heads/master/distribution/installer.sh
 ```
 
 2. Make the script executable and run it:
