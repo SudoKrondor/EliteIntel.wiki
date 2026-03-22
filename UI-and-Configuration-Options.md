@@ -31,6 +31,7 @@ Each local service has its own **☑ Use** checkbox. When checked, the app uses 
 *Cloud option:* Enter your API key for xAI, OpenAI, or Anthropic/Claude. You cannot select specific models - the app uses a fixed model per provider:
 - **xAI**: `grok-4-1-fast-non-reasoning`
 - **OpenAI**: `gpt-4.1-mini` (commands) / `gpt-5.2` (queries)
+- **Gemeni Generative Language API** `gemini-2.5-flash` command and queries
 - **Anthropic/Claude**: see [cost guide](LLM-Real-Live-Cost) for notes
 
 *Local option:* Leave the key blank, fill in the local LLM fields below, and check **☑ Use** next to the local LLM. See [Local LLM guide (Linux) ](Install-Local-LLM-Linux) / [Local LLM guide (Windows) ](Install-Local-LLM-Windows).
@@ -88,7 +89,7 @@ Use cloud. Here's how to get the keys.
 1. Go to 👉[Google Cloud Console](https://console.cloud.google.com/)👈
 2. Sign in or create an account.
 3. Create a new project.
-4. Enable the **Cloud Speech-to-Text API** and/or **Cloud Text-to-Speech API** for your project.
+4. Enable the **Generative Language API** for LLM and/or **Cloud Text-to-Speech API** for TTS.
 5. Go to **Credentials**, create an API key, and copy it.
 6. **Important - restrict the key:** Click on the key you just created. On the key detail page, click the **Restrict key** radio button. A dropdown appears - tick the checkbox next to each API you enabled (STT and/or TTS), then hit **Save**.
 7. Paste the key into the **Speech to Text** and/or **Text to Speech** fields in the app. Check the lock boxes.
