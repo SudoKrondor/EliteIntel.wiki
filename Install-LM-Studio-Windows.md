@@ -85,7 +85,7 @@ Verify it's running - open a browser or another PowerShell window and hit:
 http://localhost:1234/v1/models
 ```
 
-You should get back a JSON list of loaded models. The model ID string in that response is what you'll put in Elite Intel's **LLM Model** field - it'll be something like `Tulu-3.1-8B-SuperNova-Q8_0.gguf`.
+You should get back a JSON list of loaded models. The model ID string in that response is what you'll put in Elite Intel's **LLM Model** field - it'll be something like `tulu-3.1-8b-supernova`.
 
 To stop the server:
 
