@@ -20,4 +20,4 @@
   * ### [v-0.0301-beta](release-log-v-0.0301-beta) 
  
 * ## [Contacts](#)
-  * ### [📧 Alex Stone](Contact)   
+  * ### [📧 Contact Developer](Contact)   
