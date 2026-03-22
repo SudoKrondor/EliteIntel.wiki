@@ -5,7 +5,7 @@ Yo, commander, you've snagged the Elite Intel app from my GitHub, and now you're
 2. Download, click - next - next - done 🏁.
    - **Whisper STT** (local speech recognition) and **Kokoro TTS** (local text-to-speech) are both included out of the box. No extra steps, no separate services to run.
 3. Now the slightly harder part - getting your LLM set up. You've got two options:
-   - **Go fully offline** (free, private): See the [**Local LLM guide**](Install-Local-LLM-Windows). Requires decent hardware.
+   - **Go fully offline** (free, private): See the [**Local LLM guide**](installing-local-llms). Requires decent hardware.
    - **Use a cloud LLM** (easier, cheap): See the [**Configure the app**](UI-and-Configuration-Options) guide to grab your API keys.
 
 ---
@@ -27,7 +27,7 @@ App installs to `~/.var/app/elite.intel.app`.
 Both **Whisper STT** and **Kokoro TTS** are bundled with the app - no extra installation needed. Enable them in the app via the **Settings tab ☑ Use** checkboxes.
 
 3. Now the slightly harder part - getting your LLM set up. You've got two options:
-   - **Go fully offline** (free, private): See the [**Local LLM Linux guide**](Install-Local-LLM-Linux). Requires decent hardware!
+   - **Go fully offline** (free, private): See the [**Local LLM guide**](installing-local-llms). Requires decent hardware!
    - **Use a cloud LLM** (easier, cheap): See the [**Configure the app**](UI-and-Configuration-Options) guide to grab your API keys.
 
 🏁 DONE - [**Configure the app**](UI-and-Configuration-Options)

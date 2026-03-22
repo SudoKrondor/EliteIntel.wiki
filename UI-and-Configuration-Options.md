@@ -34,7 +34,7 @@ Each local service has its own **☑ Use** checkbox. When checked, the app uses 
 - **Gemeni Generative Language API** `gemini-2.5-flash` command and queries
 - **Anthropic/Claude**: see [cost guide](LLM-Real-Live-Cost) for notes
 
-*Local option:* Leave the key blank, fill in the local LLM fields below, and check **☑ Use** next to the local LLM. See [Local LLM guide (Linux) ](Install-Local-LLM-Linux) / [Local LLM guide (Windows) ](Install-Local-LLM-Windows).
+*Local option:* Leave the key blank, fill in the local LLM fields below, and check **☑ Use** next to the local LLM. See [Local LLM guide (Linux) ](Install-Ollama-Local-LLM-Linux) / [Local LLM guide (Windows) ](Install-Ollama-Local-LLM-Windows).
 - **LLM Address** - defaults to `localhost`. Replace with the IP of another PC if Ollama runs on a separate box.
 - **Command LLM** - handles voice command interpretation. `tulu3:8b` works well.
 - **Query LLM** - handles data analysis. `tulu3:8b` is the minimum; bigger models give better results.

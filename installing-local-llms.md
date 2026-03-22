@@ -1,0 +1,56 @@
+## 🧠 Choosing a Local Inference Server
+
+To run a local LLM with Elite Intel, you need an **inference server** - software that loads the AI model and serves it over a local API your game can talk to. Think of it like a local version of the cloud AI services, running entirely on your own hardware.
+
+Elite Intel supports two of them: **Ollama** and **LM Studio**. Both work. Both use the same models. Pick one and follow its guide - you can always switch later in settings.
+
+---
+
+### Ollama vs. LM Studio at a Glance
+
+| | Ollama | LM Studio |
+|---|---|---|
+| **Best for** | Set it and forget it | More control over what you load |
+| **Install** | One script, done | One script, done |
+| **Runs as** | System service (auto-starts on boot) | Manual start, or opt-in auto-start |
+| **Model tuning** | Modelfile baked into the model | Flags at load time |
+| **Windows auto-start** | ✅ Works out of the box | Requires desktop app or Task Scheduler |
+| **Linux auto-start** | ✅ systemd service included | Manual systemd setup |
+| **Model source** | Ollama library | HuggingFace (GGUF) |
+| **API port** | `11434` | `1234` |
+| **GUI** | None (CLI only) | Optional desktop app |
+
+---
+
+### Just Tell Me Which One to Pick
+
+**Pick Ollama if:**
+- You want something that just works after a five-minute install and never think about it again
+- You're on Windows and don't want to mess with startup configuration
+- You're new to local LLMs
+
+**Pick LM Studio if:**
+- You want a desktop GUI to browse, download, and manage models
+- You're already familiar with HuggingFace and GGUF model files
+- You want to experiment with different models without writing Modelfiles
+- You're running a dedicated AI box on your network and want a clean headless server
+
+**Either works fine if:**
+- You have an NVIDIA RTX 3060 12GB or better
+- You're running Elite Dangerous and the LLM on the same machine
+- You want to point Elite Intel at a separate PC on your network
+
+---
+
+### Install Guides
+
+| Inference Server | |
+|---|---|
+| [Ollama - Linux](Install-Ollama-Local-LLM-Linux) | Recommended starting point for Linux users |
+| [Ollama - Windows](Install-Ollama-Local-LLM-Windows) | Recommended starting point for Windows users |
+| [LM Studio - Linux](Install-LM-Studio-Linux) | Good alternative, more model flexibility |
+| [LM Studio - Windows](Install-LM-Studio-Windows) | Good alternative, includes optional desktop GUI |
+
+---
+
+Community 👉[**Matrix**](https://matrix.to/#/#krondor:matrix.org)👈
