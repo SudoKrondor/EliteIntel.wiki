@@ -82,9 +82,11 @@ lms ls
 Load a model and start the inference server:
 
 ```shell
-lms load tulu-3.1-8b-supernova --context-length 8192 
+lms load tulu-3.1-8b-supernova --context-length 8192 --gpu max
 lms server start
 ```
+
+`--gpu max` tells LM Studio to offload as much as possible to your GPU, which is what you want.
 
 Verify it's running:
 
@@ -108,6 +110,14 @@ lms server stop
 
 If you want LM Studio to start automatically, set it up as a systemd service. Replace `YOUR_USERNAME` and `your-model-name` with your actual values.
 
+First, find your user ID:
+
+```shell
+id -u YOUR_USERNAME
+```
+
+This is almost always `1000` on a single-user system, but verify - you'll need it for `XDG_RUNTIME_DIR` below.
+
 Create the service file:
 
 ```shell
@@ -119,20 +129,26 @@ Paste this in:
 ```ini
 [Unit]
 Description=LM Studio Server
+After=network.target
 
 [Service]
 Type=oneshot
 RemainAfterExit=yes
 User=YOUR_USERNAME
 Environment="HOME=/home/YOUR_USERNAME"
+Environment="PATH=/home/YOUR_USERNAME/.lmstudio/bin:/usr/local/bin:/usr/bin:/bin"
+Environment="XDG_RUNTIME_DIR=/run/user/YOUR_UID"
 ExecStartPre=/home/YOUR_USERNAME/.lmstudio/bin/lms daemon up
-ExecStartPre=/home/YOUR_USERNAME/.lmstudio/bin/lms load your-model-name --yes --context-length 8192
+ExecStartPre=/home/YOUR_USERNAME/.lmstudio/bin/lms load your-model-name --yes --context-length 8192 --gpu max
 ExecStart=/home/YOUR_USERNAME/.lmstudio/bin/lms server start
-ExecStop=/home/YOUR_USERNAME/.lmstudio/bin/lms daemon down
+ExecStop=/home/YOUR_USERNAME/.lmstudio/bin/lms server stop
+ExecStopPost=/home/YOUR_USERNAME/.lmstudio/bin/lms daemon down
 
 [Install]
 WantedBy=multi-user.target
 ```
+
+> ⚠️ **Why `XDG_RUNTIME_DIR`?** systemd runs services in a stripped-down environment that doesn't include your user session variables. LM Studio uses `XDG_RUNTIME_DIR` for IPC - without it, the service will fail silently even though `lms` works fine from your terminal. This is the most common reason the service fails when everything works manually.
 
 Enable and start it:
 
@@ -142,10 +158,36 @@ sudo systemctl enable lmstudio.service
 sudo systemctl start lmstudio.service
 ```
 
-Check it's running:
+Verify it's running:
 
 ```shell
-systemctl status lmstudio
+systemctl status lmstudio.service
+curl http://localhost:1234/v1/models
+```
+
+> **Note:** If you had `lms` running manually before starting the service, you may see a "daemon is already running" warning in the logs. This is harmless - on a clean reboot it won't appear.
+
+> **Troubleshooting:** If the service fails, check the journal:
+> ```shell
+> journalctl -xeu lmstudio.service --no-pager | tail -40
+> ```
+> If it says "Failed to load model", run `lms ls` and confirm the model name matches exactly what you put in the service file.
+
+---
+
+### Disable Ollama Auto-Start (if installed)
+
+Ollama installs itself as an enabled systemd service by default. If you want to run LM Studio instead and start Ollama only on demand:
+
+```shell
+sudo systemctl disable ollama.service
+sudo systemctl stop ollama.service
+```
+
+Start it manually when you need it:
+
+```shell
+sudo systemctl start ollama.service
 ```
 
 ---
@@ -158,7 +200,7 @@ When you run `lms get`, LM Studio shows you a list of quantization options for t
 |---|---|-----------------------------------------------|----------------------------------|
 | `Q2_K` | ~3 GB | Noticeably degraded                           | Forget about it                  |
 | `Q4_K_M` | ~5 GB | Probably will work, but I would not bet on it | ✅ Recommended for 12 GB VRAM     |
-| `Q6_K` | ~6.6 GB | Better choise                                 | Good option if you have headroom |
+| `Q6_K` | ~6.6 GB | Better choice                                 | Good option if you have headroom |
 | `Q8_0` | ~8.5 GB | Go for it!                                    | ✅ Recommended for 24 GB VRAM     |
 
 **What does the K mean?** The `K` variants use a smarter compression algorithm that preserves more accuracy than the older flat quants (`Q4_0`, `Q5_0`, etc). The letter after (`S`, `M`, `L`) is the size tier within that method - `M` is the sweet spot.
@@ -181,7 +223,7 @@ Both serve the same OpenAI-compatible API that Elite Intel uses. The main practi
 | Auto-start | systemd service (built-in) | systemd service (manual setup) |
 | Model source | Ollama library | HuggingFace (GGUF) |
 
-There is no Modelfile equivalent in LM Studio. To set context length, pass it at load time:
+There is no Modelfile equivalent in LM Studio. To set context length and GPU offload, pass them at load time:
 
 ```shell
 lms load your-model-name --context-length 8192 --gpu max
