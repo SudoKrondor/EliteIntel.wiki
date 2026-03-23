@@ -176,7 +176,7 @@ Both serve the same OpenAI-compatible API that Elite Intel uses. The main practi
 | | Ollama | LM Studio |
 |---|---|---|
 | Default port | `11434` | `1234` |
-| API path | `/v1/chat/completions` | `/v1/chat/completions` |
+| API path | `/api/chat` | `/v1/chat/completions` |
 | Model tuning | Modelfile (per-model config baked in) | Context length set at load time via `lms load --context-length` |
 | Auto-start | systemd service (built-in) | systemd service (manual setup) |
 | Model source | Ollama library | HuggingFace (GGUF) |

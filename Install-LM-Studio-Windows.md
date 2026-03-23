@@ -85,7 +85,7 @@ Verify it's running - open a browser or another PowerShell window and hit:
 http://localhost:1234/v1/models
 ```
 
-You should get back a JSON list of loaded models. The model ID string in that response is what you'll put in Elite Intel's **LLM Model** field - it'll be something like `Tulu-3.1-8B-SuperNova-Q8_0.gguf`.
+You should get back a JSON list of loaded models. The model ID string in that response is what you'll put in Elite Intel's **LLM Model** field - it'll be something like `tulu-3.1-8b-supernova`.
 
 To stop the server:
 
@@ -163,7 +163,7 @@ Both serve the same OpenAI-compatible API that Elite Intel uses. The main practi
 | | Ollama | LM Studio |
 |---|---|---|
 | Default port | `11434` | `1234` |
-| API path | `/v1/chat/completions` | `/v1/chat/completions` |
+| API path | `/api/chat` | `/v1/chat/completions` |
 | Model tuning | Modelfile (per-model config baked in) | Context length set at load time via `lms load --context-length` |
 | Auto-start | Runs as a Windows service automatically | Desktop app setting, or Task Scheduler |
 | Model source | Ollama library | HuggingFace (GGUF) |
