@@ -37,6 +37,7 @@ This is the main/default tab.
 - **TTS Voice Speed** Controls the speed of the speech synthesis.
 - **Beep Volume** Controls the volume of the beep indicator. Indicates STT finished processing, and LLM received input.
 - **STT Threads** How many threads to request for STT processing. This is a min/max setting, meaning the app will request the minimum number of threads but will use what will be given to it by the processor. Threads are released once the processing is complete.
+- **Use Local Text To Speech** Override the cloud LLM key and use local TTS.
 - **Audio Wave Visualizer** This graph changes dynamically based on the audio input. It will show the noise floor, audio signal and gate zones as well as clipping if any.
 
 
@@ -54,7 +55,7 @@ This is the main/default tab.
 *Cloud option:* Enter your API key for xAI, OpenAI, or Anthropic/Claude. You cannot select specific models - the app uses a fixed model per provider:
 - **xAI**: `grok-4-1-fast-non-reasoning`
 - **OpenAI**: `gpt-4.1-mini` (commands) / `gpt-5.2` (queries)
-- **Gemeni Generative Language API** `gemini-2.5-flash` command and queries
+- **Gemeni Generative Language API** `gemini-3.1-flash-lite-preview` command and queries
 - **Anthropic/Claude**: see [cost guide](LLM-Real-Live-Cost) for notes
 
 *Local option:* Leave the key blank, fill in the local LLM fields below, and check **☑ Use** next to the local LLM. See [Local LLM guide (Linux) ](Install-Ollama-Local-LLM-Linux) / [Local LLM guide (Windows) ](Install-Ollama-Local-LLM-Windows).
@@ -64,28 +65,7 @@ This is the main/default tab.
 
 ---
 
-**🎤 Speech-to-Text (STT)**
-
-No settings. Full auto. But run the calibration on the main tab.
-
----
-
-**🔊 Text-to-Speech (TTS)**
-
-*Local option (built-in default):* Check **☑ Use** next to Kokoro TTS. No installation, no extra service to run - Kokoro is bundled with the app. Supports full voice selection and personality system.
-
-*Cloud option:* Enter a Google Cloud key for Google TTS (14 voices, full personality support). Uncheck the box next to Kokoro TTS to use Google TTS instead.  
-
----
-
-**Lock checkboxes** - Tick these next to each key field to prevent accidental changes. Keep those keys private - the app encrypts and stores them in a local database.
-
----
-
-## No Hardware for Local Services? No Problem.
-Use cloud. Here's how to get the keys.
-
----
+# No hardware to use local AI?
 
 ### Choice A) Getting Your xAI API Key (more roguelike)
 1. Head to 👉[xAI Console](https://console.x.ai/)👈
@@ -119,28 +99,8 @@ Use cloud. Here's how to get the keys.
 
 ---
 
-## Step-by-Step First-Time Setup
-
-### Step 1: Settings Tab
-- Enter your cloud keys, or configure local services and check their **☑ Use** boxes.
-- Tick the lock checkboxes next to any keys you've entered.
-- Mix and match freely - local for some services, cloud for others. Just make sure the right **☑ Use** boxes reflect what you want.
-
-### Step 2: Player Tab
-- **Commander Name**: Alternative name if your callsign is a TTS tongue-twister.
-- **Title**: Squadron rank or honorific. Optional.
-- **Session Theme**: Short description of your session. Examples: "Exploration and Discovery", "Bounty Hunting", "Trade Run", "Colonisation".
-- **Journal and Bindings Directories**: Windows auto-detects. Linux users, see the [Installation guide](Installation-and-Configuration) for symlink setup.
-
-### Step 3: AI Tab
-- **Recalibrate Audio**: Do this first, and every time your hardware changes.
-- **Start Services**: Fires everything up. Start talking.
-- **Streaming Mode**: Prefix commands with "Computer" when streaming or winged up.
-- **Voice Input Off**: Kills listening entirely. Toggle back on manually.
-
----
-
-Your local data lives here:
+## App settings and data directory
+The app settings and data are stored in SQLite database located in the following directory:
 - **Linux:** `~/.local/share/elite-intel/elite-intel/db/`
 - **Windows:** `%APPDATA%\elite-intel\db\`
 
