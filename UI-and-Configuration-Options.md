@@ -5,24 +5,47 @@ Once the app's running, you'll see a clean, no-nonsense UI with three tabs: **AI
 ---
 
 ### AI Tab
+![AI tab](images/ai-services-started.png)
 This is the main/default tab.
-
 - **Start / Stop Services** - Toggles the AI stack on/off. Any time you change service settings, stop and restart here - services don't reload automatically.
-- **Recalibrate Audio** - Calibrates the app to your room noise level, mic, and audio setup. Do this on first run and any time your hardware changes. Worth it.
+- **Calibrate ** - Calibrates the app to your room noise level, mic, and audio setup. Do this on first run and any time your hardware changes. Worth it.
 - **OBS Overlay** - When ON, the app will display an animated black window. The window will show animated text from what you say to AI, and AI responses. Add that to your OBS as screen capture, add filter "Chroma Key", set color to black, set "Similarity", "Smoothness", and "Key Color Spill reduction" to 0. NOTE if you re-lauch the window, you will have to re-add it to OBS.  
-- **Wake Word on/off** - When ON, the app ignores you unless you say "Computer" first. Great for Twitch/YouTube streams or when winged up with others.
+- **Listent to me / Ignore me** - Ask the ship to ignore you, and it will not react unless it hears trigger words like 'ship' or 'listen'. Say 'stop ignoring me' to resume.
 - **Detailed log on/off** - Nerd mode on/off.
 
+---
+
 ### Player Tab
+![Player](images/Player.png)
 - **Commander Name** - If your in-game name is unpronounceable for Text-to-Speech, put something easier here.
-- **Title** - Another way the AI will address you. Squadron rank, honorific, whatever floats your ship.
-- **Session Theme** - Something short like "Hunting Pirates" or "Deep Space Exploration" so the AI gets the session vibe from the start.
 - **Journal and Bindings Directory** - On Windows this defaults to the standard location automatically. On Linux, set up symlinks as described in the [installation guide](Installation-and-Configuration).
+- **Fleet Management** This tab allows you to assign voices, personalities and cadence to your ships. The personality and cadence will only operate with cloud LLMs. You can do these settings via voicoe command like 'Change Name to George'
 
-### Settings Tab
-This is where you wire up the services. The app can run **fully offline** using local services, use cloud services, or **mix and match however you like**.
+---
 
-Each local service has its own **☑ Use** checkbox. When checked, the app uses the local service. When unchecked, it falls back to cloud (and will complain in the AI tab console if no key is provided for that service). This means you can, for example, run a local LLM for commands but cloud for queries, or use Whisper locally while routing TTS to Google. Mix freely. Stop and restart services on the AI tab any time you change these.
+### Settings / Local LLM Tab
+![Settings - Local LLM](images/Settings-local-llm.png)
+- Set the address of your inference server. Defaults to `localhost` and Ollama URL. 
+- Provide the names of the models you want to use. see [Local LLM guide  ](installing-local-llms)
+- **LLM host** radio buttons allow you to choose between Ollama and LM Studio.
+- **Use check box** Tick this to use the local model instead of the cloud.
+---
+
+### Settings / Audio
+![Settings - audio](images/Settings-Audio.png)
+- **Speech Volume** Controls the volume of the speech synthesis.
+- **TTS Voice Speed** Controls the speed of the speech synthesis.
+- **Beep Volume** Controls the volume of the beep indicator. Indicates STT finished processing, and LLM received input.
+- **STT Threads** How many threads to request for STT processing. This is a min/max setting, meaning the app will request the minimum number of threads but will use what will be given to it by the processor. Threads are released once the processing is complete.
+- **Audio Wave Visualizer** This graph changes dynamically based on the audio input. It will show the noise floor, audio signal and gate zones as well as clipping if any.
+
+
+### Settings / Cloud LLM Tab
+![Settings - Cloud LLM](images/Settings-CloudServices.png)
+- **Cloud LLM Key** - Enter your API key. Supported Cloud providers are Gemeni, OpenAI, Grok, and Anthropic/Claude.
+- **Cloud TTS Key** - Enter your API key. Supported Cloud providers are Google.
+- **NOTE** Uncheck the "use" check box in Local LLM. It override the cloud LLM key.
+
 
 ---
 
