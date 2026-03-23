@@ -82,7 +82,7 @@ lms ls
 Load a model and start the inference server:
 
 ```shell
-lms load <model-name>
+lms load tulu-3.1-8b-supernova --context-length 8192 
 lms server start
 ```
 
@@ -126,7 +126,7 @@ RemainAfterExit=yes
 User=YOUR_USERNAME
 Environment="HOME=/home/YOUR_USERNAME"
 ExecStartPre=/home/YOUR_USERNAME/.lmstudio/bin/lms daemon up
-ExecStartPre=/home/YOUR_USERNAME/.lmstudio/bin/lms load your-model-name --yes
+ExecStartPre=/home/YOUR_USERNAME/.lmstudio/bin/lms load your-model-name --yes --context-length 8192
 ExecStart=/home/YOUR_USERNAME/.lmstudio/bin/lms server start
 ExecStop=/home/YOUR_USERNAME/.lmstudio/bin/lms daemon down
 

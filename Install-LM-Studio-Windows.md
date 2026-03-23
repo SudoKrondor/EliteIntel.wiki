@@ -75,7 +75,7 @@ lms ls
 Load a model and start the inference server:
 
 ```powershell
-lms load <model-name>
+lms load <model-name> --context-length 8192
 lms server start
 ```
 
@@ -129,7 +129,7 @@ To also load a specific model automatically, create a small batch file instead a
 ```batch
 @echo off
 %USERPROFILE%\.lmstudio\bin\lms.exe daemon up
-%USERPROFILE%\.lmstudio\bin\lms.exe load your-model-name --yes
+%USERPROFILE%\.lmstudio\bin\lms.exe load your-model-name --yes --context-length 8192
 %USERPROFILE%\.lmstudio\bin\lms.exe server start
 ```
 
