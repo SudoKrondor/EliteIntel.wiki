@@ -1,6 +1,10 @@
 # Meet the UI
 
-Once the app's running, you'll see a clean, no-nonsense UI with three tabs: **AI**, **Player**, and **Settings**.
+## ⚠️ **Important:**
+Limitation: 
+- 🔴 EliteIntel uses Java's Robot API for keystroke simulation, which **does not distinguish between left and right modifier keys (Shift, Ctrl, Alt)**. 
+- 🔴 If your bindings require a specific side (e.g., Key_RightAlt), those commands will not trigger correctly.
+- 🔴 A workaround is to create a separate binding save for AI. Map you HOTAS/controller etc to the left column and keyboard to the right. Which modifiers you use is up to you but remember that there is no difference betgween right and left.
 
 ---
 
