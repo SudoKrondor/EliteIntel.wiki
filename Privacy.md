@@ -10,7 +10,7 @@ you - all in plain English (or, well, plain Basic). No legal jargon, just the fa
 ## What's This All About?
 EliteIntel is an open-source app (check out the code on [GitHub](https://github.com/stone-alex/EliteIntel)) that helps you get the most out of Elite Dangerous. To do that, we use speech-to-text (STT), text-to-speech (TTS), and large language models (LLM) to process game data and give you helpful insights.
 
-The app is designed to run **completely offline** if you choose - local STT (Whisper), local LLM (Ollama), and local TTS (Kokoro). In that configuration, nothing leaves your machine. If you use cloud services, here's exactly what goes where.
+The app is designed to run **completely offline** if you choose - local STT (NVIDIA Parakeet), local LLM (Ollama), and local TTS (Kokoro). In that configuration, nothing leaves your machine. If you use cloud services, here's exactly what goes where.
 
 ## What Data Do We Handle?
 
@@ -41,7 +41,7 @@ We don't collect personal info like your name, address, or favorite station to g
 ## Your Rights & Choices
 
 - **Check the Code:** Open-source. No secrets.
-- **Go Fully Offline:** Use Whisper + Ollama + Kokoro and nothing ever leaves your machine.
+- **Go Fully Offline:** Use Paakeet + Ollama/LM Studio + Kokoro and nothing ever leaves your machine.
 - **Configure Your Providers:** Choose which cloud LLM (if any) you use. Manage keys in your local database.
 - **Delete Your Data:** We don't store it, so there's nothing for us to delete. For data held by Google, xAI, OpenAI, or Anthropic, refer to their respective policies.
 

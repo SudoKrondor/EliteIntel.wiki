@@ -3,7 +3,7 @@ Yo, commander, you've snagged the Elite Intel app from my GitHub, and now you're
 ## Windows 🪟
 1. Grab the [👉**installer here**👈](https://github.com/stone-alex/EliteIntel/releases).
 2. Download, click - next - next - done 🏁.
-   - **Whisper STT** (local speech recognition) and **Kokoro TTS** (local text-to-speech) are both included out of the box. No extra steps, no separate services to run.
+   - **Parakeet STT** (local speech recognition) and **Kokoro TTS** (local text-to-speech) are both included out of the box. No extra steps, no separate services to run.
 3. Now the slightly harder part - getting your LLM set up. You've got two options:
    - **Go fully offline** (free, private): See the [**Local LLM guide**](installing-local-llms). Requires decent hardware.
    - **Use a cloud LLM** (easier, cheap): See the [**Configure the app**](UI-and-Configuration-Options) guide to grab your API keys.
@@ -24,7 +24,7 @@ chmod +x -installer.sh
 ./installer.sh
 ```
 App installs to `~/.var/app/elite.intel.app`.
-Both **Whisper STT** and **Kokoro TTS** are bundled with the app - no extra installation needed. Enable them in the app via the **Settings tab ☑ Use** checkboxes.
+Both **Parakeet STT** and **Kokoro TTS** are bundled with the app - no extra installation needed. Enable them in the app via the **Settings tab ☑ Use** checkboxes.
 
 3. Now the slightly harder part - getting your LLM set up. You've got two options:
    - **Go fully offline** (free, private): See the [**Local LLM guide**](installing-local-llms). Requires decent hardware!
@@ -40,61 +40,6 @@ Use the `-d` flag to remove the app. It will prompt you before deleting config a
 ```shell
 bash installer.sh -d
 ```
-
----
-
-## Build from Source on Linux 💪
-Requires git and Java 21 (or newer). App installs to `~/.var/app/elite.intel.app`. Settings and database land in `~/.local/share/elite-intel/db`.
-
-```shell
-#!/usr/bin/env bash
-set -euo pipefail
-
-BUILD_DIR="${HOME}/temp"
-TARGET_DIR="$HOME/.var/app/elite.intel.app"
-DICT_TARGET="${TARGET_DIR}/dictionary"
-
-mkdir -p "${BUILD_DIR}"
-cd "${BUILD_DIR}"
-
-rm -rf EliteIntel
-
-git clone --single-branch https://github.com/stone-alex/EliteIntel.git
-cd EliteIntel
-
-git fetch --tags
-
-LATEST_TAG=$(git describe --tags --abbrev=0)
-echo "=== Checking out latest tag: $LATEST_TAG ==="
-git checkout "$LATEST_TAG"
-
-echo "=== Building EliteIntel ($LATEST_TAG) ==="
-sh gradlew --no-daemon clean build
-
-echo "=== Installing ==="
-mkdir -p "${TARGET_DIR}" "${DICT_TARGET}"
-
-# The fat jar bundles Whisper STT, Kokoro TTS, and all native libs.
-# On first run the app extracts platform-appropriate natives into native/sherpa-onnx/
-cp -v app/build/libs/elite_intel.jar "${TARGET_DIR}/"
-cp -v dictionary/stt-correction-dictionary.txt "${DICT_TARGET}/"
-
-echo "✓ EliteIntel $LATEST_TAG installed → ${TARGET_DIR}/elite_intel.jar"
-```
-
-**To run**, the JVM needs to find the sherpa-onnx native libs that the app extracts on first launch. The installer creates a small launcher script that handles this automatically. To run manually:
-
-```shell
-# On first run, the app extracts natives to native/sherpa-onnx/ next to the jar.
-# Subsequent launches can use this one-liner:
-cd ~/.var/app/elite.intel.app
-LD_LIBRARY_PATH="$PWD/native/sherpa-onnx:$LD_LIBRARY_PATH" \
-  java -Djava.library.path=native/sherpa-onnx -jar elite_intel.jar
-```
-
-Re-run the build script to update when a new version drops. No parameters needed.
-
-> **Note:** Building from source requires Java 21, Gradle 9 or better, and Gradle Wrapper 8.7 or better.
 
 ---
 

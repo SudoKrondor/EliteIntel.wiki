@@ -19,8 +19,5 @@
   * ### [❔All Commands](AllCommands)
   * ### [👨‍🔧 System-Commands](Obscure-System-Commands)
 
-* ## [Release log](#)
-  * ### [v-0.0301-beta](release-log-v-0.0301-beta) 
- 
 * ## [Contacts](#)
   * ### [📧 Contact Developer](Contact)   
