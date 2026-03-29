@@ -138,7 +138,7 @@ New to LLMs? Here's the plain-English breakdown of what each knob controls and w
 
 **Rule of thumb:**
 - 2048 - tiny, fast, fine for short commands
-- 4096 - sweet spot for most Elite Intel use cases ✅
+- 8192 - sweet spot for most Elite Intel use cases ✅
 - 8192+ - better for long analysis sessions, costs significantly more VRAM
 
 ---
@@ -174,7 +174,7 @@ Add this:
 ```
 FROM tulu3:8b
 
-PARAMETER num_ctx 4096
+PARAMETER num_ctx 8192
 PARAMETER num_predict 1024
 PARAMETER temperature 0.7
 ```
@@ -197,7 +197,7 @@ Then in Elite Intel, set your model to `tulu3-gaming` instead of `tulu3:8b`.
 
 This is the same thing as `OLLAMA_CONTEXT_LENGTH` explained above, but set **per model**. When both are set, **this one wins**.
 
-`4096` is the sweet spot for Elite Intel - enough to remember your session without bloating VRAM.
+`8192` is the sweet spot for Elite Intel - enough to remember your session without bloating VRAM.
 
 > ⚠️ **Important:** `num_ctx` in the Modelfile **overrides** `OLLAMA_CONTEXT_LENGTH` from the service config. If you set `OLLAMA_CONTEXT_LENGTH=8192` but your Modelfile says `num_ctx 4096`, the model runs at 4096. The Modelfile always wins.
 
