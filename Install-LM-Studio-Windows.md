@@ -15,11 +15,13 @@ To run Elite Dangerous *and* the LLM on the **same machine**, you need at minimu
 ### Recommended Models
 (Running Game and LLM on the same GPU)
 
-| Model | VRAM Required | Notes |
-|---|---|---|
-| `tulu3` 8B | 6 GB | Works for both command and query LLMs. Minimum viable setup. |
-| `qwen3` 8B | 8 GB | Works for both command and query LLMs. Good compromise for a single GPU with 24 GB VRAM. |
-| `qwen2.5` 14B | 24 GB | Better query quality. RTX 3090 class recommended. |
+
+| Model                       | VRAM Required | Notes                                             |
+|-----------------------------|---|---------------------------------------------------|
+| `tulu-3.1-8b-supernova` Q_8 | 6 GB | Best bet, best choice.                            |
+| `qwen3` 8B                  | 8 GB | Expect hallucinations and missed commands         |
+| `qwen2.5` 14B               | 24 GB | Might work better if you have the hardware for it |
+
 
 > **Tip:** You can point Elite Intel at an LM Studio instance running on a **separate PC** on your network. If you have a home lab or a spare box with a good GPU, that's a great option - the game PC doesn't carry the load at all.
 
