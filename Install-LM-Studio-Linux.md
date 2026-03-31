@@ -17,7 +17,7 @@ To run Elite Dangerous *and* the LLM on the **same machine**, you need at minimu
 
 | Model                       | VRAM Required | Notes                                             |
 |-----------------------------|---|---------------------------------------------------|
-| `tulu-3.1-8b-supernova` Q_8 | 6 GB | Best bet, best choice.                            |
+| `tulu-3.1-8b-supernova` Q4_K_M | 6 GB | Best bet, best choice. matrixportalx/Tulu-3.1-8B-SuperNova-Q4_K_M-GGUF                           |
 | `qwen3` 8B                  | 8 GB | Expect hallucinations and missed commands         |
 | `qwen2.5` 14B               | 24 GB | Might work better if you have the hardware for it |
 

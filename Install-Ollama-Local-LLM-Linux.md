@@ -119,7 +119,7 @@ New to LLMs? Here's the plain-English breakdown of what each knob controls and w
 
 **Why it matters:** Elite Intel is a single-user tool - there's only ever one of you talking to it. Setting this to `1` means Ollama doesn't waste VRAM pre-allocating slots for phantom extra users. More parallel = more VRAM used for nothing.
 
-**Set it to:** `1` unless you're running a shared Ollama server for multiple people.
+**Set it to:** `3` the app runs LLM requests asynchronously so you may end up with 2 or 3 in parallel. 
 
 ---
 

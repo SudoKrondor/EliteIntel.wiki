@@ -12,19 +12,19 @@ This one is fast. Very fast! The same model on Ollama runs noticibly slower.
 
 ### Ollama vs. LM Studio at a Glance
 
-|                        | Ollama                              | LM Studio                              |
-|------------------------|-------------------------------------|----------------------------------------|
-| **Speed**              | Slower                              | Faster                                 |
- | **Prefered model**| tulu3:8b  | tulu-3.1-8b-supernova (Q_8 Variant)    |
-| **Best for**           | Set it and forget it                | More control over what you load        |
-| **Install**            | One script, done                    | One script, done                       |
-| **Runs as**            | System service (auto-starts on boot) | Manual start, or opt-in auto-start     |
-| **Model tuning**       | Modelfile baked into the model      | Flags at load time                     |
-| **Windows auto-start** | ✅ Works out of the box              | Requires desktop app or Task Scheduler |
-| **Linux auto-start**   | ✅ systemd service included          | Manual systemd setup                   |
-| **Model source**       | Ollama library                      | HuggingFace (GGUF)                     |
-| **API port**           | `11434`                             | `1234`                                 |
-| **GUI**                | None (CLI only)                     | Optional desktop app                   |
+|                        | Ollama                              | LM Studio                                       |
+|------------------------|-------------------------------------|-------------------------------------------------|
+| **Speed**              | Slower                              | Faster                                          |
+ | **Prefered model**| tulu3:8b  | tulu-3.1-8b-supernova (Q4_K_M Variant) that be matrixportalx/Tulu-3.1-8B-SuperNova-Q4_K_M-GGUF |
+| **Best for**           | Set it and forget it                | More control over what you load                 |
+| **Install**            | One script, done                    | One script, done                                |
+| **Runs as**            | System service (auto-starts on boot) | Manual start, or opt-in auto-start              |
+| **Model tuning**       | Modelfile baked into the model      | Flags at load time                              |
+| **Windows auto-start** | ✅ Works out of the box              | Requires desktop app or Task Scheduler          |
+| **Linux auto-start**   | ✅ systemd service included          | Manual systemd setup                            |
+| **Model source**       | Ollama library                      | HuggingFace (GGUF)                              |
+| **API port**           | `11434`                             | `1234`                                          |
+| **GUI**                | None (CLI only)                     | Optional desktop app                            |
 
 
 ---
