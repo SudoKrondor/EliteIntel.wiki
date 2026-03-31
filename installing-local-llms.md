@@ -9,6 +9,16 @@ I use LM Studio with `matrixportalx/Tulu-3.1-8B-SuperNova-Q4_K_M-GGUF` (Once it 
 This one is fast. Very fast! The same model on Ollama runs noticibly slower.
 
 ---
+### Install Guides
+
+| Inference Server                                     |                                                                     |
+|------------------------------------------------------|---------------------------------------------------------------------|
+| [✅ LM Studio - Linux](Install-LM-Studio-Linux)       | Fast, more model flexibility - guide shows how to setup as a server |
+| [✅ LM Studio - Windows](Install-LM-Studio-Windows)   | Fast, more model flexibility - got GUI                              |
+| [Ollama - Linux](Install-Ollama-Local-LLM-Linux)     | Recommended if you have the hardware to run it |
+| [Ollama - Windows](Install-Ollama-Local-LLM-Windows) | Recommended if you have the hardware to run it |
+
+---
 
 ### Ollama vs. LM Studio at a Glance
 
@@ -46,19 +56,6 @@ This one is fast. Very fast! The same model on Ollama runs noticibly slower.
 - You have an NVIDIA RTX 3060 12GB or better
 - You're running Elite Dangerous and the LLM on the same machine
 - You want to point Elite Intel at a separate PC on your network
-
-
-
----
-
-### Install Guides
-
-| Inference Server | |
-|---|---|
-| [Ollama - Linux](Install-Ollama-Local-LLM-Linux) | Recommended starting point for Linux users |
-| [Ollama - Windows](Install-Ollama-Local-LLM-Windows) | Recommended starting point for Windows users |
-| [LM Studio - Linux](Install-LM-Studio-Linux) | Good alternative, more model flexibility |
-| [LM Studio - Windows](Install-LM-Studio-Windows) | Good alternative, includes optional desktop GUI |
 
 ---
 
