@@ -69,18 +69,21 @@ Paste this in:
 Environment="OLLAMA_MAX_VRAM=12000000000"
 Environment="OLLAMA_DEBUG=0"
 # Use 2 parallel requests for safety.
-Environment="OLLAMA_NUM_PARALLEL=2"
+Environment="OLLAMA_NUM_PARALLEL=4"
 
 Environment="OLLAMA_MAX_LOADED_MODELS=1"
 Environment="OLLAMA_CONTEXT_LENGTH=8192"
 
 # If experiencing issues with VRAM,
-Environment="OLLAMA_KV_CACHE_TYPE=q8_0"
+# Environment="OLLAMA_KV_CACHE_TYPE=q8_0"
 # Else use "f16" for full precision.
 
 Nice=10
 IOSchedulingClass=best-effort
 IOSchedulingPriority=5
+
+# 0 means run on CPU only (slow, but off loads form GPU), else add GPU layers. Comented out means load LLM to GPU entirely.
+#OLLAMA_NUM_GPU_LAYERS=0
 ```
 
 Then reload and restart:
