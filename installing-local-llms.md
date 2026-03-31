@@ -15,7 +15,7 @@ This one is fast. Very fast! The same model on Ollama runs noticibly slower.
 |                        | Ollama                              | LM Studio                                       |
 |------------------------|-------------------------------------|-------------------------------------------------|
 | **Speed**              | Slower                              | Faster                                          |
- | **Prefered model**| tulu3:8b  | tulu-3.1-8b-supernova (Q4_K_M Variant) that be matrixportalx/Tulu-3.1-8B-SuperNova-Q4_K_M-GGUF |
+ | **Prefered model**| tulu3:8b  | tulu-3.1-8b-supernova (Q4_K_M Variant)  |
 | **Best for**           | Set it and forget it                | More control over what you load                 |
 | **Install**            | One script, done                    | One script, done                                |
 | **Runs as**            | System service (auto-starts on boot) | Manual start, or opt-in auto-start              |
