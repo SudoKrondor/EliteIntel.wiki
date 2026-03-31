@@ -61,6 +61,7 @@ lms get tulu3
 ```
 
 LM Studio will show you available quantizations and let you pick one. Not sure which to choose? See the **Which Quantization Should I Pick?** section below.
+I use `matrixportalx/Tulu-3.1-8B-SuperNova-Q4_K_M-GGUF` Once it is downloaded and extracted it will become `matrixportalx/tulu-3.1-8b-supernova`
 
 Other models:
 

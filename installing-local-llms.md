@@ -1,8 +1,12 @@
-## 🧠 Choosing a Local Inference Server
+# 🧠 Choosing a Local Inference Server
 
 To run a local LLM with Elite Intel, you need an **inference server** - software that loads the AI model and serves it over a local API your game can talk to. Think of it like a local version of the cloud AI services, running entirely on your own hardware.
 
 Elite Intel supports two of them: **Ollama** and **LM Studio**. Both work. Both use the same models. Pick one and follow its guide - you can always switch later in settings.
+
+## Which one do you use?
+I use LM Studio with `matrixportalx/Tulu-3.1-8B-SuperNova-Q4_K_M-GGUF` (Once it is downloaded and extracted it will become `matrixportalx/tulu-3.1-8b-supernova`)
+This one is fast. Very fast! The same model on Ollama runs noticibly slower.
 
 ---
 
@@ -42,6 +46,8 @@ Elite Intel supports two of them: **Ollama** and **LM Studio**. Both work. Both 
 - You have an NVIDIA RTX 3060 12GB or better
 - You're running Elite Dangerous and the LLM on the same machine
 - You want to point Elite Intel at a separate PC on your network
+
+
 
 ---
 
