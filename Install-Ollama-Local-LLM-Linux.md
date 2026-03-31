@@ -81,15 +81,15 @@ sudo systemctl restart ollama.service
 
 #### What these settings do
 
-**`OLLAMA_MAX_VRAM`** — hard cap on VRAM Ollama can use, in bytes. `14000000000` = 14 GB. Leaves the rest for Elite Dangerous. Adjust based on your GPU and how much the game needs.
+**`OLLAMA_MAX_VRAM`** - hard cap on VRAM Ollama can use, in bytes. `14000000000` = 14 GB. Leaves the rest for Elite Dangerous. Adjust based on your GPU and how much the game needs.
 
-**`OLLAMA_NUM_PARALLEL`** — how many requests Ollama handles simultaneously. Elite Intel makes async calls so setting this too low causes failures. `3` covers the typical command + query overlap without over-allocating.
+**`OLLAMA_NUM_PARALLEL`** - how many requests Ollama handles simultaneously. Elite Intel makes async calls so setting this too low causes failures. `3` covers the typical command + query overlap without over-allocating.
 
-**`OLLAMA_MAX_LOADED_MODELS`** — keeps only one model in VRAM at a time. No reason to keep stale models loaded.
+**`OLLAMA_MAX_LOADED_MODELS`** - keeps only one model in VRAM at a time. No reason to keep stale models loaded.
 
-**`OLLAMA_FLASH_ATTENTION`** — enables Flash Attention, which reduces memory bandwidth usage during inference. Generally faster, especially for repeated requests.
+**`OLLAMA_FLASH_ATTENTION`** - enables Flash Attention, which reduces memory bandwidth usage during inference. Generally faster, especially for repeated requests.
 
-**`OLLAMA_KEEP_ALIVE=-1`** — keeps the model loaded in VRAM indefinitely. Without this, Ollama may unload the model after a period of inactivity and you pay a reload penalty on the next request.
+**`OLLAMA_KEEP_ALIVE=-1`** - keeps the model loaded in VRAM indefinitely. Without this, Ollama may unload the model after a period of inactivity and you pay a reload penalty on the next request.
 
 ---
 

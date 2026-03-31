@@ -62,7 +62,7 @@ On Windows, Ollama reads config from **user environment variables**.
 
 | Variable | Value | Notes |
 |---|---|---|
-| `OLLAMA_MAX_VRAM` | `14000000000` | 14 GB cap — adjust based on your GPU and game needs |
+| `OLLAMA_MAX_VRAM` | `14000000000` | 14 GB cap - adjust based on your GPU and game needs |
 | `OLLAMA_NUM_PARALLEL` | `3` | Covers Elite Intel's async call patterns without over-allocating |
 | `OLLAMA_MAX_LOADED_MODELS` | `1` | One model at a time |
 | `OLLAMA_FLASH_ATTENTION` | `1` | Faster inference |
@@ -72,15 +72,15 @@ On Windows, Ollama reads config from **user environment variables**.
 
 #### What these settings do
 
-**`OLLAMA_MAX_VRAM`** — hard cap on VRAM Ollama can use, in bytes. Leaves the rest for Elite Dangerous. Adjust based on your GPU and how much the game needs.
+**`OLLAMA_MAX_VRAM`** - hard cap on VRAM Ollama can use, in bytes. Leaves the rest for Elite Dangerous. Adjust based on your GPU and how much the game needs.
 
-**`OLLAMA_NUM_PARALLEL`** — how many requests Ollama handles simultaneously. Elite Intel makes async calls so setting this too low causes failures. `3` covers the typical command + query overlap without over-allocating.
+**`OLLAMA_NUM_PARALLEL`** - how many requests Ollama handles simultaneously. Elite Intel makes async calls so setting this too low causes failures. `3` covers the typical command + query overlap without over-allocating.
 
-**`OLLAMA_MAX_LOADED_MODELS`** — keeps only one model in VRAM at a time. No reason to keep stale models loaded.
+**`OLLAMA_MAX_LOADED_MODELS`** - keeps only one model in VRAM at a time. No reason to keep stale models loaded.
 
-**`OLLAMA_FLASH_ATTENTION`** — enables Flash Attention, which reduces memory bandwidth usage during inference. Generally faster, especially for repeated requests.
+**`OLLAMA_FLASH_ATTENTION`** - enables Flash Attention, which reduces memory bandwidth usage during inference. Generally faster, especially for repeated requests.
 
-**`OLLAMA_KEEP_ALIVE=-1`** — keeps the model loaded in VRAM indefinitely. Without this, Ollama may unload the model after a period of inactivity and you pay a reload penalty on the next request.
+**`OLLAMA_KEEP_ALIVE=-1`** - keeps the model loaded in VRAM indefinitely. Without this, Ollama may unload the model after a period of inactivity and you pay a reload penalty on the next request.
 
 ---
 
