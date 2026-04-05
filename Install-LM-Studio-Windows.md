@@ -52,6 +52,13 @@ lms --help
 lms get matrixportalx/Tulu-3.1-8B-SuperNova-Q4_K_M-GGUF
 ```
 
+or
+
+```powershell
+lms get Tulu-3.1
+```
+and choose the matrixportalx/Tulu-3.1-8B-SuperNova-Q4_K_M-GGUF variant (Could be listed as Tulu-3.1-8B-SuperNova-Q4_K_M-GGUF)
+
 To see all models you've downloaded:
 
 ```powershell
@@ -68,6 +75,8 @@ Load the model and start the inference server:
 lms load tulu-3.1-8b-supernova --context-length 8192 --gpu max
 lms server start
 ```
+
+**NOTE** the --context-length 8192 flag is important. Without it, you may end up with a small context window, and it will cut off part of the prompt which will lead to failures and hallucinations!
 
 Verify it's running - open a browser or another PowerShell window and hit:
 

@@ -114,23 +114,22 @@ sudo nano /etc/systemd/system/lmstudio.service
 
 Paste this in:
 
-```ini
-[Unit]
+```ini[Unit]
 Description=LM Studio Server
-After=network.target
+After=network.targe
 
 [Service]
 Type=oneshot
 RemainAfterExit=yes
-User=YOUR_USERNAME
-Environment="HOME=/home/YOUR_USERNAME"
-Environment="PATH=/home/YOUR_USERNAME/.lmstudio/bin:/usr/local/bin:/usr/bin:/bin"
-Environment="XDG_RUNTIME_DIR=/run/user/YOUR_UID"
-ExecStartPre=/home/YOUR_USERNAME/.lmstudio/bin/lms daemon up
-ExecStartPre=/home/YOUR_USERNAME/.lmstudio/bin/lms load your-model-name --yes --context-length 8192 --gpu max
-ExecStart=/home/YOUR_USERNAME/.lmstudio/bin/lms server start
-ExecStop=/home/YOUR_USERNAME/.lmstudio/bin/lms server stop
-ExecStopPost=/home/YOUR_USERNAME/.lmstudio/bin/lms daemon down
+User=alex
+Environment="HOME=/home/alex"
+Environment="PATH=/home/alex/.lmstudio/bin:/usr/local/bin:/usr/bin:/bin"
+Environment="XDG_RUNTIME_DIR=/run/user/1000"
+ExecStartPre=/home/alex/.lmstudio/bin/lms daemon up
+ExecStartPre=/home/alex/.lmstudio/bin/lms load matrixportalx/tulu-3.1-8b-supernova --yes --context-length 8192
+ExecStart=/home/alex/.lmstudio/bin/lms server start
+ExecStop=/home/alex/.lmstudio/bin/lms server stop
+ExecStopPost=/home/alex/.lmstudio/bin/lms daemon down
 
 [Install]
 WantedBy=multi-user.target
