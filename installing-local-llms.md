@@ -53,7 +53,7 @@ This one is fast. Very fast! The same model on Ollama runs noticibly slower.
 - You're running a dedicated AI box on your network and want a clean headless server
 
 **Either works fine if:**
-- You have an NVIDIA RTX 3060 12GB or better
+- You have an NVIDIA RTX 3090 24GB (equivalent or better). It is not the speed, it is the VRAM. RTX 5090 with 12GB VRAM will not do.
 - You're running Elite Dangerous and the LLM on the same machine
 - You want to point Elite Intel at a separate PC on your network
 
