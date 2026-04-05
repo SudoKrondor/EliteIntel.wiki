@@ -76,6 +76,8 @@ lms load tulu-3.1-8b-supernova --context-length 8192 --gpu max
 lms server start
 ```
 
+**NOTE** the --context-length 8192 flag is important. Without it, you may end up with a small context window, and it will cut off part of the prompt which will lead to failures and hallucinations!
+
 Verify it's running - open a browser or another PowerShell window and hit:
 
 ```
