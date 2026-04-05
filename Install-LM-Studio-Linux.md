@@ -116,11 +116,9 @@ Paste this in:
 
 ```ini[Unit]
 Description=LM Studio Server
-After=network.target
-After=network.target graphical.target
+After=network.targe
 
 [Service]
-ExecStartPre=/bin/sleep 30
 Type=oneshot
 RemainAfterExit=yes
 User=alex
