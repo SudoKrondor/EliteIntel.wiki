@@ -52,6 +52,13 @@ lms --help
 lms get matrixportalx/Tulu-3.1-8B-SuperNova-Q4_K_M-GGUF
 ```
 
+or
+
+```powershell
+lms get Tulu-3.1
+```
+and choose the matrixportalx/Tulu-3.1-8B-SuperNova-Q4_K_M-GGUF variant (Could be listed as Tulu-3.1-8B-SuperNova-Q4_K_M-GGUF)
+
 To see all models you've downloaded:
 
 ```powershell
