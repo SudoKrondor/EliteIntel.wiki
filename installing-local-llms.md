@@ -1,6 +1,6 @@
 # 🧠 Choosing a Local Inference Server
 
-To run a local LLM with Elite Intel, you need an **inference server** - software that loads the AI model and serves it over a local API your game can talk to. Think of it like a local version of the cloud AI services, running entirely on your own hardware.
+To run a local LLM with Elite Intel, you need an **inference server** - software that loads the AI model and serves it over a local API Elite Intel can talk to. Think of it like a local version of the cloud AI services, running entirely on your own hardware.
 
 Elite Intel supports two of them: **Ollama** and **LM Studio**. Both work. Both use the same models. Pick one and follow its guide - you can always switch later in settings.
 
