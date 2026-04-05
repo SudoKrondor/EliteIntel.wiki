@@ -120,6 +120,7 @@ Description=LM Studio Server
 After=network.target
 
 [Service]
+ExecStartPre=/bin/sleep 30 # <--- load the model in to warm VRAM, cold load will cause it to run slower. ;)
 Type=oneshot
 RemainAfterExit=yes
 User=YOUR_USERNAME
