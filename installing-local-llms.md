@@ -4,6 +4,10 @@ To run a local LLM with Elite Intel, you need an **inference server** - software
 
 Elite Intel supports two of them: **Ollama** and **LM Studio**. Both work. Both use the same models. Pick one and follow its guide - you can always switch later in settings.
 
+## Can my GPU pull this off?
+Here is a good reference table provided by **Kevin Rank**
+[GPU Reference guide](https://docs.google.com/spreadsheets/d/1ZyPgTvlVg7ueemHEV-3J3j3tAynShIyxTs8rd59rips/edit?usp=sharing)
+
 ## Which one do you use?
 I use LM Studio with [`matrixportalx/Tulu-3.1-8B-SuperNova-Q4_K_M-GGUF`](https://huggingface.co/matrixportalx/Tulu-3.1-8B-SuperNova-Q4_K_M-GGUF) This one is fast. Very fast! The same model on Ollama runs noticeably slower.
 

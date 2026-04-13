@@ -22,7 +22,7 @@ Time to get your hands dirty. Here’s how EI helps you clean house:
 4. **Check Your Progress**: Anytime you want, ask EI, “How many kills left?” It’ll give you the rundown-total kills remaining and a breakdown for each faction’s missions.
 
 ## Play Your Way, No Judgment
-
+NOTE (Ship personality and cadence available with Cloud LLMs Only)
 EI’s not your mom-it won’t nag if you accidentally (or not-so-accidentally) smoke an innocent ship and get a bounty on your head. Your gameplay, your rules. Wanna go full rogue and smuggle, pirate, or break every law in the galaxy? EI’s cool with that too. Optionally switch its personality to *Rogue* mode, and it’ll match your outlaw vibe with some spicy language. (Word of warning: might wanna mute it for Twitch streams unless your chat loves a potty mouth.)
 
 ## Pro Tips for Pirate Slayers

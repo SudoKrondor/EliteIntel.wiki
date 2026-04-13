@@ -15,8 +15,7 @@ Kokoro (built-in, offline) is the default for most users fast, local, no cloud n
 
 Google TTS (cloud) still works if you enable it, but its voices (Anna, Betty, Charles, etc.) are separate and won't match Kokoro's lineup.
 
-To switch: say 
-"set voice to Bella" / "change voice to George" / "use voice Emma" 
+NOTE: Starting with version 0351 ship voice, personality and cadence can only be changed in UI. Not via a voice command.
 The AI will pick from the active engine (Kokoro by default).
 
 ## Ship Identity: It Thinks It's Your Ship
@@ -44,7 +43,8 @@ Otherwise it assumes you're asking about the ship (itself).
 - Imperial / Federation / Alliance profiles (affects slang and tone)
 - Temperature control (low = fast & dry, high = creative & slower)
 
-Switch with voice commands like before if you're on cloud: 
+Switch with voice commands like before if you're on cloud:
+NOTE: Starting with version 0351 ship voice, personality and cadence can only be changed in UI. Not via a voice command.
 "change personality to Friendly" 
 "switch profile to Imperial"
 
