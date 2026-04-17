@@ -9,7 +9,7 @@ Here is a good reference table provided by **Kevin Rank**
 [GPU Reference guide](https://docs.google.com/spreadsheets/d/1ZyPgTvlVg7ueemHEV-3J3j3tAynShIyxTs8rd59rips/edit?usp=sharing)
 
 ## Which one do you use?
-I use LM Studio with [`matrixportalx/Tulu-3.1-8B-SuperNova-Q4_K_M-GGUF`](https://huggingface.co/matrixportalx/Tulu-3.1-8B-SuperNova-Q4_K_M-GGUF) This one is fast. Very fast! The same model on Ollama runs noticeably slower.
+I use LM Studio with [`matrixportalx/Tulu-3.1-8B-SuperNova-Q4_K_M-GGUF`](https://huggingface.co/matrixportalx/Tulu-3.1-8B-SuperNova-Q4_K_M-GGUF) This one is fast. Very fast! The same model on Ollama runs noticeably slower. The app is tuned to work with this model. All other models use at your own risk. It may work fine, it may not. Let me know.
 
 ---
 ### Install Guides
