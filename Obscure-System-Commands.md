@@ -1,6 +1,6 @@
 # Obscure System Commands You Didn't Know You Needed
 
-What's good, Commander? EliteIntel keeps its UI leaner than a stripped-down Sidewinder - no clunky menus, no endless settings. But don't let that fool you; this app is packed with tricks you can toggle or trigger with a quick voice command. All TOS-compliant, all accessible just by chatting. Let's get into the good stuff.
+What's good, Commander? EliteIntel keeps its UI leaner than a stripped-down Sidewinder - no clunky menus, no endless settings. But don't let that fool you; this app is packed with tricks you can toggle or trigger with a quick voice command. All accessible just by chatting. Let's get into the good stuff.
 
 ## Toggleable Settings
 
