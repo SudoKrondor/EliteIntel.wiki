@@ -18,7 +18,7 @@ To run Elite Dangerous *and* the LLM on the **same machine**, you need at minimu
 
 | Model | VRAM Required | Notes |
 |---|---|---|
-| `tulu3:8b` Q4_K_M | ~5 GB | ✅ Recommended. Reliable for commands and queries. |
+| `Tulu-3.1-8B-SuperNova-Q4_K_M`| ~5 GB | ✅ Recommended. Reliable for commands and queries. |
 | `qwen3` 8B | ~8 GB | Experimental. Expect occasional missed commands and hallucinations. |
 
 > **Note:** If you want the fastest local inference, consider [LM Studio](Install-LM-Studio-Linux) with `matrixportalx/tulu-3.1-8b-supernova`. In testing, it's noticeably faster than Ollama on the same hardware with the same model class.
@@ -35,10 +35,10 @@ Ollama installs as a systemd service and starts automatically.
 
 ---
 
-### Step 2 - Pull a Model
+### Step 2 - Pull a recommended Model
 
 ```shell
-ollama pull tulu3:8b
+ollama pull hf.co/matrixportalx/Tulu-3.1-8B-SuperNova-Q4_K_M-GGUF
 ```
 
 Or experimental alternatives:
@@ -99,9 +99,8 @@ Head to the **Settings tab** in Elite Intel:
 
 - Leave the **LLM Key** field blank (local Ollama doesn't need one).
 - **LLM Address** defaults to `http://localhost:11434/api/chat`. If Ollama is on another machine, replace `localhost` with that machine's IP.
-- **LLM Model** - set to `tulu3:8b`.
-- **Command LLM** - set to `tulu3:8b`.
-- **Query LLM** - set to `tulu3:8b`.
+- **Command LLM** - set to `hf.co/matrixportalx/Tulu-3.1-8B-SuperNova-Q4_K_M-GGUF:latest`. (or whatever the ollama ls reveals as name)
+- **Query LLM** - set to `hf.co/matrixportalx/Tulu-3.1-8B-SuperNova-Q4_K_M-GGUF:latest`.  (or whatever the ollama ls reveals as name)
 - Hit **Stop → Start** on the AI tab to apply changes.
 
 ---
