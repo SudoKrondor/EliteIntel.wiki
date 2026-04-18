@@ -44,14 +44,17 @@ bash installer.sh -d
 ---
 
 ## First Run Checklist
+Check for the Elite Intel icon, it is somewhere in your DE, depending on what DE you are running. It might shove it under Games, or Utilities.
 Once installed and configured, do this before your first session:
-1. Start the app and open the **AI tab**
-2. Hit **Recalibrate Audio** - this tunes the audio engine to your room noise, mic, and audio setup. Worth doing every time your hardware changes.
-3. Start Services and talk to your new Sidekick. o7
+1. Start the app and open the **Player tab** point to Journal and Bindings dir. the app needs those else there is no data to process. Restart the services, after you navigate to where your game journal and bindings are.
+2. Start Services.
+3. Hit **Recalibrate Audio** - this tunes the audio engine to your room noise, mic, and audio setup. Worth doing every time your hardware changes. See the oscilloscope readout under the Settings/Audio tab. When you speak it should be green. when you stop - red.
 
-[User Interface / Configuration](UI-and-Configuration-Options)
+o7 Commander!
 
 ----
 Run into issues? Ping us on Matrix and let's sort it out. Bug reports and pull requests are always welcome! o7, commander!
+
+
 
 Community 👉[**Matrix**](https://matrix.to/#/#krondor:matrix.org)👈
