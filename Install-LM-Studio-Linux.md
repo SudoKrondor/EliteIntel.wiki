@@ -98,65 +98,122 @@ lms server stop
 
 ### Step 4 - (Optional) Auto-Start on Boot
 
-If you want LM Studio to start automatically, set it up as a systemd service. Replace `YOUR_USERNAME`, `YOUR_UID`, and `your-model-name` with your actual values.
+If you want LM Studio to start automatically, set it up as a **user** systemd service. This runs under your own session rather than as a system service, which means it starts after your desktop environment is fully up - no root required.
 
-First, find your user ID:
+Create the user systemd directory if it doesn't exist:
 
 ```shell
-id -u YOUR_USERNAME
+mkdir -p ~/.config/systemd/user
 ```
 
 Create the service file:
 
 ```shell
-sudo nano /etc/systemd/system/lmstudio.service
+nano ~/.config/systemd/user/lmstudio.service
 ```
 
 Paste this in:
 
-```ini[Unit]
+```ini
+[Unit]
 Description=LM Studio Server
-After=network.targe
+After=network.target
 
 [Service]
 Type=oneshot
 RemainAfterExit=yes
-User=alex
-Environment="HOME=/home/alex"
-Environment="PATH=/home/alex/.lmstudio/bin:/usr/local/bin:/usr/bin:/bin"
-Environment="XDG_RUNTIME_DIR=/run/user/1000"
-ExecStartPre=/home/alex/.lmstudio/bin/lms daemon up
-ExecStartPre=/home/alex/.lmstudio/bin/lms load matrixportalx/tulu-3.1-8b-supernova --yes --context-length 8192
-ExecStart=/home/alex/.lmstudio/bin/lms server start
-ExecStop=/home/alex/.lmstudio/bin/lms server stop
-ExecStopPost=/home/alex/.lmstudio/bin/lms daemon down
+Environment="HOME=/home/YOUR_USERNAME"
+Environment="PATH=/home/YOUR_USERNAME/.lmstudio/bin:/usr/local/bin:/usr/bin:/bin"
+Environment="XDG_RUNTIME_DIR=/run/user/YOUR_UID"
+ExecStartPre=/home/YOUR_USERNAME/.lmstudio/bin/lms daemon up
+ExecStartPre=/home/YOUR_USERNAME/.lmstudio/bin/lms load matrixportalx/tulu-3.1-8b-supernova --yes --context-length 8192
+ExecStart=/home/YOUR_USERNAME/.lmstudio/bin/lms server start
+ExecStop=/home/YOUR_USERNAME/.lmstudio/bin/lms server stop
+ExecStopPost=/home/YOUR_USERNAME/.lmstudio/bin/lms daemon down
 
 [Install]
-WantedBy=multi-user.target
+WantedBy=default.target
 ```
 
-> ⚠️ **Why `XDG_RUNTIME_DIR`?** systemd runs services in a stripped-down environment that doesn't include your user session variables. LM Studio uses `XDG_RUNTIME_DIR` for IPC - without it, the service will fail silently even though `lms` works fine from your terminal. This is the most common reason the service fails when everything works manually.
+Replace `YOUR_USERNAME` with your Linux username and `YOUR_UID` with your user ID. To find your UID:
+
+```shell
+id -u
+```
+
+> ⚠️ **Why `XDG_RUNTIME_DIR`?** Even user services run in a stripped-down environment that may not include your session variables. LM Studio uses `XDG_RUNTIME_DIR` for IPC - without it, the service can fail silently even though `lms` works fine from your terminal. This is the most common reason the service fails when everything works manually.
 
 Enable and start it:
 
 ```shell
-sudo systemctl daemon-reload
-sudo systemctl enable lmstudio.service
-sudo systemctl start lmstudio.service
+systemctl --user daemon-reload
+systemctl --user enable lmstudio.service
+systemctl --user start lmstudio.service
 ```
 
 Verify it's running:
 
 ```shell
-systemctl status lmstudio.service
+systemctl --user status lmstudio.service
 curl http://localhost:1234/v1/models
 ```
 
 > **Troubleshooting:** If the service fails, check the journal:
 > ```shell
-> journalctl -xeu lmstudio.service --no-pager | tail -40
+> journalctl --user -xeu lmstudio.service --no-pager | tail -40
 > ```
 > If it says "Failed to load model", run `lms ls` and confirm the model name matches exactly what you put in the service file.
+
+---
+
+### Step 4b - (Optional) Fix Slow Inference After Boot
+
+Some users experience slow inference responses when LM Studio starts at boot, which clears up immediately after a manual service restart. This appears to be a quirk in LM Studio's daemon initialization - the first cold start can leave the inference runtime in a degraded state.
+
+If you notice slow responses after a reboot that go away the moment you restart the service, this automated fix handles it for you.
+
+Create a companion service:
+
+```shell
+nano ~/.config/systemd/user/lmstudio-restart.service
+```
+
+```ini
+[Unit]
+Description=LM Studio post-boot restart
+After=lmstudio.service
+
+[Service]
+Type=oneshot
+ExecStart=systemctl --user restart lmstudio.service
+```
+
+Create the timer that fires it:
+
+```shell
+nano ~/.config/systemd/user/lmstudio-restart.timer
+```
+
+```ini
+[Unit]
+Description=Restart LM Studio 2 minutes after login
+
+[Timer]
+OnBootSec=2min
+Unit=lmstudio-restart.service
+
+[Install]
+WantedBy=timers.target
+```
+
+Enable the timer:
+
+```shell
+systemctl --user daemon-reload
+systemctl --user enable --now lmstudio-restart.timer
+```
+
+The timer waits 2 minutes after login, restarts the LM Studio service once, and then stays out of the way. If you don't experience the slow inference issue, you don't need this.
 
 ---
 
