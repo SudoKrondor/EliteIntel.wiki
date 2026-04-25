@@ -242,7 +242,7 @@ Enable **Conversation Mode** in the Settings tab to turn on free-form chat. When
 command falls back to general conversation — game lore, real-world topics, ship builds, whatever. The AI is not just
 a command parser when you want it to be more.
 
-Local LLMs will respond but will be stiff. Cloud LLMs (Claude, OpenAI, xAI) are recommended for conversation.
+Local LLMs will respond but will be stiff. Cloud LLMs (Claude, OpenAI, xAI, etc.) are recommended for conversation.
 
 ---
 

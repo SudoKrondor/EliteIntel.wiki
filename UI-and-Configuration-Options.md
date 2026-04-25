@@ -39,7 +39,7 @@ This is the main/default tab.
 
 ### Settings / Cloud LLM Tab
 ![Settings - Cloud LLM](images/Settings-CloudServices.png)
-- **Cloud LLM Key** - Enter your API key. Supported Cloud providers are Gemeni, OpenAI, Grok, and Anthropic/Claude.
+- **Cloud LLM Key** - Enter your API key. Supported Cloud providers are Gemeni, OpenAI, Grok, Deepseek, and Anthropic/Claude.
 - **Cloud TTS Key** - Enter your API key. Supported Cloud providers are Google.
 - **NOTE** Uncheck the "use" check box in Local LLM. It override the cloud LLM key.
 
