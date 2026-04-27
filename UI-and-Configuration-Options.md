@@ -39,7 +39,7 @@ This is the main/default tab.
 
 ### Settings / Cloud LLM Tab
 ![Settings - Cloud LLM](images/Settings-CloudServices.png)
-- **Cloud LLM Key** - Enter your API key. Supported Cloud providers are Gemeni, OpenAI, Grok, Deepseek, and Anthropic/Claude.
+- **Cloud LLM Key** - Enter your API key. Supported Cloud providers are Gemini, OpenAI, Grok, Deepseek, and Anthropic/Claude.
 - **Cloud TTS Key** - Enter your API key. Supported Cloud providers are Google.
 - **NOTE** Uncheck the "use" check box in Local LLM. It override the cloud LLM key.
 
@@ -51,7 +51,7 @@ This is the main/default tab.
 *Cloud option:* Enter your API key for xAI, OpenAI, or Anthropic/Claude. You cannot select specific models - the app uses a fixed model per provider:
 - **xAI**: `grok-4-1-fast-non-reasoning`
 - **OpenAI**: `gpt-4.1-mini` (commands) / `gpt-5.2` (queries)
-- **Gemeni Generative Language API** `gemini-3.1-flash-lite-preview` command and queries
+- **Gemini Generative Language API** `gemini-3.1-flash-lite-preview` command and queries
 - **Anthropic/Claude**: see [cost guide](LLM-Real-Live-Cost) for notes
 
 *Local option:* Leave the key blank, fill in the local LLM fields below, and check **☑ Use** next to the local LLM. See [Local LLM guide (Linux) ](Install-Ollama-Local-LLM-Linux) / [Local LLM guide (Windows) ](Install-Ollama-Local-LLM-Windows).
