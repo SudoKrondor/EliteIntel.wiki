@@ -80,8 +80,9 @@ To see all models you've downloaded:
 lms ls
 ```
 
-That is the happy path. But LMStudio has a bug. So it may not download the model this way and show you
-```Error: No staff picks found with the specified search criteria.``` instead. This is a known [LMStudio bug](https://github.com/lmstudio-ai/lmstudio-bug-tracker/issues/917)
+That is the happy path. But [LMStudio has a bug](https://github.com/lmstudio-ai/lmstudio-bug-tracker/issues/917).
+So it may not download the model this way and show you
+```Error: No staff picks found with the specified search criteria.``` instead.
 If that is the case the model can be downloaded manually:
 
 ```shell
