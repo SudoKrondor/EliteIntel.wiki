@@ -56,14 +56,43 @@ lms --help
 ### Step 2 - Download the Model
 
 ```shell
-lms get matrixportalx/Tulu-3.1-8B-SuperNova-Q4_K_M-GGUF
-```
+lms get tulu3.1
+Searching for models with the term tulu3.1
+No exact match found. Please choose a model from the list below.
 
+? Select a model to download
+❯ QuantFactory/Tulu-3.1-8B-SuperNova-GGUF
+  mradermacher/Tulu-3.1-8B-SuperNova-i1-GGUF
+  QuantFactory/Tulu-3.1-8B-SuperNova-Smart-GGUF
+  mradermacher/Tulu-3.1-8B-SuperNova-GGUF
+  bunnycore/Tulu-3.1-8B-SuperNova-Smart-IQ4_XS-GGUF
+  mradermacher/Tulu-3.1-8B-SuperNova-Smart-GGUF
+  mradermacher/Tulu-3.1-8B-SuperNova-Smart-i1-GGUF
+  matrixportalx/Tulu-3.1-8B-SuperNova-Q4_0-GGUF
+  matrixportalx/Tulu-3.1-8B-SuperNova-Q4_K_M-GGUF
+
+↑↓ navigate • ⏎ select
+```
+Use up and down arrows to navigate, Enter to select. You want the `matrixportalx/Tulu-3.1-8B-SuperNova-Q4_K_M-GGUF`
 To see all models you've downloaded:
 
 ```shell
 lms ls
 ```
+
+That is the happy path. But LMStudio has a bug. So it may not download the model this way and show you
+```Error: No staff picks found with the specified search criteria.``` instead. This is a known [LMStudio bug](https://github.com/lmstudio-ai/lmstudio-bug-tracker/issues/917)
+If that is the case the model can be downloaded manually:
+
+```shell
+curl -s "https://huggingface.co/api/models/matrixportalx/Tulu-3.1-8B-SuperNova-Q4_K_M-GGUF" | grep -o '"rfilename":"[^"]*\.gguf"'
+```
+Followed by
+
+```shell
+lms import /path/to/tulu-3.1-8b-supernova-q4_k_m.gguf
+```
+
 
 ---
 
@@ -75,6 +104,8 @@ Load the model and start the inference server:
 lms load tulu-3.1-8b-supernova --context-length 8192 --gpu max
 lms server start
 ```
+
+
 
 `--gpu max` tells LM Studio to offload as much as possible to your GPU, which is what you want.
 
