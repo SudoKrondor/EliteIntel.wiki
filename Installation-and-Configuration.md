@@ -20,7 +20,7 @@ curl -L -o installer.sh https://raw.githubusercontent.com/stone-alex/EliteIntel/
 
 2. Make the script executable and run it:
 ```shell
-chmod +x -installer.sh
+chmod +x installer.sh
 ./installer.sh
 ```
 App installs to `~/.var/app/elite.intel.app`.
