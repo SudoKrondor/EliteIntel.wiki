@@ -2,9 +2,9 @@
 ## How Much Does Elite Intel Really Cost to Run?
 *(Real numbers - xAI/Grok, November 2025)*
 
-> ⚠️ **These prices are specific to xAI/Grok.** OpenAI and Anthropic/Claude have different pricing models and token rates. If you're running one of those, your actual costs may vary - possibly higher or lower. I don't have a comparable breakdown for those providers yet.
+> ⚠️ **These prices are specific to xAI/Grok.** OpenAI and Anthropic/Claude have different pricing models and token rates. Actual costs for those providers may be higher or lower. A comparable breakdown for those providers is not yet available.
 >
-> Running a **local LLM via Ollama** is completely free (electricity and hardware aside). No tokens, no billing, no surprises.
+> Running a **local LLM via Ollama** is free (electricity and hardware costs aside). No tokens, no billing.
 
 ---
 
@@ -19,21 +19,19 @@ Cloud LLM cost breakdown based on real xAI usage:
 
 ## Real-Life Play Session Costs (xAI)
 
-| Session length / style | Approx. interactions | Total cost (USD) | Real-world comparison |
+| Session length / style | Approx. interactions | Total cost (USD) | Approximate equivalent |
 |---|---|---|---|
-| 2-hour casual run | ~300 light commands + 20 analyses | **$0.04 – 0.06** | Cheaper than one piece of candy |
-| 6-hour hardcore expedition (talkative) | ~1,200 interactions | **$0.18 – 0.25** | Less than a bottle of water |
-| 30-hour fleet carrier trip across the galaxy | ~6,000 interactions | **$0.90 – 1.30** | Cheaper than a large McDonald's coffee |
-| One full month of daily flying (4h sessions) | ~30,000 interactions | **$5.00 – 8.00** | A drink from Starbucks |
+| 2-hour casual run | ~300 light commands + 20 analyses | **$0.04 – 0.06** | Less than a piece of candy |
+| 6-hour expedition (high interaction) | ~1,200 interactions | **$0.18 – 0.25** | Less than a bottle of water |
+| 30-hour fleet carrier trip | ~6,000 interactions | **$0.90 – 1.30** | Less than a coffee |
+| One full month of daily flying (4h sessions) | ~30,000 interactions | **$5.00 – 8.00** | One specialty coffee drink |
 
-## Bottom Line for the Average Commander
+## Summary
 
-- You can talk to your ship **all day, every day** and the AI will cost less than your in-game ship insurance.
-- The most expensive part of this setup is the electricity running your rig, not the LLM.
-- Even if you role-play nonstop, you're looking at **one cup of coffee per month**, not rent money.
-- And if even that's too much - just run it local. Free is free.
-
-Fly safe, talk as much as you want - the Sidekick is basically free. o7
+- Daily use costs less than typical in-game ship insurance premiums.
+- The most expensive part of this setup is electricity, not the LLM.
+- Extended daily use amounts to approximately one coffee per month.
+- Local LLM operation is available at no API cost.
 
 ---
 *xAI pricing used for calculations (Nov 2025):*

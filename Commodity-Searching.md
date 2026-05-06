@@ -1,30 +1,26 @@
 # Commodity Searching
 
-Hey, Commander! Need to hunt down some Tritium, Painite, or maybe something obscure like Grandidierite for that sweet trade profit? EliteIntel (EI) is here to help you sniff out the best markets without breaking any *Elite Dangerous* ToS rules. It’s not perfect (thanks, EDSM), but it’s a damn fine Sidekick for tracking down commodities. Let’s walk through how to score those goods like a pro trader.
+This guide explains how to use EliteIntel (EI) to locate commodities in the market. EI queries [EDSM](https://www.edsm.net) to find markets within range. The data is not real-time, but EI is a reliable tool for identifying trade opportunities.
 
-## Finding Your Goods
+## Finding a Commodity
 
-Wanna stock up on something specific? EI’s got a simple process to track down markets. Here’s how it goes:
+To locate a specific commodity, use the following process:
 
-1. **Ask Away**: Just talk to EI like you would a buddy. Say something like, “Where can I buy some Tritium?” or “Find me some Bromellite.” EI will hit up [EDSM](https://www.edsm.net) to search for the best market prices within 250 light years of your current spot. If it finds something, it’ll stash the market info in your session and let you know, like, “Found 5 markets for Tritium, Commander!”
-2. **Plot the Route**: Once EI’s got the markets locked in, say, “Navigate to the best market.” EI will pop open your ship’s Galaxy Map (hope you’re in the cockpit, not on foot!), plot a route to the system with the cheapest price, and tell you the station to hit when you arrive. Easy peasy.
-3. **Forgot the Station?**: You’ve jumped to the system but blanked on the station name? No sweat-just ask, “Where’s the market located?” EI’ll remind you which starport or outpost has your goods.
+1. **Request a Search**: Speak naturally to EliteIntel. For example: "Where can I buy Tritium?" or "Find Bromellite." EliteIntel queries EDSM for the best market prices within 250 light years of your current position. When results are found, EliteIntel stores the market data in the session and confirms: "Found 5 markets for Tritium, Commander."
+2. **Plot the Route**: Once markets are loaded, say "Navigate to the best market." EliteIntel opens the Galaxy Map, plots a route to the system with the lowest price, and reports the station name upon arrival.
+3. **Station Reminder**: If you have jumped to the system and need to recall the station name, ask "Where is the market located?" EliteIntel retrieves the stored station information.
 
-## Watch Out for These Gotchas
+## Known Limitations
 
-Trading’s not always smooth sailing, and EI’s working with some limitations. Here’s the heads-up:
+- **Speech-to-Text Errors**: Elite Dangerous includes commodities with names that are difficult to recognize via speech-to-text. For example, "Grandidierite" may be transcribed as "grande," causing the search to fail. A correction dictionary is available in the EliteIntel installation directory. Add entries in the format `"grande"="grandidierite"` to resolve recurring errors. Submit new corrections to the project so they can be included in the default dictionary.
 
-- **Speech-to-Text Hiccups**: *Elite Dangerous* has a ton of commodities, and some names-like Grandidierite-are tongue-twisters for Google’s Speech-to-Text. If EI mishears “grande” instead of “grandidierite,” it might fumble the search. (Many such cases...) There’s a fix, though! Check the dictionary directory in your EliteIntel install (usually where you set up the app). You can add entries like `"grande"="grandidierite"` to clean up those mistakes. Got a new one? Share it with me, so I can update the dictionary for everyone.
-- **EDSM’s Not Perfect**: EDSM relies on data from Commanders running EDMC, so it’s not real-time. The commodity you’re chasing might be sold out, or the price might’ve shifted by the time you arrive. Garbage in, garbage out, you know? EI does its best with what EDSM provides, but sometimes you gotta roll with the punches.
+- **EDSM Data Accuracy**: EDSM relies on data submitted by commanders running EDMC and is not real-time. A commodity may be sold out or repriced by the time you arrive. EliteIntel uses the best available data from EDSM, but discrepancies should be expected.
 
-## Trader’s Tips
+## Best Practices
 
-- **Talk Naturally**: EI’s AI is smart enough to get you, so just say what you need. “Find me some Low Temperature Diamonds”.
-- **Double-Check**: Since EDSM data can be spotty, have a backup plan. If the market’s dry, ask EI to search again or try a nearby system.
-- **ToS-Safe**: EI keeps it legit, using voice commands and EDSM data-no shady overlays or memory hacks here.
-- **Community Love**: Found a weird commodity name tripping up the STT? Add it to the dictionary and share that back with me, so I can help others. We’re all in this together!
-
-Fly smart, trade smarter, and good luck out there, Commander!
+- **Speak Naturally**: EliteIntel understands natural language. Use phrases like "Find me some Low Temperature Diamonds" without formal syntax.
+- **Verify on Arrival**: EDSM data can be outdated. If the market is depleted, request a new search or check a nearby system.
+- **Contribute to the Dictionary**: If a commodity name causes a consistent speech-to-text error, add it to the dictionary and share the entry with the project to benefit other users.
 
 ----
 Community 👉[**Matrix**](https://matrix.to/#/#krondor:matrix.org)👈

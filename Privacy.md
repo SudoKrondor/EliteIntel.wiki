@@ -1,61 +1,59 @@
 # EliteIntel Privacy Policy
 
-Hey there, Commander! Welcome to EliteIntel, your sidekick for navigating the wilds of Elite Dangerous.
-We're all about making your galactic adventures smoother, and we take your privacy as seriously as a
-Thargoid invasion. This policy explains what data we handle, how we use it, and what it means for
-you - all in plain English (or, well, plain Basic). No legal jargon, just the facts, like a good nav beacon.
+This policy explains what data is handled, how it is used, and what choices are available.
 
 *Last Updated: October 25, 2025*
 
-## What's This All About?
-EliteIntel is an open-source app (check out the code on [GitHub](https://github.com/stone-alex/EliteIntel)) that helps you get the most out of Elite Dangerous. To do that, we use speech-to-text (STT), text-to-speech (TTS), and large language models (LLM) to process game data and give you helpful insights.
+## Overview
 
-The app is designed to run **completely offline** if you choose - local STT (NVIDIA Parakeet), local LLM (Ollama), and local TTS (Kokoro). In that configuration, nothing leaves your machine. If you use cloud services, here's exactly what goes where.
+EliteIntel is an open-source application available on [GitHub](https://github.com/stone-alex/EliteIntel). It uses speech-to-text (STT), text-to-speech (TTS), and large language models (LLM) to process game data.
 
-## What Data Do We Handle?
+The app can run completely offline using local STT (NVIDIA Parakeet), local LLM (Ollama), and local TTS (Kokoro). No data leaves the machine in this configuration. When cloud services are used, data is transmitted as described below.
 
-We don't collect personal info like your name, address, or favorite station to grab a Lavian Brandy. Here's what EliteIntel does deal with:
+## What Data Is Handled?
 
-- **API Keys:** Used to talk to cloud TTS and LLM services. Stored encrypted in a local SQLite database on your device. Only sent in request headers to the relevant services (Google for TTS; xAI, OpenAI, or Anthropic for LLM).
+No personal information is collected, including names, addresses, or location data. The following data types are handled:
 
-- **Text Data (TTS):** When using Google TTS, the response text is sent to Google's Text-to-Speech service. If you use the built-in Kokoro TTS, nothing leaves your machine.
+- **API Keys**: Used to authenticate requests to cloud TTS and LLM services. Stored encrypted in a local SQLite database. Transmitted only in request headers to the relevant services (Google for TTS; xAI, OpenAI, or Anthropic for LLM).
 
-- **Game Data (LLM):** Relevant Elite Dangerous data (mission details, market info, scan results, etc.) is sent to your configured LLM to generate helpful responses. This data is game-focused. Your Commander name is never sent - the AI refers to you by your configured title, honorific, or nickname only.
+- **Text Data (TTS)**: When using Google TTS, response text is sent to Google. When using Kokoro TTS, no data leaves the machine.
 
-## How Do We Use This Data?
+- **Game Data (LLM)**: Relevant game data (mission details, market data, scan results, etc.) is sent to the configured LLM. The Commander name is never transmitted. The AI addresses you by your configured title, honorific, or nickname.
 
-- **API Keys:** Stay in your local database and are only used to authenticate requests to third-party services.
+## How Is This Data Used?
 
-- **Audio & Text:** Sent to Google for TTS processing only. Google processes it and discards it unless their own policies specify otherwise (data retention for service improvement is off by default in standard API usage).
+- **API Keys**: Retained in the local database and used only to authenticate requests to third-party services.
 
-- **Game Data:** The app does not automatically stream every game event to the LLM. It collects and stores relevant data locally, then sends targeted snippets to the LLM when you ask a question or issue a command. The LLM has no persistent access to your game data.
+- **Audio and Text**: Sent to Google for TTS processing only. Google processes the data according to its own privacy policy. Data retention for service improvement is off by default in standard API usage.
 
-## Where Does Your Data Go?
+- **Game Data**: The app does not stream all game events to the LLM. It collects and stores relevant data locally, then sends targeted excerpts when a command or query is issued. The LLM has no persistent access to game data.
 
-- **Google (TTS):** Audio and text go to Google Cloud services. Governed by [Google's Privacy Policy](https://policies.google.com/privacy).
+## Where Does Data Go?
 
-- **xAI / OpenAI / Anthropic (LLM):** Game data snippets go to whichever cloud LLM you've configured. Governed by their respective privacy policies.
+- **Google (TTS)**: Text is sent to Google Cloud services. Governed by [Google's Privacy Policy](https://policies.google.com/privacy).
 
-- **Nowhere else:** We don't store your data outside your computer, sell it, or share it with anyone. The code is open-source - you can check every line at [github.com/stone-alex/EliteIntel](https://github.com/stone-alex/EliteIntel).
+- **xAI / OpenAI / Anthropic (LLM)**: Game data excerpts are sent to whichever cloud LLM is configured. Governed by their respective privacy policies.
 
-## Your Rights & Choices
+- **Nowhere else**: No data is stored externally, sold, or shared with third parties. The full source code is available at [github.com/stone-alex/EliteIntel](https://github.com/stone-alex/EliteIntel).
 
-- **Check the Code:** Open-source. No secrets.
-- **Go Fully Offline:** Use Paakeet + Ollama/LM Studio + Kokoro and nothing ever leaves your machine.
-- **Configure Your Providers:** Choose which cloud LLM (if any) you use. Manage keys in your local database.
-- **Delete Your Data:** We don't store it, so there's nothing for us to delete. For data held by Google, xAI, OpenAI, or Anthropic, refer to their respective policies.
+## Rights and Choices
+
+- **Inspect the Code**: The full source code is available on GitHub.
+- **Go Fully Offline**: Use Parakeet, Ollama or LM Studio, and Kokoro. No data is transmitted in this configuration.
+- **Configure Providers**: Select which cloud LLM to use, if any. API keys are managed in the local database.
+- **Delete Your Data**: No data is stored externally. For data held by Google, xAI, OpenAI, or Anthropic, refer to their respective policies.
 
 ## Security
 
-API keys are stored encrypted in a local database and only transmitted securely in request headers. The app follows Elite Dangerous's Terms of Service - no memory reading, no overlays, no shady stuff. Being open-source means the community can (and does) keep us honest.
+API keys are stored encrypted in a local database and transmitted only in request headers. The app complies with Elite Dangerous Terms of Service. It does not read game memory or use overlays. The open-source codebase allows community review.
 
 ## Changes to This Policy
 
-If we update this policy (new service support, new features), we'll note it in the GitHub repo and/or in-app. Keep an eye on [github.com/stone-alex/EliteIntel](https://github.com/stone-alex/EliteIntel).
+Policy updates are noted in the GitHub repository and may appear in-app. Monitor [github.com/stone-alex/EliteIntel](https://github.com/stone-alex/EliteIntel) for changes.
 
-## Got Questions?
+## Questions
 
-Open an issue on GitHub or ping us on Matrix. Fly safe, Commander!
+Open an issue on GitHub or contact via Matrix.
 
 ----
 Community 👉[**Matrix**](https://matrix.to/#/#krondor:matrix.org)👈

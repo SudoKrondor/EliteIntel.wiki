@@ -1,6 +1,6 @@
-## 🐧 Local LLM - Linux Setup (Ollama)
+## Local LLM - Linux Setup (Ollama)
 
-Running a local LLM keeps everything private, offline, and free (beyond electricity and hardware). Think of it as the difference between running a game on your own rig vs. streaming it from the cloud - lower latency, no subscriptions, no one snooping on your loadout.
+Running a local LLM keeps all data private and offline. There are no subscription fees. Hardware and electricity costs apply.
 
 It requires [Ollama](https://ollama.com) and a capable GPU.
 
@@ -8,9 +8,9 @@ It requires [Ollama](https://ollama.com) and a capable GPU.
 
 ### Minimum Hardware
 
-To run Elite Dangerous *and* the LLM on the **same machine**, you need at minimum an **NVIDIA RTX 3060 with 12 GB VRAM**. That's the floor - it'll run, but don't expect headroom to spare.
+To run Elite Dangerous and the LLM on the **same machine**, a minimum of an **NVIDIA RTX 3060 with 12 GB VRAM** is required. Performance headroom is limited at this specification.
 
-> **Tip:** You can point Elite Intel at an Ollama instance running on a **separate PC** on your network. If you have a home lab or a spare box with a good GPU, that's a great option - the game PC doesn't carry the load at all.
+> **Tip:** Elite Intel can be pointed at an Ollama instance running on a **separate PC** on your network. If a second machine with a capable GPU is available, the game PC carries no inference load in this configuration.
 
 ---
 
@@ -21,7 +21,7 @@ To run Elite Dangerous *and* the LLM on the **same machine**, you need at minimu
 | `Tulu-3.1-8B-SuperNova-Q4_K_M`| ~5 GB | ✅ Recommended. Reliable for commands and queries. |
 | `qwen3` 8B | ~8 GB | Experimental. Expect occasional missed commands and hallucinations. |
 
-> **Note:** If you want the fastest local inference, consider [LM Studio](Install-LM-Studio-Linux) with `matrixportalx/tulu-3.1-8b-supernova`. In testing, it's noticeably faster than Ollama on the same hardware with the same model class.
+> **Note:** For the fastest local inference, consider [LM Studio](Install-LM-Studio-Linux) with `matrixportalx/tulu-3.1-8b-supernova`. In testing, it is noticeably faster than Ollama on the same hardware with the same model.
 
 ---
 
@@ -35,7 +35,7 @@ Ollama installs as a systemd service and starts automatically.
 
 ---
 
-### Step 2 - Pull a recommended Model
+### Step 2 - Pull a Recommended Model
 
 ```shell
 ollama pull hf.co/matrixportalx/Tulu-3.1-8B-SuperNova-Q4_K_M-GGUF
@@ -51,7 +51,7 @@ ollama pull qwen3:8b
 
 ### Step 3 - (Optional) Tune the Ollama Service
 
-Out of the box Ollama works fine, but if you want to share VRAM more carefully with Elite Dangerous, this is where you do it.
+Ollama works without tuning. The following configuration improves VRAM management when running alongside Elite Dangerous.
 
 ```shell
 sudo nano /etc/systemd/system/ollama.service.d/override.conf
@@ -81,27 +81,27 @@ sudo systemctl restart ollama.service
 
 #### What these settings do
 
-**`OLLAMA_MAX_VRAM`** - hard cap on VRAM Ollama can use, in bytes. `14000000000` = 14 GB. Leaves the rest for Elite Dangerous. Adjust based on your GPU and how much the game needs.
+**`OLLAMA_MAX_VRAM`**: Hard cap on VRAM Ollama can use, in bytes. `14000000000` = 14 GB. Leaves the remainder for Elite Dangerous. Adjust based on your GPU and game requirements.
 
-**`OLLAMA_NUM_PARALLEL`** - how many requests Ollama handles simultaneously. Elite Intel makes async calls so setting this too low causes failures. `3` covers the typical command + query overlap without over-allocating.
+**`OLLAMA_NUM_PARALLEL`**: Number of requests Ollama handles simultaneously. Elite Intel makes async calls, so setting this too low causes failures. `3` covers the typical command and query overlap without over-allocating.
 
-**`OLLAMA_MAX_LOADED_MODELS`** - keeps only one model in VRAM at a time. No reason to keep stale models loaded.
+**`OLLAMA_MAX_LOADED_MODELS`**: Keeps only one model in VRAM at a time.
 
-**`OLLAMA_FLASH_ATTENTION`** - enables Flash Attention, which reduces memory bandwidth usage during inference. Generally faster, especially for repeated requests.
+**`OLLAMA_FLASH_ATTENTION`**: Enables Flash Attention, which reduces memory bandwidth usage during inference. Generally faster, especially for repeated requests.
 
-**`OLLAMA_KEEP_ALIVE=-1`** - keeps the model loaded in VRAM indefinitely. Without this, Ollama may unload the model after a period of inactivity and you pay a reload penalty on the next request.
+**`OLLAMA_KEEP_ALIVE=-1`**: Keeps the model loaded in VRAM indefinitely. Without this, Ollama may unload the model after a period of inactivity, incurring a reload penalty on the next request.
 
 ---
 
-### Step 4 - Wire It Up in Elite Intel
+### Step 4 - Configure Elite Intel
 
-Head to the **Settings tab** in Elite Intel:
+Open the **Settings tab** in Elite Intel:
 
-- Leave the **LLM Key** field blank (local Ollama doesn't need one).
+- Leave the **LLM Key** field blank (local Ollama does not require one).
 - **LLM Address** defaults to `http://localhost:11434/api/chat`. If Ollama is on another machine, replace `localhost` with that machine's IP.
-- **Command LLM** - set to `hf.co/matrixportalx/Tulu-3.1-8B-SuperNova-Q4_K_M-GGUF:latest`. (or whatever the ollama ls reveals as name)
-- **Query LLM** - set to `hf.co/matrixportalx/Tulu-3.1-8B-SuperNova-Q4_K_M-GGUF:latest`.  (or whatever the ollama ls reveals as name)
-- Hit **Stop → Start** on the AI tab to apply changes.
+- **Command LLM**: set to `hf.co/matrixportalx/Tulu-3.1-8B-SuperNova-Q4_K_M-GGUF:latest` (or the name shown by `ollama ls`).
+- **Query LLM**: set to `hf.co/matrixportalx/Tulu-3.1-8B-SuperNova-Q4_K_M-GGUF:latest` (or the name shown by `ollama ls`).
+- Click **Stop** then **Start** on the AI tab to apply changes.
 
 ---
 

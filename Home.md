@@ -1,50 +1,56 @@
-# Elite Intel: Your AI Sidekick in Elite Dangerous
+# Elite Intel: AI Assistant for Elite Dangerous
 
-Let's jump into the cockpit and talk about Elite Intel-what it does, what it doesn't, and how to make it your trusty wingman.
+This page provides an overview of Elite Intel: its capabilities, limitations, and core components.
 
-## What's Elite Intel All About?
+## Overview
 
-Elite Intel is an AI assistant for Elite Dangerous, built to understand your voice and help you navigate the galaxy without memorizing a 50-page command list like some other tools (looking at you, Voice Attack). It listens to what you say and figures out your intent. That's both awesome and tricky. Awesome because you can just talk naturally-no need to recite "engage hyperdrive protocol 47-B." Tricky because you gotta be clear with your words to get the results you want. I'll toss in some examples later to show you what I mean.
+Elite Intel is an AI assistant for Elite Dangerous. It understands natural language and does not require memorizing command lists. It interprets intent from spoken input. Natural phrasing is accepted. Formal command syntax is not required.
 
-The whole stack-Speech-to-Text, AI brain, and Text-to-Speech-can run **completely offline** on your own hardware. No cloud required, no subscription, no data leaving your rig. Or mix and match: local STT with cloud LLM, cloud TTS with local everything else. Your call.
+Clear, unambiguous phrasing produces more reliable results.
 
-## STT: Turning Your Voice into Action
+The full stack (Speech-to-Text, LLM, and Text-to-Speech) can run completely offline on local hardware. No cloud connection, subscription, or data transmission is required in offline mode. Components can also be mixed: local STT with a cloud LLM, or cloud TTS with local inference.
 
-First up, how does Elite Intel hear you? That's Speech-to-Text (STT). It grabs your voice through your mic, chews it up, and spits it out as text for the AI to process. Pro tip: a decent mic makes a huge difference. The app auto-detects your audio settings, but hit **Recalibrate Audio** on the AI tab before your first session-this tunes the audio engine to your room noise, mic, and audio setup for best results.
+## Speech-to-Text (STT)
 
-**Parakeet STT**: Elite Intel ships with a built-in NVIDIA Parakeet speech recognition engine, bundled in the app on both Windows and Linux - no extra downloads or flags needed. Just tick the **Built In Speech Recognition ☑ Use** checkbox on the Settings tab and you're off. No API keys, no cloud, works great.
+STT converts microphone input into text for the AI to process. Microphone quality significantly affects recognition accuracy.
 
-Either way, STT isn't perfect. *Elite Dangerous* has some seriously tongue-twisting commodity and system names, so if it keeps mishearing you, check the dictionary file in your EliteIntel install directory. Add corrections in the format `"grande"="grandidierite"` and they'll be applied automatically. Found a good one? Share it on Matrix so everyone benefits.
+The app auto-detects audio settings. Run **Recalibrate Audio** on the AI tab before the first session. This calibrates the engine to room noise and microphone characteristics.
 
-Once your voice is text, the AI decides if you're giving a command, asking a question, or just chatting about the void. Say "lower the landing gear," and it'll flip that switch for you. Clear as a crystal shard. But if you say something vague like "prepare for landing," it's a coin toss-maybe a 70% chance it drops the gear, or it might just say, "Preparing for landing," and do nothing. Why? Because the AI interprets intent, so clarity is key.
+**Parakeet STT**: Elite Intel includes the NVIDIA Parakeet speech recognition engine on both Windows and Linux. No additional downloads are required. Enable it by checking the **Built In Speech Recognition ☑ Use** checkbox on the Settings tab. No API keys or cloud connection are required.
 
-## TTS: The AI Talks Back
+STT accuracy is not guaranteed. Some Elite Dangerous commodity and system names are difficult for STT to recognize accurately. If recurring errors occur, add corrections to the dictionary file in the EliteIntel install directory. Format: `"grande"="grandidierite"`. Corrections are applied automatically. Share new corrections on Matrix for inclusion in the default dictionary.
 
-Text-to-Speech (TTS) is how Elite Intel responds. You've got two options:
+Once converted to text, the AI classifies input as a command, query, or conversation. For example, "lower the landing gear" triggers the corresponding key binding. Vague input such as "prepare for landing" may result in a verbal acknowledgment without action. The AI interprets intent. Clear phrasing produces more reliable results.
 
-**Google TTS (cloud)**: 14 voices to choose from, full personality and profile support. Needs a Google Cloud API key and internet connection.
+## Text-to-Speech (TTS)
 
-**Kokoro TTS (built-in offline)**: Fast, local, zero cloud, and built right into the app - no setup, no extra downloads, no separate service to start. Supports the full voice roster and personality system, same as Google TTS. Just check **☑ Use** on the Settings tab and you're done.
+Two TTS options are available:
 
-Short commands like "deploy hardpoints" or "weapons hot!" usually get a quick action with maybe a brief "Got it." But ask something meaty, like "What's the security status of our next jump?" and it'll give you a full rundown-assuming you've got a system targeted in your nav panel.
+**Google TTS (cloud)**: 14 voices to choose from, full personality and profile support. Requires a Google Cloud API key and internet connection.
 
-## LLM: The Brain Behind the Operation
+**Kokoro TTS (built-in, offline)**: Runs locally with no setup, no extra downloads, and no external service. It supports the full voice and personality system. Enable it via the **☑ Use** checkbox on the Settings tab.
 
-The Large Language Model (LLM) is Elite Intel's smarts-its ability to reason, decode your ramblings, and keep the convo flowing. You can run it locally via Ollama (free, private, offline) or hook up a cloud provider like xAI, OpenAI, or Anthropic/Claude.
+Short commands such as "deploy hardpoints" typically produce a brief acknowledgment and immediate action. Detailed queries such as "What is the security status of our next jump?" return a full response, provided a system is targeted in the nav panel.
 
-The LLM doesn't just mash keyboard buttons; it can tap into its knowledge base for insights. Ask it to analyze your ship's loadout, and it'll break down the strengths and weaknesses of your build. It's not telling you to rush to an engineer and rebuild your ship-it's just giving its two credits based on what it knows. Your playstyle? That's on you.
+## Large Language Model (LLM)
 
-You can also ask stuff like, "Analyze local signals" or "What's on the scanners?" The AI digs into in-app session data (like auto-scans or FSS discoveries) and gives you a summary. Here's the catch: not all info is available. If it's on your in-game panels but not in journal files or EDSM, the AI might shrug and say, "No data available." That's because Elite Intel plays nice with the game's Terms of Service and doesn't peek at your in-game memory state. You see it, the AI might not.
+The LLM provides reasoning, intent interpretation, and response generation. It can run locally via Ollama (free, offline) or through a cloud provider such as xAI, OpenAI, or Anthropic.
 
-## The UI: Less Is More
+The LLM does more than trigger key bindings. It applies domain knowledge to provide analysis. For example, asking to analyze the ship's loadout returns a breakdown of strengths and weaknesses. These assessments are informational and based on general knowledge.
 
-The user interface? Lean and mean. No endless menus or sliders-just a handful of fields for API keys (only needed for cloud services), a few buttons to start services, and that's it. Everything else happens through voice. Talk to it, mess around, ask weird questions, have fun. It's your Sidekick, not your autopilot. Don't expect it to fly the ship for you. Keep critical controls-speed, direction, FTL, chaff, weapons-in your hands. Because stuff can go wrong: network lag, STT mishearing you, a command not yet coded, or just a random bug. Elite Intel is your buddy, not the commander.
+Queries such as "Analyze local signals" or "What is on the scanners?" draw from in-app session data including auto-scans and FSS results. Not all in-game information is accessible. If data is visible on in-game panels but not present in journal files or EDSM, the AI will report "No data available." Elite Intel complies with the game's Terms of Service and does not read in-game memory. Some information visible to the player may not be accessible to the AI.
 
-## Join the Community
+## User Interface
 
-Got a bug? A feature idea? A wild combo that works great? The community hangs out on **Matrix**-come say hi, file a bug report, or send a pull request. Every contribution makes the app better for everyone flying out there.
+The interface is minimal. It contains fields for API keys (required for cloud services only), buttons to start and stop services, and no other configuration panels. All other interaction occurs through voice.
+
+Elite Intel does not fly the ship autonomously. Maintain direct control over critical systems: speed, heading, FTL, countermeasures, and weapons. Network latency, STT errors, unsupported commands, or software bugs may cause unexpected behavior.
+
+## Community
+
+To report bugs, suggest features, or share feedback: the project community is active on Matrix. Bug reports and pull requests are welcome. Contributions improve the experience for all users.
 
 Community 👉[**Matrix**](https://matrix.to/#/#krondor:matrix.org)👈
 
 ----
-Experiment. Play with it. See what it can do. But always stay in control. o7, commander.
+Experiment with queries and commands to discover available capabilities. Maintain manual control of critical ship systems at all times.

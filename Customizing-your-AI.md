@@ -1,61 +1,54 @@
-# Customizing Your Elite Intel: Make It Your Vibe
+# Customizing Elite Intel
 
-o7 commander,
+Elite Intel functions as the ship's voice and AI brain. With Kokoro as the built-in default TTS engine and most users running fully offline (Kokoro TTS and a local LLM via Ollama), this guide explains how to customize voice and personality settings.
 
-Elite Intel is your ship's voice and brain now literally. With the shift to Kokoro as the built-in default TTS and most pilots running fully offline (Kokoro TTS + local LLM via Ollama), here's how to tune your companion to feel right in the black.
+## Voices
 
-## Voices: Pick Your Ship's Voice
-
-Kokoro (built-in, offline) is the default for most users fast, local, no cloud needed. It has its own voice set:
+Kokoro is the default TTS engine. It runs offline with no cloud dependency. Available voices:
 
 - **American female**: Heart, Bella, Nicole (whispering), Sky, Anna
 - **American male**: Michael
 - **British female**: Isabella, Emma
 - **British male**: George, Jason, Daniel
 
-Google TTS (cloud) still works if you enable it, but its voices (Anna, Betty, Charles, etc.) are separate and won't match Kokoro's lineup.
+Google TTS (cloud) is also available when enabled. Its voice set is separate from Kokoro's.
 
-NOTE: Starting with version 0351 ship voice, personality and cadence can only be changed in UI. Not via a voice command.
-The AI will pick from the active engine (Kokoro by default).
+**Note**: Starting with version 0351, ship voice, personality, and cadence can only be changed in the UI, not via voice command. The AI selects from the active engine (Kokoro by default).
 
-## Ship Identity: It Thinks It's Your Ship
+## Ship Identity
 
-The AI now speaks as your ship. 
-It uses "I" / "my" / "me" when talking about itself.
+The AI speaks as the ship. It uses "I," "my," and "me" when referring to itself.
 
-Examples that work naturally:
-- "What is your loadout?" → current ship modules
-- "What is your jump range?" → current ship laden/unladen range
-- "How much fuel do I have?" → your ship's fuel
+Examples:
+- "What is your loadout?" returns current ship modules.
+- "What is your jump range?" returns the current laden and unladen range.
+- "How much fuel do I have?" returns the ship's fuel level.
 
-If you want fleet carrier info instead, you must say so explicitly:
+To query fleet carrier information instead, address the carrier explicitly:
 - "What is the fleet carrier's range?"
-- "Tell me about the carrier's jump range"
+- "Tell me about the carrier's jump range."
 
-Otherwise it assumes you're asking about the ship (itself).
+Otherwise, the AI assumes the query refers to the ship.
 
-## Personalities, Profiles & Cadence
+## Personalities, Profiles, and Cadence
 
-**Offline mode (Kokoro + local LLM)** the default for most commanders does not support custom personalities, faction profiles (Imperial/Federation/Alliance), or special cadence/slang. The local model answers plainly in its trained style. No temperature tweaks, no "Unhinged" or "Rogue" attitude.
+**Offline mode (Kokoro + local LLM)** does not support custom personalities, faction profiles (Imperial/Federation/Alliance), or special cadence settings. The local model responds in its default trained style.
 
-**Cloud LLM users** (Claude, Grok, OpenAI etc.) still get the full experience:
+**Cloud LLM users** (Claude, Grok, OpenAI, etc.) have access to the full feature set:
 - Professional / Friendly / Unhinged / Rogue personalities
-- Imperial / Federation / Alliance profiles (affects slang and tone)
-- Temperature control (low = fast & dry, high = creative & slower)
+- Imperial / Federation / Alliance profiles (affects tone and phrasing)
+- Temperature control (low = fast and concise, high = creative and slower)
 
-Switch with voice commands like before if you're on cloud:
-NOTE: Starting with version 0351 ship voice, personality and cadence can only be changed in UI. Not via a voice command.
-"change personality to Friendly" 
-"switch profile to Imperial"
+**Note**: Starting with version 0351, personality and cadence can only be changed in the UI.
 
-Most pilots stick with offline for zero cost/latency, so expect plain-spoken help there. Cloud gives the extra flair if you want it.
+Offline mode provides low latency at no API cost, with plain responses. Cloud LLMs provide additional personality options.
 
-## Pro Tips
+## Tips
 
-- Start with Kokoro defaults switch voices until one clicks. British males (George/Jason/Daniel) pair nicely with an Imperial feel even without profile support.
-- Offline = fast & free. Cloud = personality spice but costs tokens/time.
-- Experiment with phrasing the ship-aspect makes queries feel more immersive.
+- Start with Kokoro defaults. Try different voices to find a preferred option. British male voices (George, Jason, Daniel) complement an Imperial aesthetic even without profile support.
+- Offline mode is fast and free. Cloud mode offers additional personality options but incurs API costs.
+- Experimenting with phrasing can improve the experience with ship-as-speaker queries.
 
-Got a combo you love, weird behaviour, or ideas? Hit us up on Matrix. Fly safe. o7
+Report issues, unexpected behavior, or suggestions on Matrix.
 
 Community 👉 [**Matrix**](https://matrix.to/#/#krondor:matrix.org) 👈

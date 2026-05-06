@@ -1,8 +1,8 @@
-## 🐧 Local LLM - Linux Setup (LM Studio)
+## Local LLM - Linux Setup (LM Studio)
 
-Running a local LLM keeps everything private, offline, and free (beyond electricity and hardware). Think of it as the difference between running a game on your own rig vs. streaming it from the cloud - lower latency, no subscriptions, no one snooping on your loadout.
+Running a local LLM keeps all data private and offline. There are no subscription fees. Hardware and electricity costs apply.
 
-LM Studio is an alternative to Ollama. It uses the same models and serves the same OpenAI-compatible API that Elite Intel talks to. Pick whichever you prefer - you can even switch between them in settings.
+LM Studio is an alternative to Ollama. It uses the same models and the same OpenAI-compatible API. The choice can be changed in settings at any time.
 
 It requires [LM Studio](https://lmstudio.ai) and a capable GPU.
 
@@ -10,9 +10,9 @@ It requires [LM Studio](https://lmstudio.ai) and a capable GPU.
 
 ### Minimum Hardware
 
-To run Elite Dangerous *and* the LLM on the **same machine**, you need at minimum an **NVIDIA RTX 3060 with 12 GB VRAM**. That's the floor - it'll run, but don't expect headroom to spare.
+To run Elite Dangerous and the LLM on the **same machine**, a minimum of an **NVIDIA RTX 3060 with 12 GB VRAM** is required. Performance headroom is limited at this specification.
 
-> **Tip:** You can point Elite Intel at an LM Studio instance running on a **separate PC** on your network. If you have a home lab or a spare box with a good GPU, that's a great option - the game PC doesn't carry the load at all.
+> **Tip:** Elite Intel can be pointed at an LM Studio instance running on a **separate PC** on your network. If a second machine with a capable GPU is available, the game PC carries no inference load in this configuration.
 
 ---
 
@@ -21,7 +21,7 @@ To run Elite Dangerous *and* the LLM on the **same machine**, you need at minimu
 | Model | VRAM Required | Notes |
 |---|---|---|
 | `tulu-3.1-8b-supernova` Q4_K_M | ~5 GB | ✅ Recommended. Fast, accurate, works great for commands and queries. |
-| `tulu-3.1-8b-supernova` Q8_0 | ~8.5 GB | Higher quality, if you have the VRAM headroom. |
+| `tulu-3.1-8b-supernova` Q8_0 | ~8.5 GB | Higher quality, if VRAM headroom is available. |
 | `qwen3` 8B | ~8 GB | Experimental. Expect occasional missed commands and hallucinations. |
 
 ---
@@ -73,22 +73,23 @@ No exact match found. Please choose a model from the list below.
 
 ↑↓ navigate • ⏎ select
 ```
-Use up and down arrows to navigate, Enter to select. You want the `matrixportalx/Tulu-3.1-8B-SuperNova-Q4_K_M-GGUF`
-To see all models you've downloaded:
+Use the arrow keys to navigate and Enter to select. Select `matrixportalx/Tulu-3.1-8B-SuperNova-Q4_K_M-GGUF`.
+
+To list downloaded models:
 
 ```shell
 lms ls
 ```
 
-That is the happy path. But [LMStudio has a bug](https://github.com/lmstudio-ai/lmstudio-bug-tracker/issues/917).
-So it may not download the model this way and show you
-```Error: No staff picks found with the specified search criteria.``` instead.
-If that is the case the model can be downloaded manually:
+That is the standard path. However, [LM Studio has a known bug](https://github.com/lmstudio-ai/lmstudio-bug-tracker/issues/917). In some cases the download fails with:
+```Error: No staff picks found with the specified search criteria.```
+
+If that occurs, download the model manually:
 
 ```shell
 curl -s "https://huggingface.co/api/models/matrixportalx/Tulu-3.1-8B-SuperNova-Q4_K_M-GGUF" | grep -o '"rfilename":"[^"]*\.gguf"'
 ```
-Followed by
+Then import it:
 
 ```shell
 lms import /path/to/tulu-3.1-8b-supernova-q4_k_m.gguf
@@ -106,17 +107,15 @@ lms load tulu-3.1-8b-supernova --context-length 8192 --gpu max
 lms server start
 ```
 
+`--gpu max` offloads inference to the GPU for maximum performance.
 
-
-`--gpu max` tells LM Studio to offload as much as possible to your GPU, which is what you want.
-
-Verify it's running:
+Verify it is running:
 
 ```shell
 curl http://localhost:1234/v1/models
 ```
 
-You should get back a JSON list of loaded models. The model ID string in that response is what you'll put in Elite Intel's **LLM Model** field.
+You should receive a JSON list of loaded models. The model ID string in that response is what you will enter in Elite Intel's **LLM Model** field.
 
 To stop the server:
 
@@ -124,15 +123,15 @@ To stop the server:
 lms server stop
 ```
 
-> ⚠️ **Important:** The LM Studio server does **not** survive reboots. You need to run `lms server start` again after each restart, or set up the optional auto-start below.
+> ⚠️ **Important:** The LM Studio server does **not** survive reboots. Run `lms server start` again after each restart, or set up the optional auto-start below.
 
 ---
 
 ### Step 4 - (Optional) Auto-Start on Boot
 
-If you want LM Studio to start automatically, set it up as a **user** systemd service. This runs under your own session rather than as a system service, which means it starts after your desktop environment is fully up - no root required.
+To start LM Studio automatically, set it up as a **user** systemd service. This runs under your own session rather than as a system service. It starts after the desktop environment is up. No root access is required.
 
-Create the user systemd directory if it doesn't exist:
+Create the user systemd directory if it does not exist:
 
 ```shell
 mkdir -p ~/.config/systemd/user
@@ -173,7 +172,7 @@ Replace `YOUR_USERNAME` with your Linux username and `YOUR_UID` with your user I
 id -u
 ```
 
-> ⚠️ **Why `XDG_RUNTIME_DIR`?** Even user services run in a stripped-down environment that may not include your session variables. LM Studio uses `XDG_RUNTIME_DIR` for IPC - without it, the service can fail silently even though `lms` works fine from your terminal. This is the most common reason the service fails when everything works manually.
+> ⚠️ **Why `XDG_RUNTIME_DIR`?** User services run in a stripped-down environment that may not include session variables. LM Studio uses `XDG_RUNTIME_DIR` for IPC. Without it, the service can fail silently even when `lms` works correctly from the terminal. This is the most common cause of service failure when manual execution succeeds.
 
 Enable and start it:
 
@@ -183,7 +182,7 @@ systemctl --user enable lmstudio.service
 systemctl --user start lmstudio.service
 ```
 
-Verify it's running:
+Verify it is running:
 
 ```shell
 systemctl --user status lmstudio.service
@@ -194,15 +193,15 @@ curl http://localhost:1234/v1/models
 > ```shell
 > journalctl --user -xeu lmstudio.service --no-pager | tail -40
 > ```
-> If it says "Failed to load model", run `lms ls` and confirm the model name matches exactly what you put in the service file.
+> If it reports "Failed to load model", run `lms ls` and confirm the model name matches exactly what is in the service file.
 
 ---
 
 ### Step 4b - (Optional) Fix Slow Inference After Boot
 
-Some users experience slow inference responses when LM Studio starts at boot, which clears up immediately after a manual service restart. This appears to be a quirk in LM Studio's daemon initialization - the first cold start can leave the inference runtime in a degraded state.
+Some users experience slow inference responses when LM Studio starts at boot. The issue resolves immediately after a manual service restart. This is caused by a quirk in LM Studio's daemon initialization. The first cold start may leave the inference runtime in a degraded state.
 
-If you notice slow responses after a reboot that go away the moment you restart the service, this automated fix handles it for you.
+If slow responses appear after a reboot and resolve after a manual restart, this timer automates the fix.
 
 Create a companion service:
 
@@ -220,7 +219,7 @@ Type=oneshot
 ExecStart=systemctl --user restart lmstudio.service
 ```
 
-Create the timer that fires it:
+Create the timer:
 
 ```shell
 nano ~/.config/systemd/user/lmstudio-restart.timer
@@ -245,13 +244,13 @@ systemctl --user daemon-reload
 systemctl --user enable --now lmstudio-restart.timer
 ```
 
-The timer waits 2 minutes after login, restarts the LM Studio service once, and then stays out of the way. If you don't experience the slow inference issue, you don't need this.
+The timer waits 2 minutes after login, restarts the LM Studio service once, and then stays inactive. If you do not experience slow inference, this step is not needed.
 
 ---
 
 ### Disable Ollama Auto-Start (if installed)
 
-Ollama installs itself as an enabled systemd service by default. If you want to run LM Studio instead and start Ollama only on demand:
+Ollama installs itself as an enabled systemd service by default. To run LM Studio instead and start Ollama only on demand:
 
 ```shell
 sudo systemctl disable ollama.service
@@ -260,16 +259,16 @@ sudo systemctl stop ollama.service
 
 ---
 
-### Step 5 - Wire It Up in Elite Intel
+### Step 5 - Configure Elite Intel
 
-Head to the **Settings tab** in Elite Intel:
+Open the **Settings tab** in Elite Intel:
 
-- Leave the **LLM Key** field blank (local LM Studio doesn't need one).
-- **LLM Address** - set to `http://localhost:1234/v1/chat/completions`. If LM Studio is on another machine, replace `localhost` with that machine's IP.
-- **LLM Model** - paste in the model ID string from `curl http://localhost:1234/v1/models`.
-- **Command LLM** - set to the same model ID.
-- **Query LLM** - set to the same model ID.
-- Hit **Stop → Start** on the AI tab to apply changes.
+- Leave the **LLM Key** field blank (local LM Studio does not require one).
+- **LLM Address**: set to `http://localhost:1234/v1/chat/completions`. If LM Studio is on another machine, replace `localhost` with that machine's IP.
+- **LLM Model**: paste in the model ID string from `curl http://localhost:1234/v1/models`.
+- **Command LLM**: set to the same model ID.
+- **Query LLM**: set to the same model ID.
+- Click **Stop** then **Start** on the AI tab to apply changes.
 
 ---
 

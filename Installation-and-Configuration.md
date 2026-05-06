@@ -1,18 +1,18 @@
-Yo, commander, you've snagged the Elite Intel app from my GitHub, and now you're staring at it like it's a Thargoid artifact. No stress-let's get this beast humming so you can cruise the galaxy with your AI wingman. Here's the lowdown, gamer to gamer.
+This guide covers installation and initial configuration for Elite Intel on Windows and Linux.
 
 ## Windows 🪟
-1. Grab the [👉**installer here**👈](https://github.com/stone-alex/EliteIntel/releases).
-2. Download, click - next - next - done 🏁.
-   - **Parakeet STT** (local speech recognition) and **Kokoro TTS** (local text-to-speech) are both included out of the box. No extra steps, no separate services to run.
-3. Now the slightly harder part - getting your LLM set up. You've got two options:
-   - **Go fully offline** (free, private): See the [**Local LLM guide**](installing-local-llms). Requires decent hardware.
-   - **Use a cloud LLM** (easier, cheap): See the [**Configure the app**](UI-and-Configuration-Options) guide to grab your API keys.
+1. Download the [👉**installer**👈](https://github.com/stone-alex/EliteIntel/releases).
+2. Run the installer and follow the on-screen prompts.
+   - **Parakeet STT** (local speech recognition) and **Kokoro TTS** (local text-to-speech) are both included. No additional steps or services are required.
+3. Set up an LLM. Two options are available:
+   - **Local LLM** (free, offline): See the [**Local LLM guide**](installing-local-llms). Requires capable GPU hardware.
+   - **Cloud LLM** (easier to set up): See the [**Configure the app**](UI-and-Configuration-Options) guide for API key setup.
 
 ---
 
 ## Linux 🐧
-### Easy Installation. No sudo required!
-1. Grab the installer script directly with curl:
+### Installation (no sudo required)
+1. Download the installer script:
 
 ```shell
 curl -L -o installer.sh https://raw.githubusercontent.com/stone-alex/EliteIntel/refs/heads/master/distribution/installer.sh
@@ -20,22 +20,23 @@ curl -L -o installer.sh https://raw.githubusercontent.com/stone-alex/EliteIntel/
 
 2. Make the script executable and run it:
 ```shell
-chmod +x -installer.sh
+chmod +x installer.sh
 ./installer.sh
 ```
-App installs to `~/.var/app/elite.intel.app`.
-Both **Parakeet STT** and **Kokoro TTS** are bundled with the app - no extra installation needed. Enable them in the app via the **Settings tab ☑ Use** checkboxes.
+The app installs to `~/.var/app/elite.intel.app`.
+Both **Parakeet STT** and **Kokoro TTS** are bundled with the app. No additional installation is needed. Enable them in the app via the **Settings tab ☑ Use** checkboxes.
 
-3. Now the slightly harder part - getting your LLM set up. You've got two options:
-   - **Go fully offline** (free, private): See the [**Local LLM guide**](installing-local-llms). Requires decent hardware!
-   - **Use a cloud LLM** (easier, cheap): See the [**Configure the app**](UI-and-Configuration-Options) guide to grab your API keys.
+3. Set up an LLM. Two options are available:
+   - **Local LLM** (free, offline): See the [**Local LLM guide**](installing-local-llms). Requires capable GPU hardware.
+   - **Cloud LLM** (easier to set up): See the [**Configure the app**](UI-and-Configuration-Options) guide for API key setup.
 
-🏁 DONE - [**Configure the app**](UI-and-Configuration-Options)
+Setup complete. See [**Configure the app**](UI-and-Configuration-Options) for next steps.
 
 ---
 
-### To Uninstall:
-Use the `-d` flag to remove the app. It will prompt you before deleting config and API key data (not recommended to nuke those unless you're done for good).
+### Uninstall
+
+Use the `-d` flag to remove the app. The installer will prompt before deleting configuration and API key data.
 
 ```shell
 bash installer.sh -d
@@ -44,17 +45,15 @@ bash installer.sh -d
 ---
 
 ## First Run Checklist
-Check for the Elite Intel icon, it is somewhere in your DE, depending on what DE you are running. It might shove it under Games, or Utilities.
-Once installed and configured, do this before your first session:
-1. Start the app and open the **Player tab** point to Journal and Bindings dir. the app needs those else there is no data to process. Restart the services, after you navigate to where your game journal and bindings are.
-2. Start Services.
-3. Hit **Recalibrate Audio** - this tunes the audio engine to your room noise, mic, and audio setup. Worth doing every time your hardware changes. See the oscilloscope readout under the Settings/Audio tab. When you speak it should be green. when you stop - red.
 
-o7 Commander!
+Locate the Elite Intel icon in your desktop environment. It may appear under Games or Utilities depending on your DE.
+
+Once installed and configured, complete the following before the first session:
+1. Start the app and open the **Player tab**. Set the Journal and Bindings directory path. The app requires these to process game data. Restart services after setting the paths.
+2. Start Services.
+3. Run **Recalibrate Audio**. This calibrates the engine to room noise and microphone characteristics. Recalibrate whenever hardware changes. The oscilloscope on the Settings/Audio tab turns green while speaking and red when silent.
 
 ----
-Run into issues? Ping us on Matrix and let's sort it out. Bug reports and pull requests are always welcome! o7, commander!
-
-
+For issues, report on Matrix. Bug reports and pull requests are welcome.
 
 Community 👉[**Matrix**](https://matrix.to/#/#krondor:matrix.org)👈
