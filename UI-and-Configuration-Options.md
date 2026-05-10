@@ -53,22 +53,24 @@ This is the main/default tab.
 - **xAI**: `grok-4-1-fast-non-reasoning`
 - **OpenAI**: `gpt-4.1-mini` (commands) / `gpt-5.2` (queries)
 - **Gemini Generative Language API**: `gemini-3.1-flash-lite-preview` for commands and queries
-- **Anthropic/Claude**: see [cost guide](LLM-Real-Live-Cost) for notes
+- **Anthropic/Claude**
 
 *Local option:* Leave the key blank, fill in the local LLM fields below, and check **☑ Use** next to the local LLM. See [Local LLM guide (Linux)](Install-Ollama-Local-LLM-Linux) / [Local LLM guide (Windows)](Install-Ollama-Local-LLM-Windows).
 - **LLM Address**: defaults to `localhost`. Replace with the IP of another PC if Ollama runs on a separate machine.
-- **Command LLM**: handles voice command interpretation. `tulu3:8b` is recommended.
+- **Command LLM**: handles voice command interpretation.
 - **Query LLM**: handles data analysis. `tulu3:8b` is the minimum. Larger models produce better results.
 
 ---
 
 # No local hardware? Use a cloud LLM.
 
+Cost will be different depending on which Cloud service you choose, and how long you play.
+
 ### Option A: xAI API Key
 1. Go to the [xAI Console](https://console.x.ai/).
 2. Sign up or log in.
 3. Navigate to the API section and generate a new API key.
-4. Add credits to your account. ($50 will last a long time. See the [cost breakdown](LLM-Real-Live-Cost).)
+4. Add credits to your account.
 5. Paste the key into the **LLM** field and check the lock box.
 
 ### Option B: OpenAI API Key

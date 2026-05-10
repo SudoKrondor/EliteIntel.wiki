@@ -6,7 +6,6 @@
   * ### [🆓 Install Ollama Windows](Install-Ollama-Local-LLM-Windows)
   * ### [🆓 Install LM Studio Linux](Install-LM-Studio-Linux)
   * ### [🆓 Install LM Studio Windows](Install-LM-Studio-Windows)
-  * ### [💲 Cloud LLM Cost (cheap)](LLM-Real-Live-Cost)
   * ### [🧐 Privacy Policy](Privacy)
 * ## [Users](#)
   * ### [👤 General Operation](General-Operation)
