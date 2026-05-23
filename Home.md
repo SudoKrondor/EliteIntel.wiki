@@ -34,7 +34,7 @@ Short commands such as "deploy hardpoints" typically produce a brief acknowledgm
 
 ## Large Language Model (LLM)
 
-The LLM provides reasoning, intent interpretation, and response generation. It can run locally via Ollama (free, offline) or through a cloud provider such as xAI, OpenAI, or Anthropic.
+The LLM provides reasoning, intent interpretation, and response generation. It can run locally via Ollama (free, offline) or through a cloud provider such as Mistral (Free with hourly limit) or Paid such as xAI, Gemini, OpenAI, or Anthropic.
 
 The LLM does more than trigger key bindings. It applies domain knowledge to provide analysis. For example, asking to analyze the ship's loadout returns a breakdown of strengths and weaknesses. These assessments are informational and based on general knowledge.
 
