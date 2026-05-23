@@ -4,8 +4,6 @@
 
 👉[YouTube](https://www.youtube.com/@SudoKrondor)
 
-👉[Twitch](https://www.twitch.tv/sudokrondor)
-
 ### 📧 Email:
 ``` sudokrondor@protonmail.com ```
 
