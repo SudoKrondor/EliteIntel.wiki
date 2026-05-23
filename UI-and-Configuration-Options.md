@@ -50,7 +50,7 @@ This is the main/default tab.
 **LLM (AI Brain)**
 
 *Cloud option:* Enter your API key for Mistral, xAI, OpenAI, or Anthropic/Claude. The app uses a fixed model per provider:
-- **Mistral**: 'mistral-small-latest' (Free with hourly limit)
+- **Mistral**: 'mistral-small-2506' (Free with hourly limit)
 - **xAI**: `grok-4-1-fast-non-reasoning`
 - **OpenAI**: `gpt-4.1-mini` (commands) / `gpt-5.2` (queries)
 - **Gemini Generative Language API**: `gemini-3.1-flash-lite-preview` for commands and queries
