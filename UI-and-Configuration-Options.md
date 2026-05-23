@@ -49,12 +49,12 @@ This is the main/default tab.
 
 **LLM (AI Brain)**
 
-*Cloud option:* Enter your API key for xAI, OpenAI, or Anthropic/Claude. The app uses a fixed model per provider:
+*Cloud option:* Enter your API key for Mistral, xAI, OpenAI, or Anthropic/Claude. The app uses a fixed model per provider:
+- **Mistral/mistral-small-latest** (Free with hourly limit of 2.2 million tokens. The App uses about 1/4 million tokens per hour with normal use)
 - **xAI**: `grok-4-1-fast-non-reasoning`
 - **OpenAI**: `gpt-4.1-mini` (commands) / `gpt-5.2` (queries)
 - **Gemini Generative Language API**: `gemini-3.1-flash-lite-preview` for commands and queries
 - **Anthropic/Claude**
-- **Mistral/mistral-small-latest** (Free with hourly limit of 2.2 million tokens. The App uses about 1/4 million tokens per hour with normal use)
 
 *Local option:* Leave the key blank, fill in the local LLM fields below, and check **☑ Use** next to the local LLM. See [Local LLM guide (Linux)](Install-Ollama-Local-LLM-Linux) / [Local LLM guide (Windows)](Install-Ollama-Local-LLM-Windows).
 - **LLM Address**: defaults to `localhost`. Replace with the IP of another PC if Ollama runs on a separate machine.
