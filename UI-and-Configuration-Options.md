@@ -67,6 +67,14 @@ This is the main/default tab.
 
 Cost will be different depending on which Cloud service you choose, and how long you play.
 
+### FREE CLOUD Option: Mistral
+1. Go to [Mistral Console](https://console.mistral.ai/home)
+2. Create account with a valid email you can verify.
+3. NO CREDIT CARD NECESSARY
+4. Create a "Organisation" (Call it whatever you want. For example "Elite Intel")
+5. Generate an API key. Enter that key in to the app and restart the app.
+
+
 ### Option A: xAI API Key
 1. Go to the [xAI Console](https://console.x.ai/).
 2. Sign up or log in.
