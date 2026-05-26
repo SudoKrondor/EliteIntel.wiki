@@ -131,6 +131,13 @@ lms server stop
 
 To start LM Studio automatically, set it up as a **user** systemd service. This runs under your own session rather than as a system service. It starts after the desktop environment is up. No root access is required.
 
+find your user id. (replace the user name with your actual user name)
+```shell
+id -u YOUR_USER_NAME
+```
+
+Remember this number. You will need it for the config later.
+
 Create the user systemd directory if it does not exist:
 
 ```shell
