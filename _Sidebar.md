@@ -7,7 +7,7 @@
   * ### [🆓 Install LM Studio Linux](Install-LM-Studio-Linux)
   * ### [🆓 Install LM Studio Windows](Install-LM-Studio-Windows)
   * ### [🧐 Privacy Policy](Privacy)
-* ## [Users](#)
+* ## [Manual](#)
   * ### [👤 General Operation](General-Operation)
   * ### [🛠️ Customize you AI](Customizing-your-AI)
   * ### [🌠 Discovery](Discovery-Assistance)
