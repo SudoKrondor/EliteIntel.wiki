@@ -1,5 +1,7 @@
 # Running LLMs on AMD RX 7800 XT (ROCm Guide)
 
+> Guide is provided by **Ian Wirtz**
+
 > **Recommended:** LM Studio (`lms`) tends to give the best results, but Ollama is a viable alternative.
 
 ---
