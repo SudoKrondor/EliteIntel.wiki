@@ -6,6 +6,7 @@
   * ### [🆓 Install Ollama Windows](Install-Ollama-Local-LLM-Windows)
   * ### [🆓 Install LM Studio Linux](Install-LM-Studio-Linux)
   * ### [🆓 Install LM Studio Windows](Install-LM-Studio-Windows)
+  * ### [🆓 LLMs on AMD-RX Series](AMD-RX-7800XT-LLM-Setup)
   * ### [🧐 Privacy Policy](Privacy)
 * ## [Manual](#)
   * ### [👤 General Operation](General-Operation)
